@@ -196,6 +196,8 @@ def preparar(itens):
             dst = HOSPEDAGEM_LOCAL + nome_publico(a)
             if os.path.exists(dst):
                 continue
+            if not os.path.exists(a):  # arquivo some (ex.: nome com ':' de peça REVISAR): avisa e segue, sem derrubar a rodada
+                print('AVISO arquivo não encontrado, pulado:', a); continue
             im = Image.open(a).convert('RGB'); im.save(dst, 'JPEG', quality=92, optimize=True); n += 1
             if os.path.getsize(dst) > 8 * 1024 * 1024:
                 im.save(dst, 'JPEG', quality=80, optimize=True)

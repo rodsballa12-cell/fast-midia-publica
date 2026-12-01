@@ -60,6 +60,18 @@
   ]
  },
  {
+  "id": "ESCOVA|202612011200|Reel|12h_REEL_fast-pontas-biaggi",
+  "loja": "ESCOVA",
+  "quando": "2026-12-01T12:00",
+  "fmt": "Reel",
+  "nome": "Reel Fast Pontas by Biaggi (lançamento nacional, vídeo da franquia)",
+  "status": "AUTO",
+  "legenda": "Da capa de revista para a vida real.\n\nEle assinou a beleza de grandes estrelas, criou tendências e fez história na beleza brasileira. Agora, Marco Antônio de Biaggi assina um novo capítulo da Fast Escova.\n\nApresentamos Fast Pontas by Biaggi: um encontro entre a expertise de um ícone da beleza e uma marca que nasceu para democratizá-la.\n\nO glamour dos editoriais, o desejo de um cabelo de capa de revista e a liberdade de cortar apenas dois dedinhos.\n\nUma parceria histórica. Um novo serviço. Uma nova era para a Fast Escova.\n\nA próxima estrela da capa é você.\n\nFast Pontas by Biaggi. Agora na Fast Escova, sem hora marcada.\n\n#PostFastEscova #FastPontasbyBiaggi",
+  "arquivos": [
+   "397ef9626150441f.mp4"
+  ]
+ },
+ {
   "id": "SPA|202612011200|Reel|12h_REEL_amigo-secreto-v3",
   "loja": "SPA",
   "quando": "2026-12-01T12:00",
@@ -69,21 +81,6 @@
   "legenda": "Uma lombar nova não dá para dar. Uma pausa, dá 🩵\nAmigo secreto com cara de spa: vale-presente do Fast Spa. Você escolhe o valor e vale para qualquer serviço. Manda para quem tirou você.\nPode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #Autocuidado #BemEstar",
   "arquivos": [
    "94dbe60f9e2044f5.mp4"
-  ]
- },
- {
-  "id": "ESCOVA|202612011230|Feed|12h30_FEED_carrossel-cartao-fidelidade-post-do-dia",
-  "loja": "ESCOVA",
-  "quando": "2026-12-01T12:30",
-  "fmt": "Feed",
-  "nome": "Carrossel Cartão Fidelidade (Post do Dia)",
-  "status": "AUTO",
-  "legenda": "Venho em dezembro, ganho em janeiro. 💛 Visite a Fast Escova 4 vezes em dezembro e ganhe uma Lavada Detox em janeiro. Peça o seu Cartão Fidelidade de Natal na recepção e cole um selo a cada atendimento pago. Escova, sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #CartaoFidelidade",
-  "arquivos": [
-   "361a6579b22da777.jpg",
-   "9bfce15d02a8c30a.jpg",
-   "763e56f6936acb6c.jpg",
-   "7ed498d7dcfa9eff.jpg"
   ]
  },
  {
@@ -415,30 +412,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612041230|Feed|12h30_FEED_dezembro-e-cheio-de-compromissos-fidelid",
-  "loja": "ESCOVA",
-  "quando": "2026-12-04T12:30",
-  "fmt": "Feed",
-  "nome": "Dezembro é cheio de compromissos (Fidelidade)",
-  "status": "AUTO",
-  "legenda": "Dezembro é cheio de compromissos e de motivos para se cuidar. 💛 A cada visita à Fast Escova você coleciona um selo no Cartão Fidelidade de Natal. Complete 4 e ganhe uma Lavada Detox em janeiro. Peça o seu na recepção. Escova, sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
-  "arquivos": [
-   "8abf20bfeee2f2b3.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612041530|Story|15h30_STORY_cartao-fidelidade-selos",
-  "loja": "ESCOVA",
-  "quando": "2026-12-04T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade: selos",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "73095da92b67f678.jpg"
-  ]
- },
- {
   "id": "ESCOVA|202612050800|Story|8h_STORY_estamos-abertos-arte-do-dia",
   "loja": "ESCOVA",
   "quando": "2026-12-05T08:00",
@@ -460,6 +433,18 @@
   "legenda": "",
   "arquivos": [
    "a6164330456058e9.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612051000|Reel|10h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
+  "loja": "SPA",
+  "quando": "2026-12-05T10:00",
+  "fmt": "Reel",
+  "nome": "Reel Tour Fast Spa (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir.",
+  "arquivos": [
+   "5f2071fd5294e218.mp4"
   ]
  },
  {
@@ -496,18 +481,6 @@
   "legenda": "A cada 4 visitas, uma Lavada Detox de presente em janeiro. 💛 Peça o seu Cartão Fidelidade de Natal na recepção. Escova, sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
   "arquivos": [
    "ae0fca9fab19e4cb.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612051530|Story|15h30_STORY_cartao-fidelidade-peca-o-seu",
-  "loja": "ESCOVA",
-  "quando": "2026-12-05T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade: peça o seu",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "7580ea17640181a0.jpg"
   ]
  },
  {
@@ -814,18 +787,6 @@
   "legenda": "Em 2027, a meta é se cuidar! 💛 Plano Anual de Natal: 12 escovas + 12 serviços de unha (pé ou mão). De presente: 12 hidratações e 4 produtos de lançamento ao longo do ano. Os produtos chegam durante 2027 e você retira aqui na loja. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PlanoAnual",
   "arquivos": [
    "17610eebd70f4ad1.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612081530|Story|15h30_STORY_cartao-fidelidade-ja-tem-2-selos",
-  "loja": "ESCOVA",
-  "quando": "2026-12-08T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade: já tem 2 selos?",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "98800ae5779f5e86.jpg"
   ]
  },
  {
@@ -1831,33 +1792,6 @@
   "legenda": "Pós-ceia, calor e pernas pesadas? 🩵 Desincha: Fast Spa Detox + Pernas e Pés Cansados, até 31/12. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
   "arquivos": [
    "ace89d7e5d5332ef.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612191230|Feed|12h30_FEED_carrossel-cartao-fidelidade-ultima-seman",
-  "loja": "ESCOVA",
-  "quando": "2026-12-19T12:30",
-  "fmt": "Feed",
-  "nome": "Carrossel Cartão Fidelidade, última semana",
-  "status": "AUTO",
-  "legenda": "Última semana para completar o seu Cartão Fidelidade de Natal. 💛 4 visitas em dezembro, 1 tratamento Detox em janeiro. Peça o seu na recepção. Escova, sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #CartaoFidelidade",
-  "arquivos": [
-   "e41023cc185b8bed.jpg",
-   "37a2a05c20c5dd5f.jpg",
-   "6cb205e5dae7bab6.jpg",
-   "913929f74aaa7797.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612191530|Story|15h30_STORY_cartao-fidelidade",
-  "loja": "ESCOVA",
-  "quando": "2026-12-19T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "9cac9c923df21545.jpg"
   ]
  },
  {

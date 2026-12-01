@@ -60,17 +60,15 @@
   ]
  },
  {
-  "id": "SPA|202612011200|Feed|12h_FEED_carrossel-cartao-presente-artes-1-2-e-4",
+  "id": "SPA|202612011200|Reel|12h_REEL_amigo-secreto-v3",
   "loja": "SPA",
   "quando": "2026-12-01T12:00",
-  "fmt": "Feed",
-  "nome": "Carrossel Cartão Presente (artes 1, 2 e 4)",
+  "fmt": "Reel",
+  "nome": "Reel Amigo Secreto (v3, lombar)",
   "status": "AUTO",
-  "legenda": "Cartão Presente Fast Spa 🩵 Uma experiência de bem-estar para transformar \"lembrei de você\" em um momento só da pessoa. Quem recebe escolhe a terapia. Valor e validade no cartão. Fale com a recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
+  "legenda": "Uma lombar nova não dá para dar. Uma pausa, dá 🩵\nAmigo secreto com cara de spa: vale-presente do Fast Spa. Você escolhe o valor e vale para qualquer serviço. Manda para quem tirou você.\nPode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #Autocuidado #BemEstar",
   "arquivos": [
-   "108cb1f7f269266e.jpg",
-   "6f673ac180276e1c.jpg",
-   "3616d7466b01d401.jpg"
+   "94dbe60f9e2044f5.mp4"
   ]
  },
  {
@@ -89,6 +87,32 @@
   ]
  },
  {
+  "id": "ESCOVA|202612011230|Story|12h30_STORY_combo-do-dia-terca",
+  "loja": "ESCOVA",
+  "quando": "2026-12-01T12:30",
+  "fmt": "Story",
+  "nome": "Combo do dia · terça",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "19173800379907a0.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612011230|Feed|12h30_FEED_carrossel-cartao-presente",
+  "loja": "SPA",
+  "quando": "2026-12-01T12:30",
+  "fmt": "Feed",
+  "nome": "Carrossel Cartão Presente (artes 1, 2 e 4)",
+  "status": "AUTO",
+  "legenda": "Cartão Presente Fast Spa 🩵 Uma experiência de bem-estar para transformar \"lembrei de você\" em um momento só da pessoa. Quem recebe escolhe a terapia. Valor e validade no cartão. Fale com a recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
+  "arquivos": [
+   "797c49a408292b63.jpg",
+   "7f0fe46c6b95af73.jpg",
+   "916a5700016bfcef.jpg"
+  ]
+ },
+ {
   "id": "SPA|202612011230|Story|12h30_STORY_empresas-n-1",
   "loja": "SPA",
   "quando": "2026-12-01T12:30",
@@ -101,15 +125,15 @@
   ]
  },
  {
-  "id": "ESCOVA|202612011530|Story|15h30_STORY_cartao-fidelidade-visite-a-unidade-mais",
+  "id": "ESCOVA|202612011530|Story|15h30_STORY_caiu-o-13º?-(story)",
   "loja": "ESCOVA",
   "quando": "2026-12-01T15:30",
   "fmt": "Story",
-  "nome": "Cartão Fidelidade: visite a unidade mais próxima",
+  "nome": "Caiu o 13º? (story)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "cef531028d355635.jpg"
+   "0e4eb9430fce355a.jpg"
   ]
  },
  {
@@ -167,7 +191,7 @@
   "fmt": "Feed",
   "nome": "Combo do dia · quarta",
   "status": "AUTO",
-  "legenda": "Combo do dia · quarta 💛 Pé e Mão e ganhe Esfoliação ou sessão de Ledterapia. De R$ 175 por R$ 96. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
+  "legenda": "Combo do dia · quarta 💛 Pé e Mão e ganhe Velaterapia. De R$ 175 por R$ 96. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
   "arquivos": [
    "cc6c6fc74e90970f.jpg"
   ]
@@ -245,15 +269,15 @@
   ]
  },
  {
-  "id": "SPA|202612031000|Story|10h_STORY_reserva-story-10h",
+  "id": "SPA|202612031000|Story|10h_STORY_sofreu-ontem?-a-gente-cuida.",
   "loja": "SPA",
   "quando": "2026-12-03T10:00",
   "fmt": "Story",
-  "nome": "Reserva: Story 10h",
+  "nome": "Sofreu ontem? A gente cuida.",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "fea5903ae48ea8eb.jpg"
+   "c34cab7556f54a90.jpg"
   ]
  },
  {
@@ -269,15 +293,15 @@
   ]
  },
  {
-  "id": "SPA|202612031200|Feed|12h_FEED_arvore-premiada-acima-de-r-200",
+  "id": "SPA|202612031200|Feed|12h_FEED_dê-uma-pausa-(natal)",
   "loja": "SPA",
   "quando": "2026-12-03T12:00",
   "fmt": "Feed",
-  "nome": "Árvore Premiada (acima de R$ 200)",
+  "nome": "Dê uma pausa (Natal)",
   "status": "AUTO",
-  "legenda": "Árvore Premiada 🎄 Em atendimentos acima de R$ 200, retire um envelope premiado, com um presente para usar em janeiro. Pergunte na recepção como funciona. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
+  "legenda": "O presente muda tudo 🩵\nNeste Natal, dê uma pausa: a quem você ama ou a você. No Fast Spa Limão você chega como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #Autocuidado #BemEstar",
   "arquivos": [
-   "c0ff71d2050c7367.jpg"
+   "a7f631974c82a2b8.jpg"
   ]
  },
  {
@@ -287,7 +311,7 @@
   "fmt": "Feed",
   "nome": "Estoura Balão (acima de R$ 200)",
   "status": "AUTO",
-  "legenda": "Estoura Balão 🎈 Em compras acima de R$ 200, você estoura 1 balão e leva os brindes que estão dentro. 1 balão por compra. Pergunte na recepção como funciona. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #EstouraBalao",
+  "legenda": "Estoura Balão 🎈 Gastou R$ 200? Estoure 1 balão e leve os brindes que estão dentro. Pergunte na recepção como funciona. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #EstouraBalao",
   "arquivos": [
    "0f0f609a1e58a010.jpg"
   ]
@@ -377,15 +401,17 @@
   ]
  },
  {
-  "id": "SPA|202612041200|Feed|12h_FEED_cartao-presente-unissex",
+  "id": "SPA|202612041200|Feed|12h_FEED_plano-anual-10-mais-2",
   "loja": "SPA",
   "quando": "2026-12-04T12:00",
   "fmt": "Feed",
-  "nome": "Cartão Presente (unissex)",
+  "nome": "Plano Anual (10 terapias + 2 à sua escolha) · arte da franquia",
   "status": "AUTO",
-  "legenda": "Para quem você quiser. 🩵 O Cartão Presente Fast Spa deixa a pessoa escolher a terapia. Valor e validade no cartão. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
+  "legenda": "Plano Anual 🩵 Garanta 10 terapias e ganhe +2 terapias à sua escolha. Para você ou de presente. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #OPresenteMudaTudo #PresentearAlguem",
   "arquivos": [
-   "4dcc2898f91e00ea.jpg"
+   "0fe62d506a0b8905.jpg",
+   "2cb58fa2d9ba0f74.jpg",
+   "f9d183faf1f6e4e9.jpg"
   ]
  },
  {
@@ -410,18 +436,6 @@
   "legenda": "",
   "arquivos": [
    "73095da92b67f678.jpg"
-  ]
- },
- {
-  "id": "SPA|202612041530|Story|15h30_STORY_cartao-presente-unissex",
-  "loja": "SPA",
-  "quando": "2026-12-04T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Presente (unissex)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "49fee8c2a2b59259.jpg"
   ]
  },
  {
@@ -461,15 +475,15 @@
   ]
  },
  {
-  "id": "SPA|202612051200|Feed|12h_FEED_formanda-pronta-conjunta-com-a-escova",
+  "id": "SPA|202612051200|Feed|12h_FEED_formanda-pronta-(spa,-padrão-n",
   "loja": "SPA",
   "quando": "2026-12-05T12:00",
   "fmt": "Feed",
-  "nome": "Formanda Pronta (conjunta com a Escova)",
+  "nome": "Formanda Pronta (Spa, padrão novo)",
   "status": "AUTO",
-  "legenda": "Formanda pronta 💛🩵 Massagem no Fast Spa para tirar a tensão do dia, cabelo e maquiagem na Fast Escova e um espaço para a turma se arrumar junta. Turma a partir de 5 formandas: pergunte pela condição. Sem hora marcada. Fast Spa Limão e Fast Escova Limão · Av. Dep. Emílio Carlos #FastSpaLimao #FastEscovaLimao #FormandaPronta",
+  "legenda": "Formanda pronta. 🩵 Massagem para tirar a tensão do dia, antes da festa. Sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #Autocuidado #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "95ba335e15426288.jpg"
+   "8c14524c0cbf2431.jpg"
   ]
  },
  {
@@ -569,15 +583,18 @@
   ]
  },
  {
-  "id": "ESCOVA|202612061230|Feed|12h30_FEED_reserva-feed",
+  "id": "ESCOVA|202612061230|Feed|12h30_FEED_carrossel-horarios-fim-de-ano",
   "loja": "ESCOVA",
   "quando": "2026-12-06T12:30",
   "fmt": "Feed",
-  "nome": "Reserva: Feed",
+  "nome": "Carrossel Horários de fim de ano",
   "status": "AUTO",
-  "legenda": "LEGENDA APROVADA NO MAPA (conferir antes de subir)",
+  "legenda": "Horários de fim de ano 💛 Segunda a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos ao horário normal. Sem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #Limao",
   "arquivos": [
-   "51be5e05691327c8.jpg"
+   "4319d3e3060745d1.jpg",
+   "400c949f4afb5010.jpg",
+   "9f913868ff958db0.jpg",
+   "4306a98e494df705.jpg"
   ]
  },
  {
@@ -605,15 +622,18 @@
   ]
  },
  {
-  "id": "SPA|202612061230|Feed|12h30_FEED_reserva-feed",
+  "id": "SPA|202612061230|Feed|12h30_FEED_carrossel-horarios-fim-de-ano",
   "loja": "SPA",
   "quando": "2026-12-06T12:30",
   "fmt": "Feed",
-  "nome": "Reserva: Feed",
+  "nome": "Carrossel Horários de fim de ano",
   "status": "AUTO",
-  "legenda": "LEGENDA APROVADA NO MAPA (conferir antes de subir)",
+  "legenda": "Horários de fim de ano 🩵 Segunda a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos ao horário normal. Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "8e11da57615ef05d.jpg"
+   "97fb2a162d039e00.jpg",
+   "2b4d73c0ca038760.jpg",
+   "f8a7cab0074d80a6.jpg",
+   "2e59f93dc0a5f8db.jpg"
   ]
  },
  {
@@ -773,15 +793,15 @@
   ]
  },
  {
-  "id": "SPA|202612081200|Feed|12h_FEED_pos-jogo",
+  "id": "SPA|202612081200|Feed|12h_FEED_cartão-presente-(presente-que-",
   "loja": "SPA",
   "quando": "2026-12-08T12:00",
   "fmt": "Feed",
-  "nome": "Pós-Jogo",
+  "nome": "Cartão Presente (presente que dá pausa)",
   "status": "AUTO",
-  "legenda": "Pós-Jogo 🩵 Liberação miofascial + ventosaterapia para quem treina e joga. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
+  "legenda": "Presente que dá pausa. 🩵 O Cartão Presente Fast Spa deixa a pessoa escolher a terapia. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #CartaoPresente #PresenteDeNatal #BemEstar",
   "arquivos": [
-   "31d14872aa857a60.jpg"
+   "a2772cf6648eb329.jpg"
   ]
  },
  {
@@ -809,15 +829,15 @@
   ]
  },
  {
-  "id": "SPA|202612081530|Story|15h30_STORY_pos-jogo",
+  "id": "SPA|202612081530|Story|15h30_STORY_vale-amigo-secreto-(story)",
   "loja": "SPA",
   "quando": "2026-12-08T15:30",
   "fmt": "Story",
-  "nome": "Pós-Jogo",
+  "nome": "Vale Amigo Secreto (story)",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "Amigo secreto com cara de spa. 🩵 Pergunte na recepção pelo Vale Amigo Secreto: a pessoa escolhe a terapia. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #AmigoSecreto #PresenteDeNatal #SemHoraMarcada",
   "arquivos": [
-   "c9a5a25084626ca7.jpg"
+   "a4b5c9f7c0eced32.jpg"
   ]
  },
  {
@@ -1166,21 +1186,25 @@
   "fmt": "Feed",
   "nome": "Árvore Premiada (acima de R$ 200)",
   "status": "AUTO",
-  "legenda": "Árvore Premiada 🎄 Em atendimentos acima de R$ 200, retire um envelope premiado, com um presente para usar em janeiro. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
+  "legenda": "Árvore Premiada 🎄 Gastou R$ 200? Retire um cartão da Árvore, com um presente para usar em janeiro. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
   "arquivos": [
    "5badafd2deddb90a.jpg"
   ]
  },
  {
-  "id": "ESCOVA|202612121230|Feed|12h30_FEED_reserva-feed",
+  "id": "ESCOVA|202612121230|Feed|12h30_FEED_carrossel-amigo-secreto",
   "loja": "ESCOVA",
   "quando": "2026-12-12T12:30",
   "fmt": "Feed",
-  "nome": "Reserva: Feed",
+  "nome": "Carrossel amigo secreto (presente em qualquer serviço)",
   "status": "AUTO",
-  "legenda": "LEGENDA APROVADA NO MAPA (conferir antes de subir)",
+  "legenda": "Amigo secreto sem caneca. Escova também é presente. 💛 Presente que vale em qualquer serviço da Fast Escova do Limão. Pergunte na recepção. Manda este post pra quem tirou você.\nSem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #AmigoSecreto #SemHoraMarcada #JeitoFastDeSer #Limao",
   "arquivos": [
-   "387bfb25a52e2e30.jpg"
+   "5c6129313be06e09.jpg",
+   "e51c4ebc8323978d.jpg",
+   "9a14b422ca97f9ec.jpg",
+   "66741a15aff5a47e.jpg",
+   "18fa52c417283c0d.jpg"
   ]
  },
  {
@@ -1253,6 +1277,18 @@
   "legenda": "",
   "arquivos": [
    "f2efc216d01c2fc7.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612131230|Feed|12h30_FEED_arvore-premiada",
+  "loja": "SPA",
+  "quando": "2026-12-13T12:30",
+  "fmt": "Feed",
+  "nome": "Árvore Premiada (acima de R$ 200)",
+  "status": "AUTO",
+  "legenda": "Árvore Premiada 🎄 Gastou R$ 200? Retire um cartão da Árvore, com um presente para usar em janeiro. Pergunte na recepção como funciona. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
+  "arquivos": [
+   "164c5c0e006f24f1.jpg"
   ]
  },
  {
@@ -1352,15 +1388,15 @@
   ]
  },
  {
-  "id": "ESCOVA|202612141530|Story|15h30_STORY_estoura-balao-ultima-chamada",
+  "id": "ESCOVA|202612141530|Story|15h30_STORY_amigo-secreto",
   "loja": "ESCOVA",
   "quando": "2026-12-14T15:30",
   "fmt": "Story",
-  "nome": "Estoura Balão: última chamada",
+  "nome": "Amigo secreto (presente em qualquer serviço)",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "Amigo secreto sem ideia? 💛 Presente que vale em qualquer serviço da Fast Escova do Limão. Pergunte na recepção. Sem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #AmigoSecreto #PresenteDeNatal #SemHoraMarcada #Limao",
   "arquivos": [
-   "e360944f45611f72.jpg"
+   "1ef5511cbda701cb.jpg"
   ]
  },
  {
@@ -1424,15 +1460,15 @@
   ]
  },
  {
-  "id": "SPA|202612151200|Feed|12h_FEED_plano-anual-12-terapias-pagando-10",
+  "id": "SPA|202612151200|Feed|12h_FEED_cartao-presente-unissex",
   "loja": "SPA",
   "quando": "2026-12-15T12:00",
   "fmt": "Feed",
-  "nome": "Plano Anual (12 terapias pagando 10)",
+  "nome": "Cartão Presente (unissex)",
   "status": "AUTO",
-  "legenda": "Plano Anual 🩵 12 terapias pagando 10, uma por mês, com início em janeiro. Para você ou de presente. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
+  "legenda": "Para quem você quiser. 🩵 O Cartão Presente Fast Spa deixa a pessoa escolher a terapia. Valor e validade no cartão. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "f77d05fcdbb16af2.jpg"
+   "6a93e23704d7aaae.jpg"
   ]
  },
  {
@@ -1460,15 +1496,15 @@
   ]
  },
  {
-  "id": "SPA|202612151530|Story|15h30_STORY_plano-anual",
+  "id": "SPA|202612151530|Story|15h30_STORY_cartao-presente-unissex",
   "loja": "SPA",
   "quando": "2026-12-15T15:30",
   "fmt": "Story",
-  "nome": "Plano Anual",
+  "nome": "Cartão Presente (unissex)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "2ea1abe2210c2980.jpg"
+   "47259b34ed646f0c.jpg"
   ]
  },
  {
@@ -1885,6 +1921,36 @@
   ]
  },
  {
+  "id": "ESCOVA|202612201130|Feed|11h30_FEED_carrossel-horarios-fim-de-ano",
+  "loja": "ESCOVA",
+  "quando": "2026-12-20T11:30",
+  "fmt": "Feed",
+  "nome": "Carrossel Horários de fim de ano",
+  "status": "AUTO",
+  "legenda": "Horários de fim de ano 💛 Segunda a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos ao horário normal. Sem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #Limao",
+  "arquivos": [
+   "3c4d169ef7ebd66d.jpg",
+   "ae2a0d2fc80b0e39.jpg",
+   "ae377541b5d6e45f.jpg",
+   "a04cc67809897748.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612201130|Feed|11h30_FEED_carrossel-horarios-fim-de-ano",
+  "loja": "SPA",
+  "quando": "2026-12-20T11:30",
+  "fmt": "Feed",
+  "nome": "Carrossel Horários de fim de ano",
+  "status": "AUTO",
+  "legenda": "Horários de fim de ano 🩵 Segunda a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos ao horário normal. Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "829b97f282a04214.jpg",
+   "c3687e3d6a681da4.jpg",
+   "90a8381928fcb30a.jpg",
+   "315180c958246b1d.jpg"
+  ]
+ },
+ {
   "id": "SPA|202612201200|Story|12h_STORY_reserva-story-12h",
   "loja": "SPA",
   "quando": "2026-12-20T12:00",
@@ -2065,27 +2131,15 @@
   ]
  },
  {
-  "id": "ESCOVA|202612221230|Feed|12h30_FEED_estoura-balao-ultima-semana",
+  "id": "ESCOVA|202612221230|Feed|12h30_FEED_presente-de-fim-de-ano-(vale",
   "loja": "ESCOVA",
   "quando": "2026-12-22T12:30",
   "fmt": "Feed",
-  "nome": "Estoura Balão, última semana",
+  "nome": "Presente de fim de ano (vale em qualquer serviço)",
   "status": "AUTO",
-  "legenda": "Última semana do Estoura Balão 🎈 Compras acima de R$ 200: 1 balão por compra, com brindes dentro. Pergunte na recepção como funciona. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #EstouraBalao",
+  "legenda": "Presente de fim de ano? 💛 Vale presente para qualquer serviço da Fast Escova do Limão. Pergunte na recepção.\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #PresenteDeNatal #AmigoSecreto #Limao",
   "arquivos": [
-   "56d9e4228eb7a943.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612221530|Story|15h30_STORY_estoura-balao-ultima-semana",
-  "loja": "ESCOVA",
-  "quando": "2026-12-22T15:30",
-  "fmt": "Story",
-  "nome": "Estoura Balão: última semana",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "996c5010c5b276b0.jpg"
+   "ba032a4d1a222a9e.jpg"
   ]
  },
  {
@@ -2197,6 +2251,30 @@
   ]
  },
  {
+  "id": "ESCOVA|202612240800|Story|8h_STORY_estamos-abertos-hoje-até-15h",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T08:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos hoje até 15h",
+  "status": "AUTO",
+  "legenda": "Estamos abertos hoje, até as 15h. 💛 Sem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #Limao",
+  "arquivos": [
+   "06312babf93a1296.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612240800|Story|8h_STORY_estamos-abertos-hoje-até-15h",
+  "loja": "SPA",
+  "quando": "2026-12-24T08:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos hoje até 15h",
+  "status": "AUTO",
+  "legenda": "Estamos abertos hoje, até as 15h. 🩵 Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "fe5f8e6993f3e72a.jpg"
+  ]
+ },
+ {
   "id": "ESCOVA|202612241200|Feed|12h_FEED_feliz-natal-vespera",
   "loja": "ESCOVA",
   "quando": "2026-12-24T12:00",
@@ -2221,27 +2299,27 @@
   ]
  },
  {
-  "id": "ESCOVA|202612250900|Story|9h_STORY_estamos-abertos-feriado-25-12",
+  "id": "ESCOVA|202612250900|Story|9h_STORY_natal-fechado",
   "loja": "ESCOVA",
   "quando": "2026-12-25T09:00",
   "fmt": "Story",
-  "nome": "Estamos abertos, feriado 9h às 15h (Natal)",
+  "nome": "Fechados no Natal (volta amanhã)",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "Fechamos para celebrar com amigos e familiares. Voltamos amanhã. 💛\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #Limao",
   "arquivos": [
-   "1d9c2b781bd0ab34.jpg"
+   "9e9f669f6218d81e.jpg"
   ]
  },
  {
-  "id": "SPA|202612250900|Story|9h_STORY_estamos-abertos-feriado-25-12",
+  "id": "SPA|202612250900|Story|9h_STORY_natal-fechado",
   "loja": "SPA",
   "quando": "2026-12-25T09:00",
   "fmt": "Story",
-  "nome": "Estamos abertos, feriado 9h às 15h (Natal)",
+  "nome": "Fechados no Natal (volta amanhã)",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "Fechamos para celebrar com amigos e familiares. Voltamos amanhã. 🩵\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "767cefd554da7151.jpg"
+   "008ca0cba63d34ba.jpg"
   ]
  },
  {
@@ -2281,15 +2359,15 @@
   ]
  },
  {
-  "id": "ESCOVA|202612261230|Feed|12h30_FEED_mais-tempo-mais-encontros-mais-momentos",
+  "id": "ESCOVA|202612261230|Feed|12h30_FEED_estoura-balao-ultima-semana",
   "loja": "ESCOVA",
   "quando": "2026-12-26T12:30",
   "fmt": "Feed",
-  "nome": "Mais tempo. Mais encontros. Mais momentos para você.",
+  "nome": "Estoura Balão, última semana",
   "status": "AUTO",
-  "legenda": "Mais tempo. Mais encontros. Mais momentos para você. 💛 Dá tempo de se cuidar. Escova, sem hora marcada. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
+  "legenda": "Última semana do Estoura Balão 🎈 Gastou R$ 200? Estoure 1 balão e leve os brindes que estão dentro. Pergunte na recepção como funciona. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #EstouraBalao",
   "arquivos": [
-   "8840782065d3bcb1.jpg"
+   "267024ce6ecce862.jpg"
   ]
  },
  {
@@ -2497,15 +2575,15 @@
   ]
  },
  {
-  "id": "ESCOVA|202612281530|Story|15h30_STORY_reserva-story-15h30",
+  "id": "ESCOVA|202612281530|Story|15h30_STORY_estoura-balao-ultima-semana",
   "loja": "ESCOVA",
   "quando": "2026-12-28T15:30",
   "fmt": "Story",
-  "nome": "Reserva: Story 15h30",
+  "nome": "Estoura Balão: última semana",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "667bcbe3acd92ce7.jpg"
+   "fd03b92a4c8d55f8.jpg"
   ]
  },
  {
@@ -2689,6 +2767,42 @@
   ]
  },
  {
+  "id": "ESCOVA|202612310800|Story|8h_STORY_hoje-até-15h;-voltamos-em-04",
+  "loja": "ESCOVA",
+  "quando": "2026-12-31T08:00",
+  "fmt": "Story",
+  "nome": "Hoje até 15h; voltamos em 04/01",
+  "status": "AUTO",
+  "legenda": "Hoje abrimos até as 15h. Fechamos para celebrar com amigos e familiares e voltamos em 04/01. 💛\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #Limao",
+  "arquivos": [
+   "3fab98383763d298.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612310800|Story|8h_STORY_hoje-até-15h;-voltamos-em-04",
+  "loja": "SPA",
+  "quando": "2026-12-31T08:00",
+  "fmt": "Story",
+  "nome": "Hoje até 15h; voltamos em 04/01",
+  "status": "AUTO",
+  "legenda": "Hoje abrimos até as 15h. Fechamos para celebrar com amigos e familiares e voltamos em 04/01. 🩵\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "3b8850e82f89f794.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612311100|Story|11h_STORY_estoura-balao-ultima-chamada",
+  "loja": "ESCOVA",
+  "quando": "2026-12-31T11:00",
+  "fmt": "Story",
+  "nome": "Estoura Balão: última chamada",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "2a66b5a8863653b7.jpg"
+  ]
+ },
+ {
   "id": "ESCOVA|202612311200|Feed|12h_FEED_feliz-ano-novo",
   "loja": "ESCOVA",
   "quando": "2026-12-31T12:00",
@@ -2713,27 +2827,27 @@
   ]
  },
  {
-  "id": "ESCOVA|202701010900|Story|9h_STORY_estamos-abertos-feriado-01-01",
+  "id": "ESCOVA|202701040800|Story|8h_STORY_voltamos-em-04/01",
   "loja": "ESCOVA",
-  "quando": "2027-01-01T09:00",
+  "quando": "2027-01-04T08:00",
   "fmt": "Story",
-  "nome": "Estamos abertos, feriado 9h às 15h (Ano Novo)",
+  "nome": "Voltamos em 04/01",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "Voltamos em 04/01. Entra sem marcar. Dá tempo. 💛\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #Limao",
   "arquivos": [
-   "881f31e6410bbadd.jpg"
+   "5769b900d783981f.jpg"
   ]
  },
  {
-  "id": "SPA|202701010900|Story|9h_STORY_estamos-abertos-feriado-01-01",
+  "id": "SPA|202701040800|Story|8h_STORY_voltamos-em-04/01",
   "loja": "SPA",
-  "quando": "2027-01-01T09:00",
+  "quando": "2027-01-04T08:00",
   "fmt": "Story",
-  "nome": "Estamos abertos, feriado 9h às 15h (Ano Novo)",
+  "nome": "Voltamos em 04/01",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "Voltamos em 04/01. Pode vir como está. 🩵\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "3d713aa208271ef5.jpg"
+   "cdc05bb0b59c8a41.jpg"
   ]
  }
 ]

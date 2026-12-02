@@ -173,6 +173,30 @@
   ]
  },
  {
+  "id": "ESCOVA|202612020930|Reel|9h30_REEL_formaturas",
+  "loja": "ESCOVA",
+  "quando": "2026-12-02T09:30",
+  "fmt": "Reel",
+  "nome": "Reel Formaturas (pacote completo R$ 360)",
+  "status": "AUTO",
+  "legenda": "Novidade para a formatura! 🎓 Pacote completo com maquiagem, penteado e Renove-se (massagem de 45 min no Fast Spa Limão) por R$ 360. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #Formatura",
+  "arquivos": [
+   "eeed6a2a5fa8115e.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612021000|Reel|10h_REEL_formaturas",
+  "loja": "SPA",
+  "quando": "2026-12-02T10:00",
+  "fmt": "Reel",
+  "nome": "Reel Formaturas (pacote completo R$ 360)",
+  "status": "AUTO",
+  "legenda": "Novidade para a formatura! 🎓 Pacote completo com maquiagem, penteado e Renove-se, a massagem de 45 min do Fast Spa Limão, por R$ 360. Pergunte na recepção. 🩵 Massagem é um cuidado complementar e não substitui acompanhamento de saúde. #FastSpaLimao #Formatura",
+  "arquivos": [
+   "a91cfba69aa16f43.mp4"
+  ]
+ },
+ {
   "id": "SPA|202612021030|Story|10h30_STORY_combo-do-dia-quarta-spa",
   "loja": "SPA",
   "quando": "2026-12-02T10:30",
@@ -242,18 +266,6 @@
   "legenda": "",
   "arquivos": [
    "8f1dd1b007a4036a.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612021900|Reel|19h_REEL_natal-presente-muda-tudo-franquia",
-  "loja": "ESCOVA",
-  "quando": "2026-12-02T19:00",
-  "fmt": "Reel",
-  "nome": "Reel Natal O presente muda tudo (vídeo da franquia, áudio original)",
-  "status": "AUTO",
-  "legenda": "O Natal chegou na Fast Escova Limão com novidades para presentear e aproveitar cada momento. 🎄✨\nÁrvore Premiada, Lenços Colecionáveis, Cartão Fidelidade de Natal, Kit Travel Premium Repair e Plano Anual: pergunte na recepção.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscova #OPresenteMudaTudo #PostFastEscova",
-  "arquivos": [
-   "4b510df956d6cda0.mp4"
   ]
  },
  {
@@ -365,6 +377,18 @@
   ]
  },
  {
+  "id": "ESCOVA|202612032030|Reel|20h30_REEL_desafio-ao-galo",
+  "loja": "ESCOVA",
+  "quando": "2026-12-03T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Desafio ao Galo (conjunto Escova + Spa, collab)",
+  "status": "AUTO",
+  "legenda": "Fast Escova Limão 💛 e Fast Spa Limão 🩵 juntas no Desafio ao Galo! 🏆 A gente patrocina o campeonato, e o Fast Spa levou massagem para os atletas. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Escova Limão: Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #FastSpaLimao #DesafioAoGalo",
+  "arquivos": [
+   "0b107e9957dcff79.mp4"
+  ]
+ },
+ {
   "id": "ESCOVA|202612040800|Story|8h_STORY_estamos-abertos-arte-do-dia",
   "loja": "ESCOVA",
   "quando": "2026-12-04T08:00",
@@ -454,6 +478,18 @@
   ]
  },
  {
+  "id": "ESCOVA|202612041900|Reel|19h_REEL_natal-presente-muda-tudo-franquia",
+  "loja": "ESCOVA",
+  "quando": "2026-12-04T19:00",
+  "fmt": "Reel",
+  "nome": "Reel Natal O presente muda tudo (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "O Natal chegou na Fast Escova Limão com novidades para presentear e aproveitar cada momento. 🎄✨\nÁrvore Premiada, Lenços Colecionáveis, Cartão Fidelidade de Natal, Kit Travel Premium Repair e Plano Anual: pergunte na recepção.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscova #OPresenteMudaTudo #PostFastEscova",
+  "arquivos": [
+   "4b510df956d6cda0.mp4"
+  ]
+ },
+ {
   "id": "ESCOVA|202612050800|Story|8h_STORY_estamos-abertos-arte-do-dia",
   "loja": "ESCOVA",
   "quando": "2026-12-05T08:00",
@@ -475,18 +511,6 @@
   "legenda": "",
   "arquivos": [
    "a6164330456058e9.jpg"
-  ]
- },
- {
-  "id": "SPA|202612051000|Reel|10h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
-  "loja": "SPA",
-  "quando": "2026-12-05T10:00",
-  "fmt": "Reel",
-  "nome": "Reel Tour Fast Spa (vídeo da franquia, áudio original)",
-  "status": "AUTO",
-  "legenda": "Tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir.",
-  "arquivos": [
-   "5f2071fd5294e218.mp4"
   ]
  },
  {
@@ -571,6 +595,18 @@
   "legenda": "",
   "arquivos": [
    "4e1b5bf6f8049623.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612052000|Reel|20h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
+  "loja": "SPA",
+  "quando": "2026-12-05T20:00",
+  "fmt": "Reel",
+  "nome": "Reel Tour Fast Spa (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir.",
+  "arquivos": [
+   "108745be4f6b8a97.mp4"
   ]
  },
  {
@@ -796,6 +832,18 @@
   ]
  },
  {
+  "id": "ESCOVA|202612072030|Reel|20h30_REEL_reel-condições-de-natal-(vídeo-da-franquia,-áudio-original)",
+  "loja": "ESCOVA",
+  "quando": "2026-12-07T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Condições de Natal (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Condições especiais de Natal na Fast Escova Limão. 🎄 Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
+  "arquivos": [
+   "8c5d27b910ffb1e4.mp4"
+  ]
+ },
+ {
   "id": "ESCOVA|202612080800|Story|8h_STORY_estamos-abertos-arte-do-dia",
   "loja": "ESCOVA",
   "quando": "2026-12-08T08:00",
@@ -865,6 +913,18 @@
   "legenda": "",
   "arquivos": [
    "98800ae5779f5e86.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612082030|Reel|20h30_REEL_reel-plano-anual-natal-(vídeo-da-franquia)",
+  "loja": "ESCOVA",
+  "quando": "2026-12-08T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Plano Anual Natal (vídeo da franquia)",
+  "status": "AUTO",
+  "legenda": "O presente de Natal que dura o ano inteiro. 💛 Plano Anual de Natal: 12 escovas + 12 serviços de unha (pé ou mão). De presente: 12 hidratações e 4 produtos de lançamento ao longo do ano. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PlanoAnual",
+  "arquivos": [
+   "e056df77e873cff9.mp4"
   ]
  },
  {
@@ -1018,7 +1078,7 @@
   "fmt": "Feed",
   "nome": "Kit Travel Premium Repair",
   "status": "AUTO",
-  "legenda": "Kit Travel Premium Repair 💛 Shampoo + Máscara de Reparação Instantânea em uma frasqueira exclusiva. Um presente para quem ama cuidar dos fios ou para a sua viagem de fim de ano. Enquanto durar o estoque. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PremiumRepair",
+  "legenda": "Kit Travel Premium Repair 💛 Shampoo + Máscara de Reparação Instantânea em uma frasqueira exclusiva. Um presente para quem ama cuidar dos fios ou para a sua viagem de fim de ano. R$ 120. Enquanto durar o estoque. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PremiumRepair",
   "arquivos": [
    "c10c6cf2e94cae95.jpg"
   ]
@@ -1205,18 +1265,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612121200|Reel|12h_REEL_premium-repair-video-da-franquia-audio-o",
-  "loja": "ESCOVA",
-  "quando": "2026-12-12T12:00",
-  "fmt": "Reel",
-  "nome": "Premium Repair (vídeo da franquia, áudio original)",
-  "status": "AUTO",
-  "legenda": "Premium Repair 💛 O tratamento que cuida dos fios por inteiro: hidrata, nutre e repara. Conheça na Fast Escova, sem hora marcada. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #PremiumRepair",
-  "arquivos": [
-   "6b5e61fce1aa8411.mp4"
-  ]
- },
- {
   "id": "SPA|202612121200|Feed|12h_FEED_arvore-premiada-acima-de-r-200",
   "loja": "SPA",
   "quando": "2026-12-12T12:00",
@@ -1278,6 +1326,18 @@
   "legenda": "",
   "arquivos": [
    "81c4e02eaca67a89.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612122030|Reel|20h30_REEL_premium-repair-video-da-franquia-audio-o",
+  "loja": "ESCOVA",
+  "quando": "2026-12-12T20:30",
+  "fmt": "Reel",
+  "nome": "Premium Repair (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Premium Repair 💛 O tratamento que cuida dos fios por inteiro: hidrata, nutre e repara. Conheça na Fast Escova, sem hora marcada. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #PremiumRepair",
+  "arquivos": [
+   "a26f4c4d0b9a0ca3.mp4"
   ]
  },
  {
@@ -1485,18 +1545,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612151200|Reel|12h_REEL_reel-premium-repair-fenômeno-fast-(vídeo-da-franquia)",
-  "loja": "ESCOVA",
-  "quando": "2026-12-15T12:00",
-  "fmt": "Reel",
-  "nome": "Reel Premium Repair Fenômeno Fast (vídeo da franquia)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "b143e54887a3e08d.mp4"
-  ]
- },
- {
   "id": "SPA|202612151200|Feed|12h_FEED_cartao-presente-unissex",
   "loja": "SPA",
   "quando": "2026-12-15T12:00",
@@ -1542,6 +1590,18 @@
   "legenda": "",
   "arquivos": [
    "47259b34ed646f0c.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612152030|Reel|20h30_REEL_reel-premium-repair-fenômeno-fast-(vídeo-da-franquia)",
+  "loja": "ESCOVA",
+  "quando": "2026-12-15T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Premium Repair Fenômeno Fast (vídeo da franquia)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "0154286110c05892.mp4"
   ]
  },
  {
@@ -1725,15 +1785,15 @@
   ]
  },
  {
-  "id": "SPA|202612171700|Story|17h_STORY_reserva-story-17h",
+  "id": "SPA|202612171700|Story|17h_STORY_retrospectiva-corpo-2026",
   "loja": "SPA",
   "quando": "2026-12-17T17:00",
   "fmt": "Story",
-  "nome": "Reserva: Story 17h",
+  "nome": "Story Retrospectiva do corpo 2026 (pausa)",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "O que seu corpo aguentou em 2026? Feche o ano com uma pausa. 🩵 Pergunte na recepção do Fast Spa Limão. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "9221b4a1c49b28c8.jpg"
+   "7827e5be080f91e8.jpg"
   ]
  },
  {
@@ -1805,7 +1865,7 @@
   "fmt": "Feed",
   "nome": "Kit Travel Premium Repair",
   "status": "AUTO",
-  "legenda": "Kit Travel Premium Repair 💛 Shampoo + Máscara Premium Repair em uma frasqueira exclusiva. Para presentear quem ama cuidar dos fios ou para a sua viagem. Enquanto durar o estoque. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
+  "legenda": "Kit Travel Premium Repair 💛 Shampoo + Máscara Premium Repair em uma frasqueira exclusiva. Para presentear quem ama cuidar dos fios ou para a sua viagem. R$ 120. Enquanto durar o estoque. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
   "arquivos": [
    "cefe2ce6c0eeec02.jpg"
   ]
@@ -1832,6 +1892,18 @@
   "legenda": "",
   "arquivos": [
    "b2972203c0d588b9.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612182030|Reel|20h30_REEL_reel-ugc-mônica-premium-repair-(vídeo-da-franquia)",
+  "loja": "ESCOVA",
+  "quando": "2026-12-18T20:30",
+  "fmt": "Reel",
+  "nome": "Reel UGC Mônica Premium Repair (vídeo da franquia)",
+  "status": "AUTO",
+  "legenda": "Premium Repair na Fast Escova Limão. 💛 Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #PremiumRepair",
+  "arquivos": [
+   "ee7b42e84e774146.mp4"
   ]
  },
  {

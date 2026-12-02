@@ -173,27 +173,15 @@
   ]
  },
  {
-  "id": "ESCOVA|202612020930|Reel|9h30_REEL_formaturas",
+  "id": "ESCOVA|202612021027|Reel|10h27_REEL_formaturas",
   "loja": "ESCOVA",
-  "quando": "2026-12-02T09:30",
+  "quando": "2026-12-02T10:27",
   "fmt": "Reel",
   "nome": "Reel Formaturas (pacote completo R$ 360)",
   "status": "AUTO",
   "legenda": "Novidade para a formatura! 🎓 Pacote completo com maquiagem, penteado e Renove-se (massagem de 45 min no Fast Spa Limão) por R$ 360. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #Formatura",
   "arquivos": [
-   "eeed6a2a5fa8115e.mp4"
-  ]
- },
- {
-  "id": "SPA|202612021000|Reel|10h_REEL_formaturas",
-  "loja": "SPA",
-  "quando": "2026-12-02T10:00",
-  "fmt": "Reel",
-  "nome": "Reel Formaturas (pacote completo R$ 360)",
-  "status": "AUTO",
-  "legenda": "Novidade para a formatura! 🎓 Pacote completo com maquiagem, penteado e Renove-se, a massagem de 45 min do Fast Spa Limão, por R$ 360. Pergunte na recepção. 🩵 Massagem é um cuidado complementar e não substitui acompanhamento de saúde. #FastSpaLimao #Formatura",
-  "arquivos": [
-   "a91cfba69aa16f43.mp4"
+   "5ef713ca04261b2b.mp4"
   ]
  },
  {
@@ -206,6 +194,18 @@
   "legenda": "",
   "arquivos": [
    "3c220b2b5aa60593.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612021045|Reel|10h45_REEL_formaturas",
+  "loja": "SPA",
+  "quando": "2026-12-02T10:45",
+  "fmt": "Reel",
+  "nome": "Reel Formaturas (pacote completo R$ 360)",
+  "status": "AUTO",
+  "legenda": "Novidade para a formatura! 🎓 Pacote completo com maquiagem, penteado e Renove-se, a massagem de 45 min do Fast Spa Limão, por R$ 360. Pergunte na recepção. 🩵 Massagem é um cuidado complementar e não substitui acompanhamento de saúde. #FastSpaLimao #Formatura",
+  "arquivos": [
+   "8e53f8d07f98eb0a.mp4"
   ]
  },
  {
@@ -257,9 +257,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612021530|Story|15h30_STORY_enquete-como-esta-a-sua-agenda-de-final",
+  "id": "ESCOVA|202612021930|Story|15h30_STORY_enquete-como-esta-a-sua-agenda-de-final",
   "loja": "ESCOVA",
-  "quando": "2026-12-02T15:30",
+  "quando": "2026-12-02T19:30",
   "fmt": "Story",
   "nome": "Enquete: como está a sua agenda de final de ano?",
   "status": "AUTO",
@@ -317,15 +317,15 @@
   ]
  },
  {
-  "id": "SPA|202612031200|Feed|12h_FEED_dê-uma-pausa-(natal)",
+  "id": "SPA|202612031200|Feed|12h_FEED_natal-franquia-02-12",
   "loja": "SPA",
   "quando": "2026-12-03T12:00",
   "fmt": "Feed",
-  "nome": "Dê uma pausa (Natal)",
+  "nome": "Natal: inclua você (franquia)",
   "status": "AUTO",
-  "legenda": "O presente muda tudo 🩵\nNeste Natal, dê uma pausa: a quem você ama ou a você. No Fast Spa Limão você chega como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #Autocuidado #BemEstar",
+  "legenda": "Entre escolher os presentes, organizar os encontros e concluir tudo o que ficou para dezembro, talvez você tenha deixado o próprio cuidado para depois.\n\nMas você também merece receber um pouco da atenção que dedica a quem ama. Uma pausa na agenda, um momento para relaxar e sentir que, agora, alguém está cuidando de você.\n\nNeste Natal, inclua você nos seus gestos de carinho. 🩵\nSem hora marcada! ✨\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #PostFastSpa",
   "arquivos": [
-   "a7f631974c82a2b8.jpg"
+   "2ceb81cfc00fd96b.jpg"
   ]
  },
  {
@@ -341,51 +341,27 @@
   ]
  },
  {
-  "id": "SPA|202612031230|Story|12h30_STORY_empresas-n-3",
+  "id": "SPA|202612031230|Story|12h30_STORY_natal-franquia-02-12",
   "loja": "SPA",
   "quando": "2026-12-03T12:30",
   "fmt": "Story",
-  "nome": "Empresas nº 3",
+  "nome": "Natal: dezembro enche a agenda (franquia)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "5e2bd76978001549.jpg"
+   "4549fe070b671f78.jpg"
   ]
  },
  {
-  "id": "ESCOVA|202612031530|Story|15h30_STORY_estoura-balao-acima-de-r-200",
+  "id": "ESCOVA|202612031930|Story|15h30_STORY_estoura-balao-acima-de-r-200",
   "loja": "ESCOVA",
-  "quando": "2026-12-03T15:30",
+  "quando": "2026-12-03T19:30",
   "fmt": "Story",
   "nome": "Estoura Balão (acima de R$ 200)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
    "583d26fca98b233b.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612031800|Reel|reel_7724",
-  "loja": "ESCOVA",
-  "quando": "2026-12-03T18:00",
-  "fmt": "Reel",
-  "nome": "Reel do videomaker: Premium Repair, Detox e Lavagem (IMG_7724)",
-  "status": "AUTO",
-  "legenda": "Na sua próxima escova, peça uma lavagem. 💛\nPremium Repair e Detox no lavatório, com a gente.\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
-  "arquivos": [
-   "71848b38d649642f.mp4"
-  ]
- },
- {
-  "id": "ESCOVA|202612032030|Reel|20h30_REEL_desafio-ao-galo",
-  "loja": "ESCOVA",
-  "quando": "2026-12-03T20:30",
-  "fmt": "Reel",
-  "nome": "Reel Desafio ao Galo (conjunto Escova + Spa, collab)",
-  "status": "AUTO",
-  "legenda": "Fast Escova Limão 💛 e Fast Spa Limão 🩵 juntas no Desafio ao Galo! 🏆 A gente patrocina o campeonato, e o Fast Spa levou massagem para os atletas. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Escova Limão: Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #FastSpaLimao #DesafioAoGalo",
-  "arquivos": [
-   "0b107e9957dcff79.mp4"
   ]
  },
  {
@@ -425,15 +401,15 @@
   ]
  },
  {
-  "id": "SPA|202612041130|Story|11h30_STORY_avaliacao-do-google",
+  "id": "SPA|202612041130|Story|11h30_STORY_natal-franquia-02-12",
   "loja": "SPA",
   "quando": "2026-12-04T11:30",
   "fmt": "Story",
-  "nome": "Avaliação do Google",
+  "nome": "Natal: presente para você (franquia)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "a4a08d24a3bfd4a4.jpg"
+   "fb709c37ce531dee.jpg"
   ]
  },
  {
@@ -466,18 +442,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612041530|Story|15h30_STORY_cartao-fidelidade-selos",
-  "loja": "ESCOVA",
-  "quando": "2026-12-04T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade: selos",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "73095da92b67f678.jpg"
-  ]
- },
- {
   "id": "ESCOVA|202612041900|Reel|19h_REEL_natal-presente-muda-tudo-franquia",
   "loja": "ESCOVA",
   "quando": "2026-12-04T19:00",
@@ -487,6 +451,18 @@
   "legenda": "O Natal chegou na Fast Escova Limão com novidades para presentear e aproveitar cada momento. 🎄✨\nÁrvore Premiada, Lenços Colecionáveis, Cartão Fidelidade de Natal, Kit Travel Premium Repair e Plano Anual: pergunte na recepção.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscova #OPresenteMudaTudo #PostFastEscova",
   "arquivos": [
    "4b510df956d6cda0.mp4"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612041930|Story|15h30_STORY_cartao-fidelidade-selos",
+  "loja": "ESCOVA",
+  "quando": "2026-12-04T19:30",
+  "fmt": "Story",
+  "nome": "Cartão Fidelidade: selos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "73095da92b67f678.jpg"
   ]
  },
  {
@@ -550,30 +526,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612051530|Story|15h30_STORY_cartao-fidelidade-peca-o-seu",
-  "loja": "ESCOVA",
-  "quando": "2026-12-05T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade: peça o seu",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "7580ea17640181a0.jpg"
-  ]
- },
- {
-  "id": "SPA|202612051530|Story|15h30_STORY_formanda-pronta",
-  "loja": "SPA",
-  "quando": "2026-12-05T15:30",
-  "fmt": "Story",
-  "nome": "Formanda Pronta",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "74b3832285777dbd.jpg"
-  ]
- },
- {
   "id": "ESCOVA|202612051830|Story|18h30_STORY_aviso-de-vespera-domingo-9h-s-15h",
   "loja": "ESCOVA",
   "quando": "2026-12-05T18:30",
@@ -598,6 +550,30 @@
   ]
  },
  {
+  "id": "SPA|202612051900|Story|19h_STORY_natal-franquia-02-12",
+  "loja": "SPA",
+  "quando": "2026-12-05T19:00",
+  "fmt": "Story",
+  "nome": "Natal: deixe a gente cuidar (franquia)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "1bc8f01aceb7a057.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612051930|Story|15h30_STORY_cartao-fidelidade-peca-o-seu",
+  "loja": "ESCOVA",
+  "quando": "2026-12-05T19:30",
+  "fmt": "Story",
+  "nome": "Cartão Fidelidade: peça o seu",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "7580ea17640181a0.jpg"
+  ]
+ },
+ {
   "id": "SPA|202612052000|Reel|20h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
   "loja": "SPA",
   "quando": "2026-12-05T20:00",
@@ -606,7 +582,7 @@
   "status": "AUTO",
   "legenda": "Tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir.",
   "arquivos": [
-   "108745be4f6b8a97.mp4"
+   "1e0530cac7bdb2b0.mp4"
   ]
  },
  {
@@ -673,18 +649,6 @@
   ]
  },
  {
-  "id": "SPA|202612061230|Story|12h30_STORY_meme-pausa-dezembro",
-  "loja": "SPA",
-  "quando": "2026-12-06T12:30",
-  "fmt": "Story",
-  "nome": "Story meme: Dezembro \"só mais uma semana\"",
-  "status": "AUTO",
-  "legenda": "Dezembro: “só mais uma semana”. Seu corpo: pausa, por favor. 🩵 Pergunte na recepção do Fast Spa Limão. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
-  "arquivos": [
-   "904d37d177cdb47b.jpg"
-  ]
- },
- {
   "id": "SPA|202612061230|Feed|12h30_FEED_carrossel-horarios-fim-de-ano",
   "loja": "SPA",
   "quando": "2026-12-06T12:30",
@@ -697,6 +661,18 @@
    "2b4d73c0ca038760.jpg",
    "f8a7cab0074d80a6.jpg",
    "2e59f93dc0a5f8db.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612061230|Story|12h30_STORY_natal-franquia-02-12",
+  "loja": "SPA",
+  "quando": "2026-12-06T12:30",
+  "fmt": "Story",
+  "nome": "Natal: seu momento de cuidado, vídeo (franquia)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "47b765aa90844bc0.mp4"
   ]
  },
  {
@@ -784,30 +760,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612071530|Story|15h30_STORY_estoura-balao-acima-de-r-200",
-  "loja": "ESCOVA",
-  "quando": "2026-12-07T15:30",
-  "fmt": "Story",
-  "nome": "Estoura Balão (acima de R$ 200)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "5a63d5f94c9cb55b.jpg"
-  ]
- },
- {
-  "id": "SPA|202612071530|Story|15h30_STORY_vale-amigo-secreto",
-  "loja": "SPA",
-  "quando": "2026-12-07T15:30",
-  "fmt": "Story",
-  "nome": "Vale Amigo Secreto",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "44174f87c8a26398.jpg"
-  ]
- },
- {
   "id": "ESCOVA|202612071830|Story|18h30_STORY_aviso-de-vespera-domingo-9h-s-15h",
   "loja": "ESCOVA",
   "quando": "2026-12-07T18:30",
@@ -832,6 +784,18 @@
   ]
  },
  {
+  "id": "ESCOVA|202612071930|Story|15h30_STORY_estoura-balao-acima-de-r-200",
+  "loja": "ESCOVA",
+  "quando": "2026-12-07T19:30",
+  "fmt": "Story",
+  "nome": "Estoura Balão (acima de R$ 200)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "5a63d5f94c9cb55b.jpg"
+  ]
+ },
+ {
   "id": "ESCOVA|202612072030|Reel|20h30_REEL_reel-condições-de-natal-(vídeo-da-franquia,-áudio-original)",
   "loja": "ESCOVA",
   "quando": "2026-12-07T20:30",
@@ -840,7 +804,19 @@
   "status": "AUTO",
   "legenda": "Condições especiais de Natal na Fast Escova Limão. 🎄 Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
   "arquivos": [
-   "8c5d27b910ffb1e4.mp4"
+   "db00b9e8aaaebb79.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612072030|Story|15h30_STORY_vale-amigo-secreto",
+  "loja": "SPA",
+  "quando": "2026-12-07T20:30",
+  "fmt": "Story",
+  "nome": "Vale Amigo Secreto",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "44174f87c8a26398.jpg"
   ]
  },
  {
@@ -904,15 +880,27 @@
   ]
  },
  {
-  "id": "ESCOVA|202612081530|Story|15h30_STORY_cartao-fidelidade-ja-tem-2-selos",
+  "id": "ESCOVA|202612081930|Story|15h30_STORY_cartao-fidelidade-ja-tem-2-selos",
   "loja": "ESCOVA",
-  "quando": "2026-12-08T15:30",
+  "quando": "2026-12-08T19:30",
   "fmt": "Story",
   "nome": "Cartão Fidelidade: já tem 2 selos?",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
    "98800ae5779f5e86.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612082000|Reel|20h_REEL_diferencial",
+  "loja": "SPA",
+  "quando": "2026-12-08T20:00",
+  "fmt": "Reel",
+  "nome": "Reel diferencial (videomaker)",
+  "status": "AUTO",
+  "legenda": "Um spa urbano, sem hora marcada, no seu tempo. 🩵 Entre um compromisso e outro, uma pausa pra desacelerar. #FastSpaLimao",
+  "arquivos": [
+   "c3becc932897118b.mp4"
   ]
  },
  {
@@ -924,7 +912,7 @@
   "status": "AUTO",
   "legenda": "O presente de Natal que dura o ano inteiro. 💛 Plano Anual de Natal: 12 escovas + 12 serviços de unha (pé ou mão). De presente: 12 hidratações e 4 produtos de lançamento ao longo do ano. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PlanoAnual",
   "arquivos": [
-   "e056df77e873cff9.mp4"
+   "df38c4dcd10c126f.mp4"
   ]
  },
  {
@@ -1000,9 +988,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612091530|Story|15h30_STORY_plano-anual",
+  "id": "ESCOVA|202612091930|Story|15h30_STORY_plano-anual",
   "loja": "ESCOVA",
-  "quando": "2026-12-09T15:30",
+  "quando": "2026-12-09T19:30",
   "fmt": "Story",
   "nome": "Plano Anual",
   "status": "AUTO",
@@ -1012,9 +1000,9 @@
   ]
  },
  {
-  "id": "SPA|202612091530|Story|15h30_STORY_cartao-presente-unissex",
+  "id": "SPA|202612092030|Story|15h30_STORY_cartao-presente-unissex",
   "loja": "SPA",
-  "quando": "2026-12-09T15:30",
+  "quando": "2026-12-09T20:30",
   "fmt": "Story",
   "nome": "Cartão Presente (unissex)",
   "status": "AUTO",
@@ -1084,31 +1072,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612101530|Story|15h30_STORY_kit-travel-premium-repair",
-  "loja": "ESCOVA",
-  "quando": "2026-12-10T15:30",
-  "fmt": "Story",
-  "nome": "Kit Travel Premium Repair",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "ebbef18f5f587626.jpg"
-  ]
- },
- {
-  "id": "SPA|202612101530|Story|15h30_STORY_empresas-artes-2-e-3",
-  "loja": "SPA",
-  "quando": "2026-12-10T15:30",
-  "fmt": "Story",
-  "nome": "Empresas (artes 2 e 3)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "44dc125d1e7ac6ca.jpg",
-   "9fbb36540cbd7b04.jpg"
-  ]
- },
- {
   "id": "SPA|202612101800|Story|18h_STORY_plano-anual-foto-do-spa-(story)",
   "loja": "SPA",
   "quando": "2026-12-10T18:00",
@@ -1130,6 +1093,31 @@
   "legenda": "Peça uma lavagem na sua próxima escova. 💛\nPremium Repair e Detox no lavatório, com a gente.\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
   "arquivos": [
    "45917ea538746138.mp4"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612101930|Story|15h30_STORY_kit-travel-premium-repair",
+  "loja": "ESCOVA",
+  "quando": "2026-12-10T19:30",
+  "fmt": "Story",
+  "nome": "Kit Travel Premium Repair",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "ebbef18f5f587626.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612102030|Story|15h30_STORY_empresas-artes-2-e-3",
+  "loja": "SPA",
+  "quando": "2026-12-10T20:30",
+  "fmt": "Story",
+  "nome": "Empresas (artes 2 e 3)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "44dc125d1e7ac6ca.jpg",
+   "9fbb36540cbd7b04.jpg"
   ]
  },
  {
@@ -1205,9 +1193,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612111530|Story|15h30_STORY_lencos-exclusivos",
+  "id": "ESCOVA|202612111930|Story|15h30_STORY_lencos-exclusivos",
   "loja": "ESCOVA",
-  "quando": "2026-12-11T15:30",
+  "quando": "2026-12-11T19:30",
   "fmt": "Story",
   "nome": "Lenços Exclusivos",
   "status": "AUTO",
@@ -1217,9 +1205,21 @@
   ]
  },
  {
-  "id": "SPA|202612111530|Story|15h30_STORY_vale-para-dois",
+  "id": "SPA|202612112000|Reel|20h_REEL_dores-do-dia",
   "loja": "SPA",
-  "quando": "2026-12-11T15:30",
+  "quando": "2026-12-11T20:00",
+  "fmt": "Reel",
+  "nome": "Reel dores do dia (videomaker)",
+  "status": "AUTO",
+  "legenda": "Pescoço tenso, pernas cansadas depois de um dia puxado? 🩵 Conheça as opções do Fast Spa Limão. Sem hora marcada: chame no direct. #FastSpaLimao",
+  "arquivos": [
+   "b6d0fc5e4d8df11e.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612112030|Story|15h30_STORY_vale-para-dois",
+  "loja": "SPA",
+  "quando": "2026-12-11T20:30",
   "fmt": "Story",
   "nome": "Vale Para Dois",
   "status": "AUTO",
@@ -1293,18 +1293,6 @@
   ]
  },
  {
-  "id": "SPA|202612121530|Story|15h30_STORY_arvore-premiada",
-  "loja": "SPA",
-  "quando": "2026-12-12T15:30",
-  "fmt": "Story",
-  "nome": "Árvore Premiada",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "4929a35a44e43070.jpg"
-  ]
- },
- {
   "id": "ESCOVA|202612121830|Story|18h30_STORY_aviso-de-vespera-domingo-9h-s-15h",
   "loja": "ESCOVA",
   "quando": "2026-12-12T18:30",
@@ -1337,7 +1325,19 @@
   "status": "AUTO",
   "legenda": "Premium Repair 💛 O tratamento que cuida dos fios por inteiro: hidrata, nutre e repara. Conheça na Fast Escova, sem hora marcada. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #PremiumRepair",
   "arquivos": [
-   "a26f4c4d0b9a0ca3.mp4"
+   "96d95f02aa4b2fda.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612122030|Story|15h30_STORY_arvore-premiada",
+  "loja": "SPA",
+  "quando": "2026-12-12T20:30",
+  "fmt": "Story",
+  "nome": "Árvore Premiada",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "4929a35a44e43070.jpg"
   ]
  },
  {
@@ -1473,9 +1473,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612141530|Story|15h30_STORY_amigo-secreto",
+  "id": "ESCOVA|202612141930|Story|15h30_STORY_amigo-secreto",
   "loja": "ESCOVA",
-  "quando": "2026-12-14T15:30",
+  "quando": "2026-12-14T19:30",
   "fmt": "Story",
   "nome": "Amigo secreto (presente em qualquer serviço)",
   "status": "AUTO",
@@ -1485,9 +1485,21 @@
   ]
  },
  {
-  "id": "SPA|202612141530|Story|15h30_STORY_desincha",
+  "id": "ESCOVA|202612142030|Reel|20h30_REEL_amigo-secreto",
+  "loja": "ESCOVA",
+  "quando": "2026-12-14T20:30",
+  "fmt": "Reel",
+  "nome": "Reel amigo secreto (videomaker)",
+  "status": "AUTO",
+  "legenda": "Amigo secreto chegando e sem ideia? 💛 No vale-presente da Fast Escova Limão, quem recebe escolhe o cuidado. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ValePresente #AmigoSecreto",
+  "arquivos": [
+   "05a1639196a17ded.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612142030|Story|15h30_STORY_desincha",
   "loja": "SPA",
-  "quando": "2026-12-14T15:30",
+  "quando": "2026-12-14T20:30",
   "fmt": "Story",
   "nome": "Desincha",
   "status": "AUTO",
@@ -1569,9 +1581,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612151530|Story|15h30_STORY_confira-o-regulamento-da-campanha",
+  "id": "ESCOVA|202612151930|Story|15h30_STORY_confira-o-regulamento-da-campanha",
   "loja": "ESCOVA",
-  "quando": "2026-12-15T15:30",
+  "quando": "2026-12-15T19:30",
   "fmt": "Story",
   "nome": "Confira o regulamento da campanha",
   "status": "AUTO",
@@ -1581,15 +1593,15 @@
   ]
  },
  {
-  "id": "SPA|202612151530|Story|15h30_STORY_cartao-presente-unissex",
+  "id": "SPA|202612152000|Reel|20h_REEL_neuro-relax",
   "loja": "SPA",
-  "quando": "2026-12-15T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Presente (unissex)",
+  "quando": "2026-12-15T20:00",
+  "fmt": "Reel",
+  "nome": "Reel neuro relax (videomaker)",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "Na correria, a gente nem percebe a tensão no pescoço e nos ombros. 🩵 Conheça o Neuro Relax no Fast Spa Limão. Não precisa agendar. #FastSpaLimao",
   "arquivos": [
-   "47259b34ed646f0c.jpg"
+   "0366177b63304b76.mp4"
   ]
  },
  {
@@ -1601,7 +1613,19 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "0154286110c05892.mp4"
+   "f21ac669b4ddc0f1.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612152030|Story|15h30_STORY_cartao-presente-unissex",
+  "loja": "SPA",
+  "quando": "2026-12-15T20:30",
+  "fmt": "Story",
+  "nome": "Cartão Presente (unissex)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "47259b34ed646f0c.jpg"
   ]
  },
  {
@@ -1677,9 +1701,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612161530|Story|15h30_STORY_estoura-balao-acima-de-r-200",
+  "id": "ESCOVA|202612161930|Story|15h30_STORY_estoura-balao-acima-de-r-200",
   "loja": "ESCOVA",
-  "quando": "2026-12-16T15:30",
+  "quando": "2026-12-16T19:30",
   "fmt": "Story",
   "nome": "Estoura Balão (acima de R$ 200)",
   "status": "AUTO",
@@ -1689,9 +1713,9 @@
   ]
  },
  {
-  "id": "SPA|202612161530|Story|15h30_STORY_cartao-presente-unissex",
+  "id": "SPA|202612162030|Story|15h30_STORY_cartao-presente-unissex",
   "loja": "SPA",
-  "quando": "2026-12-16T15:30",
+  "quando": "2026-12-16T20:30",
   "fmt": "Story",
   "nome": "Cartão Presente (unissex)",
   "status": "AUTO",
@@ -1761,9 +1785,21 @@
   ]
  },
  {
-  "id": "ESCOVA|202612171530|Story|15h30_STORY_plano-anual",
+  "id": "SPA|202612171700|Story|17h_STORY_retrospectiva-corpo-2026",
+  "loja": "SPA",
+  "quando": "2026-12-17T17:00",
+  "fmt": "Story",
+  "nome": "Story Retrospectiva do corpo 2026 (pausa)",
+  "status": "AUTO",
+  "legenda": "O que seu corpo aguentou em 2026? Feche o ano com uma pausa. 🩵 Pergunte na recepção do Fast Spa Limão. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "345612d8c35a9815.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612171930|Story|15h30_STORY_plano-anual",
   "loja": "ESCOVA",
-  "quando": "2026-12-17T15:30",
+  "quando": "2026-12-17T19:30",
   "fmt": "Story",
   "nome": "Plano Anual",
   "status": "AUTO",
@@ -1773,27 +1809,15 @@
   ]
  },
  {
-  "id": "SPA|202612171530|Story|15h30_STORY_vale-para-dois",
+  "id": "SPA|202612172030|Story|15h30_STORY_vale-para-dois",
   "loja": "SPA",
-  "quando": "2026-12-17T15:30",
+  "quando": "2026-12-17T20:30",
   "fmt": "Story",
   "nome": "Vale Para Dois",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
    "b87b79acdf2b9f1d.jpg"
-  ]
- },
- {
-  "id": "SPA|202612171700|Story|17h_STORY_retrospectiva-corpo-2026",
-  "loja": "SPA",
-  "quando": "2026-12-17T17:00",
-  "fmt": "Story",
-  "nome": "Story Retrospectiva do corpo 2026 (pausa)",
-  "status": "AUTO",
-  "legenda": "O que seu corpo aguentou em 2026? Feche o ano com uma pausa. 🩵 Pergunte na recepção do Fast Spa Limão. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
-  "arquivos": [
-   "7827e5be080f91e8.jpg"
   ]
  },
  {
@@ -1871,18 +1895,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612181530|Story|15h30_STORY_kit-travel-premium-repair",
-  "loja": "ESCOVA",
-  "quando": "2026-12-18T15:30",
-  "fmt": "Story",
-  "nome": "Kit Travel Premium Repair",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "278b09083a148207.jpg"
-  ]
- },
- {
   "id": "SPA|202612181700|Story|17h_STORY_reserva-story-17h",
   "loja": "SPA",
   "quando": "2026-12-18T17:00",
@@ -1895,6 +1907,30 @@
   ]
  },
  {
+  "id": "ESCOVA|202612181930|Story|15h30_STORY_kit-travel-premium-repair",
+  "loja": "ESCOVA",
+  "quando": "2026-12-18T19:30",
+  "fmt": "Story",
+  "nome": "Kit Travel Premium Repair",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "278b09083a148207.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612182000|Reel|20h_REEL_como-surgiu",
+  "loja": "SPA",
+  "quando": "2026-12-18T20:00",
+  "fmt": "Reel",
+  "nome": "Reel como surgiu (videomaker)",
+  "status": "AUTO",
+  "legenda": "Você pergunta, a gente responde: como o Fast Spa nasceu. 🩵 #FastSpaLimao",
+  "arquivos": [
+   "6cb021b54a524bdc.mp4"
+  ]
+ },
+ {
   "id": "ESCOVA|202612182030|Reel|20h30_REEL_reel-ugc-mônica-premium-repair-(vídeo-da-franquia)",
   "loja": "ESCOVA",
   "quando": "2026-12-18T20:30",
@@ -1903,7 +1939,7 @@
   "status": "AUTO",
   "legenda": "Premium Repair na Fast Escova Limão. 💛 Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #PremiumRepair",
   "arquivos": [
-   "ee7b42e84e774146.mp4"
+   "12fc15d9567cd832.mp4"
   ]
  },
  {
@@ -1958,30 +1994,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612191530|Story|15h30_STORY_cartao-fidelidade",
-  "loja": "ESCOVA",
-  "quando": "2026-12-19T15:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "9cac9c923df21545.jpg"
-  ]
- },
- {
-  "id": "SPA|202612191530|Story|15h30_STORY_desincha",
-  "loja": "SPA",
-  "quando": "2026-12-19T15:30",
-  "fmt": "Story",
-  "nome": "Desincha",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "be32bbd2ba52832e.jpg"
-  ]
- },
- {
   "id": "ESCOVA|202612191830|Story|18h30_STORY_aviso-de-vespera-domingo-9h-s-15h",
   "loja": "ESCOVA",
   "quando": "2026-12-19T18:30",
@@ -2003,6 +2015,30 @@
   "legenda": "",
   "arquivos": [
    "5bce11ead7a14a20.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612191930|Story|15h30_STORY_cartao-fidelidade",
+  "loja": "ESCOVA",
+  "quando": "2026-12-19T19:30",
+  "fmt": "Story",
+  "nome": "Cartão Fidelidade",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "9cac9c923df21545.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612192030|Story|15h30_STORY_desincha",
+  "loja": "SPA",
+  "quando": "2026-12-19T20:30",
+  "fmt": "Story",
+  "nome": "Desincha",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "be32bbd2ba52832e.jpg"
   ]
  },
  {
@@ -2084,9 +2120,9 @@
   ]
  },
  {
-  "id": "SPA|202612201530|Story|15h30_STORY_plano-anual-segunda-foto-do-spa-(story)",
+  "id": "SPA|202612202030|Story|15h30_STORY_plano-anual-segunda-foto-do-spa-(story)",
   "loja": "SPA",
-  "quando": "2026-12-20T15:30",
+  "quando": "2026-12-20T20:30",
   "fmt": "Story",
   "nome": "Plano Anual (10 + 2): segundo story",
   "status": "AUTO",
@@ -2168,9 +2204,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612211530|Story|15h30_STORY_lencos-exclusivos",
+  "id": "ESCOVA|202612211930|Story|15h30_STORY_lencos-exclusivos",
   "loja": "ESCOVA",
-  "quando": "2026-12-21T15:30",
+  "quando": "2026-12-21T19:30",
   "fmt": "Story",
   "nome": "Lenços Exclusivos",
   "status": "AUTO",
@@ -2180,9 +2216,21 @@
   ]
  },
  {
-  "id": "SPA|202612211530|Story|15h30_STORY_pele-de-reveillon",
+  "id": "ESCOVA|202612212030|Reel|20h30_REEL_kit-travel",
+  "loja": "ESCOVA",
+  "quando": "2026-12-21T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Kit Travel (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Comprei para presentear, mas já quero ficar com ele. E agora? 😂💛\n\nO Kit Travel Premium Repair reúne shampoo, máscara reparadora instantânea e uma nécessaire dourada irresistível, perfeita para levar seus cuidados capilares a qualquer lugar.\n\nNeste Natal, escolha um presente que dá vontade de ganhar também.\n\nNa dúvida, leve dois: um para presentear e outro para você! ✨\n\nAv. Dep. Emílio Carlos, 358 #FastEscovaLimao #PostFastEscova",
+  "arquivos": [
+   "f9b8f5a23cd8fd4a.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612212030|Story|15h30_STORY_pele-de-reveillon",
   "loja": "SPA",
-  "quando": "2026-12-21T15:30",
+  "quando": "2026-12-21T20:30",
   "fmt": "Story",
   "nome": "Pele de Réveillon",
   "status": "AUTO",
@@ -2264,9 +2312,21 @@
   ]
  },
  {
-  "id": "SPA|202612221530|Story|15h30_STORY_arvore-premiada",
+  "id": "SPA|202612222000|Reel|20h_REEL_ambiente",
   "loja": "SPA",
-  "quando": "2026-12-22T15:30",
+  "quando": "2026-12-22T20:00",
+  "fmt": "Reel",
+  "nome": "Reel ambiente (videomaker)",
+  "status": "AUTO",
+  "legenda": "Luz baixa, silêncio e um espaço pensado pra desacelerar. 🩵 Sem hora marcada. #FastSpaLimao",
+  "arquivos": [
+   "46e8ceb272804fb1.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612222030|Story|15h30_STORY_arvore-premiada",
+  "loja": "SPA",
+  "quando": "2026-12-22T20:30",
   "fmt": "Story",
   "nome": "Árvore Premiada",
   "status": "AUTO",
@@ -2348,9 +2408,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612231530|Story|15h30_STORY_confira-o-regulamento-da-campanha",
+  "id": "ESCOVA|202612231930|Story|15h30_STORY_confira-o-regulamento-da-campanha",
   "loja": "ESCOVA",
-  "quando": "2026-12-23T15:30",
+  "quando": "2026-12-23T19:30",
   "fmt": "Story",
   "nome": "Confira o regulamento da campanha",
   "status": "AUTO",
@@ -2360,9 +2420,9 @@
   ]
  },
  {
-  "id": "SPA|202612231530|Story|15h30_STORY_vale-amigo-secreto",
+  "id": "SPA|202612232030|Story|15h30_STORY_vale-amigo-secreto",
   "loja": "SPA",
-  "quando": "2026-12-23T15:30",
+  "quando": "2026-12-23T20:30",
   "fmt": "Story",
   "nome": "Vale Amigo Secreto",
   "status": "AUTO",
@@ -2504,18 +2564,6 @@
   ]
  },
  {
-  "id": "SPA|202612261530|Story|15h30_STORY_desincha",
-  "loja": "SPA",
-  "quando": "2026-12-26T15:30",
-  "fmt": "Story",
-  "nome": "Desincha",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "4d77ee9fc4a2c823.jpg"
-  ]
- },
- {
   "id": "ESCOVA|202612261830|Story|18h30_STORY_aviso-de-vespera-domingo-9h-s-15h",
   "loja": "ESCOVA",
   "quando": "2026-12-26T18:30",
@@ -2537,6 +2585,18 @@
   "legenda": "",
   "arquivos": [
    "610ea9e076c78621.jpg"
+  ]
+ },
+ {
+  "id": "SPA|202612262030|Story|15h30_STORY_desincha",
+  "loja": "SPA",
+  "quando": "2026-12-26T20:30",
+  "fmt": "Story",
+  "nome": "Desincha",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "4d77ee9fc4a2c823.jpg"
   ]
  },
  {
@@ -2696,9 +2756,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612281530|Story|15h30_STORY_estoura-balao-ultima-semana",
+  "id": "ESCOVA|202612281930|Story|15h30_STORY_estoura-balao-ultima-semana",
   "loja": "ESCOVA",
-  "quando": "2026-12-28T15:30",
+  "quando": "2026-12-28T19:30",
   "fmt": "Story",
   "nome": "Estoura Balão: última semana",
   "status": "AUTO",
@@ -2708,9 +2768,9 @@
   ]
  },
  {
-  "id": "SPA|202612281530|Story|15h30_STORY_pele-de-reveillon",
+  "id": "SPA|202612282030|Story|15h30_STORY_pele-de-reveillon",
   "loja": "SPA",
-  "quando": "2026-12-28T15:30",
+  "quando": "2026-12-28T20:30",
   "fmt": "Story",
   "nome": "Pele de Réveillon",
   "status": "AUTO",
@@ -2792,9 +2852,33 @@
   ]
  },
  {
-  "id": "SPA|202612291530|Story|15h30_STORY_plano-anual-29-12",
+  "id": "SPA|202612292000|Reel|20h_REEL_por-que-importa",
   "loja": "SPA",
-  "quando": "2026-12-29T15:30",
+  "quando": "2026-12-29T20:00",
+  "fmt": "Reel",
+  "nome": "Reel por que importa (videomaker)",
+  "status": "AUTO",
+  "legenda": "Terapias corporais na rotina ajudam a aliviar tensões, relaxar e trazer bem-estar. 🩵 Fast Spa Limão, sem hora marcada. #FastSpaLimao",
+  "arquivos": [
+   "587ee8c2b61ac495.mp4"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612292030|Reel|20h30_REEL_passeio-salao",
+  "loja": "ESCOVA",
+  "quando": "2026-12-29T20:30",
+  "fmt": "Reel",
+  "nome": "Reel passeio salao (videomaker)",
+  "status": "AUTO",
+  "legenda": "Cada detalhe pensado pra você ficar linda no seu tempo. 💛 Sem hora marcada. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao",
+  "arquivos": [
+   "20ebbac93871299c.mp4"
+  ]
+ },
+ {
+  "id": "SPA|202612292030|Story|15h30_STORY_plano-anual-29-12",
+  "loja": "SPA",
+  "quando": "2026-12-29T20:30",
   "fmt": "Story",
   "nome": "Plano Anual: 10 terapias + 2",
   "status": "AUTO",
@@ -2876,9 +2960,9 @@
   ]
  },
  {
-  "id": "ESCOVA|202612301530|Story|15h30_STORY_reserva-story-15h30",
+  "id": "ESCOVA|202612301930|Story|15h30_STORY_reserva-story-15h30",
   "loja": "ESCOVA",
-  "quando": "2026-12-30T15:30",
+  "quando": "2026-12-30T19:30",
   "fmt": "Story",
   "nome": "Reserva: Story 15h30",
   "status": "AUTO",
@@ -2888,9 +2972,9 @@
   ]
  },
  {
-  "id": "SPA|202612301530|Story|15h30_STORY_desincha",
+  "id": "SPA|202612302030|Story|15h30_STORY_desincha",
   "loja": "SPA",
-  "quando": "2026-12-30T15:30",
+  "quando": "2026-12-30T20:30",
   "fmt": "Story",
   "nome": "Desincha",
   "status": "AUTO",

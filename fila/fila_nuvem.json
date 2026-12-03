@@ -490,39 +490,33 @@
   ]
  },
  {
-  "id": "ESCOVA|202612051100|Reel|reel_0901",
-  "loja": "ESCOVA",
-  "quando": "2026-12-05T11:00",
-  "fmt": "Reel",
-  "nome": "Reel do videomaker: Seu estresse pode ser falta disso (IMG_0901)",
-  "status": "AUTO",
-  "legenda": "Você sabia que talvez seu estresse seja falta disso aqui? 💛\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
-  "arquivos": [
-   "b9ac3b0ea4747375.mp4"
-  ]
- },
- {
-  "id": "SPA|202612051200|Feed|12h_FEED_formanda-pronta-(spa,-padrão-n",
+  "id": "SPA|202612051200|Feed|12h_FEED_carrossel-semana-pesada",
   "loja": "SPA",
   "quando": "2026-12-05T12:00",
   "fmt": "Feed",
-  "nome": "Formanda Pronta (Spa, padrão novo)",
+  "nome": "Carrossel Semana pesada nas costas? (homens, miofascial)",
   "status": "AUTO",
-  "legenda": "Formanda pronta. 🩵 Massagem para tirar a tensão do dia, antes da festa. Sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #Autocuidado #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
+  "legenda": "Semana pesada nas costas? 🩵 Treino, trânsito, horas no computador: o corpo sente. A massagem miofascial trabalha com pressão firme nos pontos de tensão. Chega e escolhe a terapia na recepção. Pode vir como está.\n\nFast Spa Limão · Av. Dep. Emílio Carlos\n#FastSpaLimao #FastSpa #SemHoraMarcada #Massagem #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "8c14524c0cbf2431.jpg"
+   "8e9b3463c73fd876.jpg",
+   "19f485dfbb7c44a3.jpg",
+   "d50bbab3439593f7.jpg",
+   "cca2dc38f8821183.jpg"
   ]
  },
  {
-  "id": "ESCOVA|202612051230|Feed|12h30_FEED_a-cada-4-visitas-uma-lavada-detox-em-jan",
+  "id": "ESCOVA|202612051230|Feed|12h30_FEED_carrossel-festa-hoje",
   "loja": "ESCOVA",
   "quando": "2026-12-05T12:30",
   "fmt": "Feed",
-  "nome": "A cada 4 visitas, uma Lavada Detox em janeiro",
+  "nome": "Carrossel Festa hoje? (fotos reais, teste contra cartão)",
   "status": "AUTO",
-  "legenda": "A cada 4 visitas, uma Lavada Detox de presente em janeiro. 💛 Peça o seu Cartão Fidelidade de Natal na recepção. Escova, sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
+  "legenda": "Festa hoje e o cabelo não colaborou? 💛 Passa na Fast Escova Limão antes: escova, make e unha no mesmo lugar. Sem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #Limao",
   "arquivos": [
-   "ae0fca9fab19e4cb.jpg"
+   "97f23bc9b55d84f9.jpg",
+   "23004a14f9fed421.jpg",
+   "3231464f5c50a0b2.jpg",
+   "12dd6bd57cef73be.jpg"
   ]
  },
  {
@@ -571,18 +565,6 @@
   "legenda": "",
   "arquivos": [
    "7580ea17640181a0.jpg"
-  ]
- },
- {
-  "id": "SPA|202612052000|Reel|20h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
-  "loja": "SPA",
-  "quando": "2026-12-05T20:00",
-  "fmt": "Reel",
-  "nome": "Reel Tour Fast Spa (vídeo da franquia, áudio original)",
-  "status": "AUTO",
-  "legenda": "Tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir.",
-  "arquivos": [
-   "1e0530cac7bdb2b0.mp4"
   ]
  },
  {
@@ -796,15 +778,15 @@
   ]
  },
  {
-  "id": "ESCOVA|202612072030|Reel|20h30_REEL_reel-condições-de-natal-(vídeo-da-franquia,-áudio-original)",
+  "id": "ESCOVA|202612072030|Reel|20h30_REEL_arvore-premiada-video-loja-sults",
   "loja": "ESCOVA",
   "quando": "2026-12-07T20:30",
   "fmt": "Reel",
-  "nome": "Reel Condições de Natal (vídeo da franquia, áudio original)",
+  "nome": "Reel Árvore Premiada (vídeo de loja da franquia, SULTS)",
   "status": "AUTO",
-  "legenda": "Condições especiais de Natal na Fast Escova Limão. 🎄 Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
+  "legenda": "Em dezembro, cada visita pode virar presente. 🎄💛 Unha para a confraternização, escova para o evento, make para a foto, e ainda a Árvore Premiada: escolha seu envelope e descubra o presente. Pergunte na recepção. Escova sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #ArvorePremiada",
   "arquivos": [
-   "db00b9e8aaaebb79.mp4"
+   "6e6eb6b327b472d6.mp4"
   ]
  },
  {
@@ -1084,18 +1066,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612101800|Reel|reel_7723",
-  "loja": "ESCOVA",
-  "quando": "2026-12-10T18:00",
-  "fmt": "Reel",
-  "nome": "Reel do videomaker: Premium Repair, Detox e Lavagem, versão 2 (IMG_7723)",
-  "status": "AUTO",
-  "legenda": "Peça uma lavagem na sua próxima escova. 💛\nPremium Repair e Detox no lavatório, com a gente.\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
-  "arquivos": [
-   "45917ea538746138.mp4"
-  ]
- },
- {
   "id": "ESCOVA|202612101930|Story|15h30_STORY_kit-travel-premium-repair",
   "loja": "ESCOVA",
   "quando": "2026-12-10T19:30",
@@ -1317,15 +1287,15 @@
   ]
  },
  {
-  "id": "ESCOVA|202612122030|Reel|20h30_REEL_premium-repair-video-da-franquia-audio-o",
+  "id": "ESCOVA|202612122030|Reel|20h30_REEL_cartao-fidelidade-video-loja-sults",
   "loja": "ESCOVA",
   "quando": "2026-12-12T20:30",
   "fmt": "Reel",
-  "nome": "Premium Repair (vídeo da franquia, áudio original)",
+  "nome": "Reel Cartão Fidelidade de Natal (vídeo de loja da franquia, SULTS)",
   "status": "AUTO",
-  "legenda": "Premium Repair 💛 O tratamento que cuida dos fios por inteiro: hidrata, nutre e repara. Conheça na Fast Escova, sem hora marcada. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #PremiumRepair",
+  "legenda": "Venho em dezembro, ganho em janeiro. 💛 Venha 4 vezes à Fast Escova em dezembro e ganhe uma Lavada Detox em janeiro. Peça o seu Cartão Fidelidade de Natal na recepção e ganhe um selo a cada atendimento pago. Escova sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #CartaoFidelidade",
   "arquivos": [
-   "96d95f02aa4b2fda.mp4"
+   "d73a6a920d77e529.mp4"
   ]
  },
  {
@@ -2600,6 +2570,18 @@
   ]
  },
  {
+  "id": "SPA|202612262000|Reel|20h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
+  "loja": "SPA",
+  "quando": "2026-12-26T20:00",
+  "fmt": "Reel",
+  "nome": "Reel Tour Fast Spa (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir.",
+  "arquivos": [
+   "1e0530cac7bdb2b0.mp4"
+  ]
+ },
+ {
   "id": "SPA|202612262030|Story|15h30_STORY_desincha",
   "loja": "SPA",
   "quando": "2026-12-26T20:30",
@@ -2609,6 +2591,18 @@
   "legenda": "",
   "arquivos": [
    "4d77ee9fc4a2c823.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612262030|Reel|reel_0901",
+  "loja": "ESCOVA",
+  "quando": "2026-12-26T20:30",
+  "fmt": "Reel",
+  "nome": "Reel do videomaker: Seu estresse pode ser falta disso (IMG_0901)",
+  "status": "AUTO",
+  "legenda": "Você sabia que talvez seu estresse seja falta disso aqui? 💛\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
+  "arquivos": [
+   "b9ac3b0ea4747375.mp4"
   ]
  },
  {
@@ -2789,6 +2783,18 @@
   "legenda": "",
   "arquivos": [
    "3e165572559b34cb.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612282030|Reel|reel_7723",
+  "loja": "ESCOVA",
+  "quando": "2026-12-28T20:30",
+  "fmt": "Reel",
+  "nome": "Reel do videomaker: Premium Repair, Detox e Lavagem, versão 2 (IMG_7723)",
+  "status": "AUTO",
+  "legenda": "Peça uma lavagem na sua próxima escova. 💛\nPremium Repair e Detox no lavatório, com a gente.\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
+  "arquivos": [
+   "45917ea538746138.mp4"
   ]
  },
  {

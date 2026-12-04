@@ -207,6 +207,9 @@ def preparar(itens):
 
 def pub_facebook(it, quando_utc_epoch, agendar):
     c = CONTAS[it['loja']]; tk = token_pagina(it['loja']); ids = []
+    if it['fmt'] == 'Reel' and '[vídeo longo]' in it['nome']:  # reel do Facebook só aceita 90 s por aqui: sobe como vídeo comum
+        r = http('%s/%s/videos' % (GRAPH, c['page']), dict(access_token=tk, file_url=url_publica(it['arqs'][0]), description=it['legenda']))
+        return [r.get('id')]
     if it['fmt'] == 'Reel':  # Reel do Facebook: abrir, mandar o arquivo pelo endereço público, finalizar
         ini = http('%s/%s/video_reels' % (GRAPH, c['page']), dict(access_token=tk, upload_phase='start'))
         req = urllib.request.Request(ini['upload_url'], data=b'', method='POST', headers={'Authorization': 'OAuth ' + tk, 'file_url': url_publica(it['arqs'][0])})

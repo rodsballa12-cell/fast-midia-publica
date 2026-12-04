@@ -532,6 +532,42 @@
   ]
  },
  {
+  "id": "ESCOVA|202612051300|Story|13h_STORY_institucional-natal-1",
+  "loja": "ESCOVA",
+  "quando": "2026-12-05T13:00",
+  "fmt": "Story",
+  "nome": "Natal institucional, story 1",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "d742101e06069889.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612051305|Story|13h05_STORY_institucional-natal-4",
+  "loja": "ESCOVA",
+  "quando": "2026-12-05T13:05",
+  "fmt": "Story",
+  "nome": "Natal institucional, story 4",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "9eeaf2244f93f3d6.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612051310|Story|13h10_STORY_institucional-natal-6",
+  "loja": "ESCOVA",
+  "quando": "2026-12-05T13:10",
+  "fmt": "Story",
+  "nome": "Natal institucional, story 6",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "2e8162e436fdd54d.jpg"
+  ]
+ },
+ {
   "id": "ESCOVA|202612051830|Story|18h30_STORY_aviso-de-vespera-domingo-9h-s-15h",
   "loja": "ESCOVA",
   "quando": "2026-12-05T18:30",
@@ -553,6 +589,18 @@
   "legenda": "",
   "arquivos": [
    "4e1b5bf6f8049623.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612051900|Reel|19h_REEL_institucional-natal",
+  "loja": "ESCOVA",
+  "quando": "2026-12-05T19:00",
+  "fmt": "Reel",
+  "nome": "Reel Institucional de Natal, 3 min (franquia, áudio original) [vídeo longo]",
+  "status": "AUTO",
+  "legenda": "Quantas memórias você deixou de viver enquanto se preocupava em tornar tudo perfeito para quem ama?\n\nAprendemos a dar conta de tudo. A ocupar cada minuto do dia, a antecipar as necessidades de quem amamos e a sentir culpa quando, por um instante, não estamos fazendo nada.\n\nE, quando chega o Natal, essa sensação parece se multiplicar. Pensamos tanto nos momentos que queremos proporcionar que, muitas vezes, nos esquecemos de vivê-los.\n\nMas a vida não acontece quando todas as tarefas terminam, quando todos os problemas se resolvem ou quando finalmente sobra tempo.\n\nA vida acontece agora.\n\nNeste Natal, a Fast Escova faz um convite: ressignifique sua relação com o tempo. Permita-se uma pausa sem culpa, cuide de si sem justificativas e esteja presente nas memórias que ainda pode construir.\n\nAcreditamos que a beleza também está na liberdade de ser protagonista do próprio tempo.\n\nE, para presentear quem você ama, inclusive você, preparamos uma temporada especial na Fast Escova: condições exclusivas no Plano Anual de beleza, Árvore Premiada, presentes exclusivos, cartão fidelidade com ilustração autoral, Kit Travel Premium Repair e opções de vale-presente.\n\nPorque tão bonito quanto escolher o presente de alguém é escolher estar presente. Na vida de quem você ama e, principalmente, na sua própria.\n\nO Presente Muda Tudo.\nNatal Fast Escova 2026.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#PostFastEscova #OPresenteMudaTudo #NatalFastEscova",
+  "arquivos": [
+   "28a21a648440aaea.mp4"
   ]
  },
  {

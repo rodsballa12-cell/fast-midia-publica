@@ -490,6 +490,18 @@
   ]
  },
  {
+  "id": "ESCOVA|202612051000|Story|10h_STORY_sabado-cheio",
+  "loja": "ESCOVA",
+  "quando": "2026-12-05T10:00",
+  "fmt": "Story",
+  "nome": "Story Sábado cheio? (foto real do salão, make)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "2c58e65088a81926.jpg"
+  ]
+ },
+ {
   "id": "SPA|202612051200|Feed|12h_FEED_carrossel-semana-pesada",
   "loja": "SPA",
   "quando": "2026-12-05T12:00",
@@ -553,18 +565,6 @@
   "legenda": "",
   "arquivos": [
    "1bc8f01aceb7a057.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612051930|Story|15h30_STORY_cartao-fidelidade-peca-o-seu",
-  "loja": "ESCOVA",
-  "quando": "2026-12-05T19:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade: peça o seu",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "7580ea17640181a0.jpg"
   ]
  },
  {
@@ -767,18 +767,6 @@
   ]
  },
  {
-  "id": "ESCOVA|202612071930|Story|15h30_STORY_estoura-balao-acima-de-r-200",
-  "loja": "ESCOVA",
-  "quando": "2026-12-07T19:30",
-  "fmt": "Story",
-  "nome": "Estoura Balão (acima de R$ 200)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "5a63d5f94c9cb55b.jpg"
-  ]
- },
- {
   "id": "ESCOVA|202612072030|Reel|20h30_REEL_arvore-premiada-video-loja-sults",
   "loja": "ESCOVA",
   "quando": "2026-12-07T20:30",
@@ -788,18 +776,6 @@
   "legenda": "Em dezembro, cada visita pode virar presente. 🎄💛 Unha para a confraternização, escova para o evento, make para a foto, e ainda a Árvore Premiada: escolha seu envelope e descubra o presente. Pergunte na recepção. Escova sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #ArvorePremiada",
   "arquivos": [
    "6e6eb6b327b472d6.mp4"
-  ]
- },
- {
-  "id": "SPA|202612072030|Story|15h30_STORY_vale-amigo-secreto",
-  "loja": "SPA",
-  "quando": "2026-12-07T20:30",
-  "fmt": "Story",
-  "nome": "Vale Amigo Secreto",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "44174f87c8a26398.jpg"
   ]
  },
  {
@@ -839,15 +815,18 @@
   ]
  },
  {
-  "id": "SPA|202612081200|Feed|12h_FEED_cartão-presente-(presente-que-",
+  "id": "SPA|202612081200|Feed|12h_FEED_carrossel-presente-pausa",
   "loja": "SPA",
   "quando": "2026-12-08T12:00",
   "fmt": "Feed",
-  "nome": "Cartão Presente (presente que dá pausa)",
+  "nome": "Carrossel Presente que dá pausa. (fotos reais, ela e ele)",
   "status": "AUTO",
   "legenda": "Presente que dá pausa. 🩵 O Cartão Presente Fast Spa deixa a pessoa escolher a terapia. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #CartaoPresente #PresenteDeNatal #BemEstar",
   "arquivos": [
-   "a2772cf6648eb329.jpg"
+   "8d67d3ec126c4385.jpg",
+   "ff432f5c914b1ccd.jpg",
+   "4e605480112d2fec.jpg",
+   "36b9acb16fcf4186.jpg"
   ]
  },
  {

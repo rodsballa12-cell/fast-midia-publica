@@ -235,6 +235,11 @@ def pub_facebook(it, quando_utc_epoch, agendar):
             else:
                 d['published'] = 'true'
             r = http('%s/%s/photos' % (GRAPH, c['page']), d, {'source': a}); ids.append(r.get('post_id') or r.get('id'))
+        elif it['fmt'] == 'Story' and a.lower().endswith(('.mp4', '.mov')):  # story em vídeo: abrir, mandar pelo endereço público, finalizar
+            ini = http('%s/%s/video_stories' % (GRAPH, c['page']), dict(access_token=tk, upload_phase='start'))
+            req = urllib.request.Request(ini['upload_url'], data=b'', method='POST', headers={'Authorization': 'OAuth ' + tk, 'file_url': url_publica(a)})
+            urllib.request.urlopen(req, timeout=300).read()
+            s = http('%s/%s/video_stories' % (GRAPH, c['page']), dict(access_token=tk, upload_phase='finish', video_id=ini['video_id'])); ids.append(s.get('post_id') or ini['video_id'])
         elif it['fmt'] == 'Story':
             r = http('%s/%s/photos' % (GRAPH, c['page']), d, {'source': a})
             s = http('%s/%s/photo_stories' % (GRAPH, c['page']), dict(access_token=tk, photo_id=r['id'])); ids.append(s.get('post_id') or s.get('id'))
@@ -243,20 +248,33 @@ def pub_facebook(it, quando_utc_epoch, agendar):
     return ids
 
 
+def espera_video(cid, tk):
+    for _ in range(40):  # vídeo demora a processar
+        st = http('%s/%s?fields=status_code&access_token=%s' % (GRAPH, cid, tk)).get('status_code')
+        if st == 'FINISHED':
+            return
+        if st == 'ERROR':
+            raise RuntimeError('Instagram recusou o vídeo')
+        time.sleep(6)
+
+
 def pub_instagram(it):
     c = CONTAS[it['loja']]; tk = token_pagina(it['loja']); ig = c['ig']
     urls = [url_publica(a) for a in it['arqs']]
     if it['fmt'] == 'Reel':
         r = http('%s/%s/media' % (GRAPH, ig), dict(access_token=tk, video_url=urls[0], media_type='REELS', caption=it['legenda'], share_to_feed='true'))
-        for _ in range(40):  # vídeo demora a processar
-            st = http('%s/%s?fields=status_code&access_token=%s' % (GRAPH, r['id'], tk)).get('status_code')
-            if st == 'FINISHED':
-                break
-            if st == 'ERROR':
-                raise RuntimeError('Instagram recusou o vídeo')
-            time.sleep(6)
-    elif it['fmt'] == 'Story':
-        r = http('%s/%s/media' % (GRAPH, ig), dict(access_token=tk, image_url=urls[0], media_type='STORIES'))
+        espera_video(r['id'], tk)
+    elif it['fmt'] == 'Story':  # uma publicação por arte
+        ids = []
+        for u in urls:
+            video = u.lower().endswith(('.mp4', '.mov'))
+            r = http('%s/%s/media' % (GRAPH, ig), dict(access_token=tk, media_type='STORIES', **({'video_url': u} if video else {'image_url': u})))
+            if video:
+                espera_video(r['id'], tk)
+            else:
+                time.sleep(8)
+            ids.append(http('%s/%s/media_publish' % (GRAPH, ig), dict(access_token=tk, creation_id=r['id'])).get('id'))
+        return ids[0] if len(ids) == 1 else ids
     elif it['fmt'] == 'Feed' and len(urls) == 1:
         r = http('%s/%s/media' % (GRAPH, ig), dict(access_token=tk, image_url=urls[0], caption=it['legenda']))
     elif it['fmt'] in ('Feed', 'Carrossel') and len(urls) > 1:

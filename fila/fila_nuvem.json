@@ -730,15 +730,16 @@
   ]
  },
  {
-  "id": "SPA|202612071200|Feed|12h_FEED_vale-para-dois",
+  "id": "SPA|202612071200|Feed|12h_FEED_cor-do-ano-2027",
   "loja": "SPA",
   "quando": "2026-12-07T12:00",
   "fmt": "Feed",
-  "nome": "Vale Para Dois",
+  "nome": "Carrossel Cor do Ano 2027 · Aqua Splash (franquia)",
   "status": "AUTO",
-  "legenda": "Vale Para Dois 🩵 Duas terapias, no mesmo dia, na sala dupla. Para casais, mãe e filha, amigas. Sem hora marcada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
+  "legenda": "2027 já tem um tom familiar por aqui. 🩵\n\nA cor do ano é Aqua Splash, e ela encontrou o nosso universo: um azul que lembra água, pausa e respiro. É isso que a gente quer que você sinta quando entra no Spa.\n\nSem hora marcada: passe aqui e sinta de perto.\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #PostFastSpa #CorDoAno2027 #AquaSplash",
   "arquivos": [
-   "e10238139462ac23.jpg"
+   "293e0c8ed451459c.jpg",
+   "c0e2ff2480a2ea65.jpg"
   ]
  },
  {
@@ -958,15 +959,15 @@
   ]
  },
  {
-  "id": "SPA|202612091200|Feed|12h_FEED_combo-do-dia-quarta-spa",
+  "id": "SPA|202612091200|Feed|12h_FEED_vale-para-dois",
   "loja": "SPA",
   "quando": "2026-12-09T12:00",
   "fmt": "Feed",
-  "nome": "Combo do dia · quarta (Spa)",
+  "nome": "Vale Para Dois",
   "status": "AUTO",
-  "legenda": "Combo do dia · quarta 🩵 Spa Detox + Máscara de LED: R$ 199. Sem hora marcada: pode vir como está. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
+  "legenda": "Vale Para Dois 🩵 Duas terapias, no mesmo dia, na sala dupla. Para casais, mãe e filha, amigas. Sem hora marcada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "8ae41ec111b10a52.jpg"
+   "d412def43adc626c.jpg"
   ]
  },
  {

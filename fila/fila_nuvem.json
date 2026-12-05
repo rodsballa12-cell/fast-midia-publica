@@ -588,7 +588,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "4e1b5bf6f8049623.jpg"
+   "1ec5764c99fdae17.jpg"
   ]
  },
  {
@@ -636,19 +636,19 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "a7bc4c1a3fc1580f.jpg"
+   "c2a4233d169a649f.jpg"
   ]
  },
  {
-  "id": "SPA|202612061200|Story|12h_STORY_spa-nao-precisa",
+  "id": "SPA|202612061200|Story|12h_STORY_pode-vir-como-esta",
   "loja": "SPA",
   "quando": "2026-12-06T12:00",
   "fmt": "Story",
-  "nome": "Story Para quem sempre diz \"não precisa\" (L2)",
+  "nome": "Story Pode vir como está. (homem em massagem, foto real)",
   "status": "AUTO",
-  "legenda": "Para quem sempre diz “não precisa”. Dessa vez, a gente cuida. 🩵 Pergunte na recepção do Fast Spa Limão. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
+  "legenda": "Pode vir como está. A gente cuida. 🩵 Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "b0293cfb01e77f5c.jpg"
+   "202ea250fd043b4a.jpg"
   ]
  },
  {
@@ -687,9 +687,9 @@
   "status": "AUTO",
   "legenda": "Atenção: terça, 8/12, atendemos só até as 14h.\n\nHorários de fim de ano 🩵 Segunda a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos ao horário normal. Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "97fb2a162d039e00.jpg",
-   "ef7268c43144241b.jpg",
-   "f8a7cab0074d80a6.jpg",
+   "40dd15b2270c705f.jpg",
+   "9b2c5da8b7c976ac.jpg",
+   "190d47e52234d25b.jpg",
    "2e59f93dc0a5f8db.jpg"
   ]
  },
@@ -738,7 +738,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "da4445604b042dc0.jpg"
+   "78754eb15503ba6b.jpg"
   ]
  },
  {
@@ -750,19 +750,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "92894069ea4167cf.jpg"
-  ]
- },
- {
-  "id": "ESCOVA|202612071200|Feed|12h_FEED_combo-do-dia-segunda",
-  "loja": "ESCOVA",
-  "quando": "2026-12-07T12:00",
-  "fmt": "Feed",
-  "nome": "Combo do dia · segunda",
-  "status": "AUTO",
-  "legenda": "Combo do dia · segunda 💛 Fast Retoque + Escova Lisa e ganhe sessão de Ozonioterapia. De R$ 357 por R$ 278. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
-  "arquivos": [
-   "b4bd311e0df7e42d.jpg"
+   "b5d953a3550c702b.jpg"
   ]
  },
  {
@@ -775,6 +763,20 @@
   "legenda": "",
   "arquivos": [
    "aa6034cd1c4452da.jpg"
+  ]
+ },
+ {
+  "id": "ESCOVA|202612071200|Feed|12h_FEED_combo-segunda-carrossel",
+  "loja": "ESCOVA",
+  "quando": "2026-12-07T12:00",
+  "fmt": "Feed",
+  "nome": "Carrossel Segunda de retoque? (combo do dia, fotos reais)",
+  "status": "AUTO",
+  "legenda": "Segunda de retoque? 💛 Combo do dia · segunda: Fast Retoque + Escova Lisa e ganhe sessão de Ozonioterapia. De R$ 357 por R$ 278. Entra sem marcar. Dá tempo.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #ComboDoDia #FastEscova #EscovaLisa #Retoque",
+  "arquivos": [
+   "5275b49bf119e1d7.jpg",
+   "0750f431907eb7ea.jpg",
+   "575e39878770361b.jpg"
   ]
  },
  {
@@ -811,7 +813,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "70d68078fffb4eea.jpg"
+   "23174dbfbd6972e0.jpg"
   ]
  },
  {
@@ -847,7 +849,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "3365a95e8650ac85.jpg"
+   "a2a52be6e72082a0.jpg"
   ]
  },
  {
@@ -859,7 +861,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "b5b612b1d67f1244.jpg"
+   "0140a2746eb6fd07.jpg"
   ]
  },
  {
@@ -871,10 +873,10 @@
   "status": "AUTO",
   "legenda": "Presente que dá pausa. 🩵 O Cartão Presente Fast Spa deixa a pessoa escolher a terapia. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #CartaoPresente #PresenteDeNatal #BemEstar",
   "arquivos": [
-   "337b4b0fd807ee9c.jpg",
-   "d5ef0751c7a3d7a3.jpg",
-   "1d05c276deb1f359.jpg",
-   "3f396cd092af4bb8.jpg"
+   "1811f81fb1fd5f7e.jpg",
+   "8c1f740c98fce343.jpg",
+   "8b02bb3aea565534.jpg",
+   "5dfed640b8755b36.jpg"
   ]
  },
  {
@@ -946,7 +948,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "f96514dfe7fb47e7.jpg"
+   "8ee4fcd121c6477a.jpg"
   ]
  },
  {
@@ -958,7 +960,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "b8a92185cbdac745.jpg"
+   "0daeb4672999523f.jpg"
   ]
  },
  {
@@ -994,7 +996,7 @@
   "status": "AUTO",
   "legenda": "Vale Para Dois 🩵 Duas terapias, no mesmo dia, na sala dupla. Para casais, mãe e filha, amigas. Sem hora marcada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "d412def43adc626c.jpg"
+   "74857a50d61737ea.jpg"
   ]
  },
  {
@@ -1018,7 +1020,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "575b33c8dbdc29f0.jpg"
+   "7f1ff6683fb8ce13.jpg"
   ]
  },
  {
@@ -1042,7 +1044,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "40f6679f6983d6b0.jpg"
+   "ab1282a0f03feb92.jpg"
   ]
  },
  {
@@ -1090,7 +1092,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "2373a6a8825a0a49.jpg"
+   "fe88b189321da420.jpg"
   ]
  },
  {
@@ -1139,7 +1141,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "0db24c9b09c56511.jpg"
+   "adde358c54a82329.jpg"
   ]
  },
  {
@@ -1163,7 +1165,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "fbc99fe7d36d0410.jpg"
+   "c86e5953a239983b.jpg"
   ]
  },
  {
@@ -1175,7 +1177,7 @@
   "status": "AUTO",
   "legenda": "Plano Anual 🩵 Garanta 10 terapias e ganhe +2 à sua escolha. Um presente que não termina em dezembro, para você ou de presente. Válido até 31/12. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão #FastSpaLimao #OPresenteMudaTudo #PresentearAlguem",
   "arquivos": [
-   "bcc1959bfe167a4b.jpg"
+   "b63d91d0a0383f6e.jpg"
   ]
  },
  {
@@ -1211,7 +1213,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "601fc948005325c1.jpg"
+   "9d98eb05f39a0ff2.jpg"
   ]
  },
  {
@@ -1235,7 +1237,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "3f0d26fed8292a14.jpg"
+   "40637ca2ca60b3ce.jpg"
   ]
  },
  {
@@ -1259,7 +1261,7 @@
   "status": "AUTO",
   "legenda": "Árvore Premiada 🎄 Gastou R$ 200? Retire um cartão da Árvore, com um presente para usar em janeiro. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "5badafd2deddb90a.jpg"
+   "d53ebae5ef007fe4.jpg"
   ]
  },
  {
@@ -1299,7 +1301,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "81c4e02eaca67a89.jpg"
+   "a36fc43d8084c0b9.jpg"
   ]
  },
  {
@@ -1323,7 +1325,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "4929a35a44e43070.jpg"
+   "9106531755a5994f.jpg"
   ]
  },
  {
@@ -1347,7 +1349,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "69036684e5da6ce9.jpg"
+   "6ee1edf035e2a514.jpg"
   ]
  },
  {
@@ -1359,7 +1361,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "17f1468cd6738125.jpg"
+   "9cbded9c25ea167a.jpg"
   ]
  },
  {
@@ -1371,7 +1373,7 @@
   "status": "AUTO",
   "legenda": "Amigo secreto com cara de spa. 🩵 Pergunte na recepção pelo Vale Amigo Secreto: a pessoa escolhe a terapia. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #AmigoSecreto #PresenteDeNatal #SemHoraMarcada",
   "arquivos": [
-   "fddf687147b00cfc.jpg"
+   "2d34fe8168b50582.jpg"
   ]
  },
  {
@@ -1407,7 +1409,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "40f5b75a3c82fe0e.jpg"
+   "d532576ab854497c.jpg"
   ]
  },
  {
@@ -1419,7 +1421,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "93526d0833bad145.jpg"
+   "bfc04602c426e46d.jpg"
   ]
  },
  {
@@ -1455,7 +1457,7 @@
   "status": "AUTO",
   "legenda": "Pernas pesadas? 🩵 Desincha: Fast Spa Detox + Pernas e Pés Cansados, de 14 a 31/12, para chegar leve na virada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "f778986f10ab08b0.jpg"
+   "1c25f222c1e980f1.jpg"
   ]
  },
  {
@@ -1479,7 +1481,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "6d6ae58b324dede0.jpg"
+   "c08c2655dd55462e.jpg"
   ]
  },
  {
@@ -1503,7 +1505,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "91d2ee6a29b3b5d2.jpg"
+   "9772b9b85b6ef218.jpg"
   ]
  },
  {
@@ -1515,7 +1517,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "46e4ebe86e1c5b4c.jpg"
+   "f7afa5c3b241da9a.jpg"
   ]
  },
  {
@@ -1539,7 +1541,7 @@
   "status": "AUTO",
   "legenda": "Para quem você quiser. 🩵 O Cartão Presente Fast Spa deixa a pessoa escolher a terapia. Valor e validade no cartão. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "6a93e23704d7aaae.jpg"
+   "3a1c4e04abb2bf85.jpg"
   ]
  },
  {
@@ -1587,7 +1589,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "47259b34ed646f0c.jpg"
+   "c8047ad9f504040e.jpg"
   ]
  },
  {
@@ -1611,7 +1613,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "87b0827e3ee94889.jpg"
+   "db6cd544146d4c45.jpg"
   ]
  },
  {
@@ -1623,7 +1625,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "df7d5dd6a9edf746.jpg"
+   "541dfd6c330875be.jpg"
   ]
  },
  {
@@ -1647,7 +1649,7 @@
   "status": "AUTO",
   "legenda": "Combo do dia · quarta 🩵 Spa Detox + Máscara de LED: R$ 199. Sem hora marcada: pode vir como está. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "0b0ff35f537e27bf.jpg"
+   "be94f025925a1dc1.jpg"
   ]
  },
  {
@@ -1683,7 +1685,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "04982aa39a67c796.jpg"
+   "f886ffaed24d6ba7.jpg"
   ]
  },
  {
@@ -1707,7 +1709,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "77b985b5c2c7989d.jpg"
+   "425b35c565f87af4.jpg"
   ]
  },
  {
@@ -1731,7 +1733,7 @@
   "status": "AUTO",
   "legenda": "Vale Para Dois 🩵 Duas terapias, no mesmo dia, na sala dupla. Para casais, mãe e filha, amigas. Sem hora marcada. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "1c39059dc7671d55.jpg"
+   "ba80e29ec01059d0.jpg"
   ]
  },
  {
@@ -1755,7 +1757,7 @@
   "status": "AUTO",
   "legenda": "O que seu corpo aguentou em 2026? Feche o ano com uma pausa. 🩵 Pergunte na recepção do Fast Spa Limão. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "345612d8c35a9815.jpg"
+   "ea071c995c672b0e.jpg"
   ]
  },
  {
@@ -1779,7 +1781,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "b87b79acdf2b9f1d.jpg"
+   "5cb89ffaf047b8a6.jpg"
   ]
  },
  {
@@ -1803,7 +1805,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "ccda21ecb24a56ef.jpg"
+   "04d25433a5993f09.jpg"
   ]
  },
  {
@@ -1827,7 +1829,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "a7e1309055cbc810.jpg"
+   "e193592cdbe20543.jpg"
   ]
  },
  {
@@ -1865,7 +1867,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "e0d5337b6ef156e4.jpg"
+   "0bdf2418a8bde756.jpg"
   ]
  },
  {
@@ -1925,7 +1927,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "24c6f449a2026834.jpg"
+   "fcd59b3d4607e7b0.jpg"
   ]
  },
  {
@@ -1937,7 +1939,7 @@
   "status": "AUTO",
   "legenda": "Pernas pesadas no fim do ano? 🩵 Desincha: Fast Spa Detox + Pernas e Pés Cansados, até 31/12. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "5fc9e50ac9800fbf.jpg"
+   "5b71e63fd08ed4d5.jpg"
   ]
  },
  {
@@ -1976,7 +1978,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "5bce11ead7a14a20.jpg"
+   "31df0357dec2d224.jpg"
   ]
  },
  {
@@ -2000,7 +2002,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "be32bbd2ba52832e.jpg"
+   "ad3905cbf42e08a2.jpg"
   ]
  },
  {
@@ -2024,7 +2026,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "f139072e5f92bd57.jpg"
+   "5ce1c3efe13d926b.jpg"
   ]
  },
  {
@@ -2051,9 +2053,9 @@
   "status": "AUTO",
   "legenda": "Horários de fim de ano 🩵 Segunda a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos ao horário normal. Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "829b97f282a04214.jpg",
-   "c3687e3d6a681da4.jpg",
-   "90a8381928fcb30a.jpg",
+   "5a6e27d34efe12e1.jpg",
+   "7962cf4c97c231d9.jpg",
+   "11412e60c6549ff4.jpg",
    "315180c958246b1d.jpg"
   ]
  },
@@ -2066,7 +2068,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "88d4baea1cf12504.jpg"
+   "d5289fde5a75fced.jpg"
   ]
  },
  {
@@ -2090,7 +2092,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "402bdabf11a06f5b.jpg"
+   "eeb5f0d2dcb8699b.jpg"
   ]
  },
  {
@@ -2114,7 +2116,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "00cd4ddaaf11f208.jpg"
+   "efd3dabdc6180654.jpg"
   ]
  },
  {
@@ -2126,7 +2128,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "c7e0953a6590ec25.jpg"
+   "e708c7e5d5c023b1.jpg"
   ]
  },
  {
@@ -2150,7 +2152,7 @@
   "status": "AUTO",
   "legenda": "Pele de Réveillon 🩵 Limpeza de Pele + máscara de LED, de 21 a 31/12, para chegar bem na virada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "833db8b5b24bd632.jpg"
+   "a44718e157c53e89.jpg"
   ]
  },
  {
@@ -2198,7 +2200,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "f04ab7af6dec156a.jpg"
+   "cb876f8a2b722757.jpg"
   ]
  },
  {
@@ -2222,7 +2224,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "434973da29309d0c.jpg"
+   "9ac7bf76fba7261f.jpg"
   ]
  },
  {
@@ -2234,7 +2236,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "5d2bb1e6dc6ac724.jpg"
+   "7594b32c5497c278.jpg"
   ]
  },
  {
@@ -2258,7 +2260,7 @@
   "status": "AUTO",
   "legenda": "Combo do dia · terça 🩵 Liberação Miofascial + Ventosas: R$ 179. Sem hora marcada: pode vir como está. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "34e3c73e4b8560b7.jpg"
+   "56df0a587562f17b.jpg"
   ]
  },
  {
@@ -2294,7 +2296,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "2d25ee5ccc8515af.jpg"
+   "251f0392c1d64c25.jpg"
   ]
  },
  {
@@ -2318,7 +2320,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "c4cddd8b32a4b0a9.jpg"
+   "aaaa2874cf899434.jpg"
   ]
  },
  {
@@ -2330,7 +2332,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "7104fb4951ade872.jpg"
+   "fb7eef305728ee79.jpg"
   ]
  },
  {
@@ -2354,7 +2356,7 @@
   "status": "AUTO",
   "legenda": "Ainda dá tempo do amigo secreto. 🩵 Vale Amigo Secreto: a pessoa escolhe a terapia. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "5278a9320d05e5ac.jpg"
+   "2c3366ed367f6138.jpg"
   ]
  },
  {
@@ -2402,7 +2404,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "57523b9626caf84a.jpg"
+   "75f223edb05e57da.jpg"
   ]
  },
  {
@@ -2426,7 +2428,7 @@
   "status": "AUTO",
   "legenda": "Estamos abertos hoje, até as 15h. 🩵 Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "fe5f8e6993f3e72a.jpg"
+   "6ceba276c4f8cc66.jpg"
   ]
  },
  {
@@ -2450,7 +2452,7 @@
   "status": "AUTO",
   "legenda": "Feliz Natal. 🩵 Que o seu dia seja leve. Obrigada por escolher o Fast Spa. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "34730b2ebb27a965.jpg"
+   "a4dc021267cacf90.jpg"
   ]
  },
  {
@@ -2474,7 +2476,7 @@
   "status": "AUTO",
   "legenda": "Fechamos para celebrar com amigos e familiares. Voltamos amanhã. 🩵\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "008ca0cba63d34ba.jpg"
+   "087b26e1224a18be.jpg"
   ]
  },
  {
@@ -2498,7 +2500,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "12f2df8205c6403e.jpg"
+   "20716449830ae138.jpg"
   ]
  },
  {
@@ -2510,7 +2512,7 @@
   "status": "AUTO",
   "legenda": "Depois da ceia, pernas mais leves. 🩵 Desincha: Fast Spa Detox + Pernas e Pés Cansados, até 31/12. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "b78057c53c5e2f87.jpg"
+   "70970a558e52efa8.jpg"
   ]
  },
  {
@@ -2558,7 +2560,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "610ea9e076c78621.jpg"
+   "2ba3ce0dab6e6746.jpg"
   ]
  },
  {
@@ -2582,7 +2584,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "4d77ee9fc4a2c823.jpg"
+   "1ff8848b8c12d783.jpg"
   ]
  },
  {
@@ -2618,7 +2620,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "2247e6aa9a6cc179.jpg"
+   "d8e80bd24ce77769.jpg"
   ]
  },
  {
@@ -2642,7 +2644,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "88f38ba5cc8f4140.jpg"
+   "d7a318289fe9fdc9.jpg"
   ]
  },
  {
@@ -2666,7 +2668,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "f93faace5b0d46f0.jpg"
+   "025d5cd0c46b2262.jpg"
   ]
  },
  {
@@ -2678,7 +2680,7 @@
   "status": "AUTO",
   "legenda": "Plano Anual 🩵 Em 2027, mais bem-estar. 10 terapias + 2 à sua escolha,. Só até 31/12. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão #FastSpaLimao #OPresenteMudaTudo #PresentearAlguem",
   "arquivos": [
-   "19bbe83ebc38a872.jpg"
+   "66c0bf7497b47dfd.jpg"
   ]
  },
  {
@@ -2702,7 +2704,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "9ea58549f2cbed1c.jpg"
+   "355ba6409bf35159.jpg"
   ]
  },
  {
@@ -2714,7 +2716,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "2945c4d9bfa72f56.jpg"
+   "259b60ca96395de1.jpg"
   ]
  },
  {
@@ -2738,7 +2740,7 @@
   "status": "AUTO",
   "legenda": "Combo do dia · segunda 🩵 Casual + Pedras Quentes: R$ 179. Sem hora marcada: pode vir como está. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "4fd8899dbcff28ea.jpg"
+   "1affbc551b1d1371.jpg"
   ]
  },
  {
@@ -2774,7 +2776,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "3e165572559b34cb.jpg"
+   "d9e72c498ca5df99.jpg"
   ]
  },
  {
@@ -2810,7 +2812,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "7884ff94f3b8124a.jpg"
+   "bd5175d9a5166556.jpg"
   ]
  },
  {
@@ -2822,7 +2824,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "e1f30d4587885e35.jpg"
+   "41078aeb93205f25.jpg"
   ]
  },
  {
@@ -2846,7 +2848,7 @@
   "status": "AUTO",
   "legenda": "Combo do dia · terça 🩵 Liberação Miofascial + Ventosas: R$ 179. Sem hora marcada: pode vir como está. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "d6d1a23120f5443f.jpg"
+   "e1d567da4ca1965d.jpg"
   ]
  },
  {
@@ -2894,7 +2896,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "5062034ccf7b8dd6.jpg"
+   "abd9e968889237ae.jpg"
   ]
  },
  {
@@ -2918,7 +2920,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "3b7d26a14904dd00.jpg"
+   "6944270fcf32de10.jpg"
   ]
  },
  {
@@ -2930,7 +2932,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "199a2aaf7d4880f2.jpg"
+   "7c6fa8ce1bc0c5f0.jpg"
   ]
  },
  {
@@ -2954,7 +2956,7 @@
   "status": "AUTO",
   "legenda": "Combo do dia · quarta 🩵 Spa Detox + Máscara de LED: R$ 199. Sem hora marcada: pode vir como está. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "89b43c6d7594e510.jpg"
+   "c1e0edc54f9bd7ae.jpg"
   ]
  },
  {
@@ -2990,7 +2992,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "7a96bdda636ebaed.jpg"
+   "2cb5a2b125ed3c03.jpg"
   ]
  },
  {
@@ -3014,7 +3016,7 @@
   "status": "AUTO",
   "legenda": "Hoje abrimos até as 15h. Fechamos para celebrar com amigos e familiares e voltamos em 04/01. 🩵\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "3b8850e82f89f794.jpg"
+   "62f444e64ec41963.jpg"
   ]
  },
  {
@@ -3050,7 +3052,7 @@
   "status": "AUTO",
   "legenda": "Feliz Ano Novo. 🩵 2027 começa cuidando de você. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
   "arquivos": [
-   "a9fb9b153eb5409b.jpg"
+   "a5aa4f0ce840c5be.jpg"
   ]
  },
  {
@@ -3074,7 +3076,7 @@
   "status": "AUTO",
   "legenda": "Voltamos em 04/01. Pode vir como está. 🩵\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "cdc05bb0b59c8a41.jpg"
+   "c3f8ceaf6be8c5d6.jpg"
   ]
  }
 ]

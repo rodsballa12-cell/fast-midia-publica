@@ -112,7 +112,8 @@ def carrega_fila_nuvem(caminho):
     itens = []
     for it in json.load(open(caminho, encoding='utf-8')):
         itens.append(dict(id=it['id'], loja=it['loja'], quando=datetime.datetime.fromisoformat(it['quando']), fmt=it['fmt'], nome=it['nome'],
-                          status=it['status'], legenda=it.get('legenda') or '', arqs=[os.path.join('.', n) for n in it['arquivos']]))
+                          status=it['status'], legenda=it.get('legenda') or '', arqs=[os.path.join('.', n) for n in it['arquivos']],
+                          capa=os.path.join('.', it['capa']) if it.get('capa') else None))
     return sorted(itens, key=lambda x: x['quando'])
 
 
@@ -125,7 +126,7 @@ def exportar_nuvem(destino):
         nomes = [nome_publico(a) for a in it['arqs'] if a.lower().endswith(('.png', '.jpg', '.jpeg', '.mp4', '.mov'))]
         if not nomes:
             continue
-        out.append(dict(id=it['id'], loja=it['loja'], quando=it['quando'].isoformat(timespec='minutes'), fmt=it['fmt'], nome=it['nome'], status='AUTO', legenda=it['legenda'], arquivos=nomes))
+        out.append(dict(id=it['id'], loja=it['loja'], quando=it['quando'].isoformat(timespec='minutes'), fmt=it['fmt'], nome=it['nome'], status='AUTO', legenda=it['legenda'], arquivos=nomes, capa=nome_publico(it['capa']) if it.get('capa') else None))
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     json.dump(out, open(destino, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return len(out)
@@ -153,7 +154,7 @@ def carrega_fila(caminho):
             else:
                 arqs = [PASTA + d + it['pref'] + '_%d' % (k + 1) + os.path.splitext(a)[1] for k, a in enumerate(it['arquivos'])]
             itens.append(dict(id='%s|%s|%s|%s' % (loja, quando.strftime('%Y%m%d%H%M'), it['fmt'], it['pref']), loja=loja, quando=quando,
-                              fmt=it['fmt'], nome=it['nome'], status=it['status'], legenda=it.get('legenda') or '', arqs=arqs))
+                              fmt=it['fmt'], nome=it['nome'], status=it['status'], legenda=it.get('legenda') or '', arqs=arqs, capa=it.get('capa')))
     return sorted(itens, key=lambda x: x['quando'])
 
 
@@ -185,7 +186,7 @@ def preparar(itens):
     os.makedirs(HOSPEDAGEM_LOCAL, exist_ok=True)
     n = 0
     for it in itens:
-        for a in it['arqs']:
+        for a in it['arqs'] + ([it['capa']] if it.get('capa') else []):
             if a.lower().endswith('.mp4'):  # vídeo já vem pronto (H.264 1080x1920, áudio original): só copia
                 dst = HOSPEDAGEM_LOCAL + nome_publico(a)
                 if not os.path.exists(dst) and os.path.exists(a):
@@ -262,7 +263,8 @@ def pub_instagram(it):
     c = CONTAS[it['loja']]; tk = token_pagina(it['loja']); ig = c['ig']
     urls = [url_publica(a) for a in it['arqs']]
     if it['fmt'] == 'Reel':
-        r = http('%s/%s/media' % (GRAPH, ig), dict(access_token=tk, video_url=urls[0], media_type='REELS', caption=it['legenda'], share_to_feed='true'))
+        r = http('%s/%s/media' % (GRAPH, ig), dict(access_token=tk, video_url=urls[0], media_type='REELS', caption=it['legenda'], share_to_feed='true',
+                 **({'cover_url': url_publica(it['capa'])} if it.get('capa') else {})))
         espera_video(r['id'], tk)
     elif it['fmt'] == 'Story':  # uma publicação por arte
         ids = []

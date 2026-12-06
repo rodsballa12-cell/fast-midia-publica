@@ -1068,28 +1068,30 @@
   "capa": null
  },
  {
-  "id": "SPA|202612091200|Feed|12h_FEED_vale-para-dois",
+  "id": "SPA|202612091200|Feed|12h_FEED_carrossel-pescoco-duro",
   "loja": "SPA",
   "quando": "2026-12-09T12:00",
   "fmt": "Feed",
-  "nome": "Vale Para Dois",
+  "nome": "Carrossel Pescoço duro no fim do dia? (homens, miofascial)",
   "status": "AUTO",
-  "legenda": "Vale Para Dois 🩵 Duas terapias, no mesmo dia, na sala dupla. Para casais, mãe e filha, amigas. Sem hora marcada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
+  "legenda": "Pescoço duro no fim do dia? 🩵 Celular, volante, computador: o corpo sente. A Liberação Miofascial trabalha com pressão firme nos pontos de tensão. Chega e escolhe a terapia na recepção. Pode vir como está.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #SemHoraMarcada #Massagem #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "74857a50d61737ea.jpg"
+   "8160f0b51edf79d9.jpg",
+   "32bcf8b9321d9252.jpg",
+   "f3d12de8516c11d0.jpg"
   ],
   "capa": null
  },
  {
-  "id": "ESCOVA|202612091930|Story|15h30_STORY_plano-anual",
+  "id": "ESCOVA|202612091930|Story|19h30_STORY_make-e-unha",
   "loja": "ESCOVA",
   "quando": "2026-12-09T19:30",
   "fmt": "Story",
-  "nome": "Plano Anual",
+  "nome": "Story Escova, make e unha no mesmo lugar. (fotos reais)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "12bf6e562ec4d680.jpg"
+   "40c8c2d962181b17.jpg"
   ],
   "capa": null
  },

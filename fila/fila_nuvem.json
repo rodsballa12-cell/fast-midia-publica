@@ -1135,22 +1135,22 @@
   "capa": null
  },
  {
-  "id": "ESCOVA|202612101200|Story|12h_STORY_combo-do-dia-quinta",
+  "id": "ESCOVA|202612101000|Feed|12h30_FEED_kit-travel-premium-repair",
   "loja": "ESCOVA",
-  "quando": "2026-12-10T12:00",
-  "fmt": "Story",
-  "nome": "Combo do dia · quinta",
+  "quando": "2026-12-10T10:00",
+  "fmt": "Feed",
+  "nome": "Kit Travel Premium Repair",
   "status": "AUTO",
-  "legenda": "",
+  "legenda": "Kit Travel Premium Repair 💛 Shampoo + Máscara de Reparação Instantânea em uma frasqueira exclusiva. Um presente para quem ama cuidar dos fios ou para a sua viagem de fim de ano. R$ 120. Enquanto durar o estoque. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PremiumRepair",
   "arquivos": [
-   "43943b7482b15370.jpg"
+   "c10c6cf2e94cae95.jpg"
   ],
   "capa": null
  },
  {
-  "id": "SPA|202612101200|Feed|12h_FEED_formanda-pronta-segunda-chamada-ate-12-1",
+  "id": "SPA|202612101000|Feed|12h_FEED_formanda-pronta-segunda-chamada-ate-12-1",
   "loja": "SPA",
-  "quando": "2026-12-10T12:00",
+  "quando": "2026-12-10T10:00",
   "fmt": "Feed",
   "nome": "Formanda Pronta, segunda chamada (até 12/12)",
   "status": "AUTO",
@@ -1161,15 +1161,15 @@
   "capa": null
  },
  {
-  "id": "ESCOVA|202612101230|Feed|12h30_FEED_kit-travel-premium-repair",
+  "id": "ESCOVA|202612101200|Story|12h_STORY_combo-do-dia-quinta",
   "loja": "ESCOVA",
-  "quando": "2026-12-10T12:30",
-  "fmt": "Feed",
-  "nome": "Kit Travel Premium Repair",
+  "quando": "2026-12-10T12:00",
+  "fmt": "Story",
+  "nome": "Combo do dia · quinta",
   "status": "AUTO",
-  "legenda": "Kit Travel Premium Repair 💛 Shampoo + Máscara de Reparação Instantânea em uma frasqueira exclusiva. Um presente para quem ama cuidar dos fios ou para a sua viagem de fim de ano. R$ 120. Enquanto durar o estoque. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PremiumRepair",
+  "legenda": "",
   "arquivos": [
-   "c10c6cf2e94cae95.jpg"
+   "43943b7482b15370.jpg"
   ],
   "capa": null
  },
@@ -1187,29 +1187,28 @@
   "capa": null
  },
  {
-  "id": "ESCOVA|202612101930|Story|15h30_STORY_kit-travel-premium-repair",
+  "id": "ESCOVA|202612101930|Story|19h30_STORY_vaga-na-frente",
   "loja": "ESCOVA",
   "quando": "2026-12-10T19:30",
   "fmt": "Story",
-  "nome": "Kit Travel Premium Repair",
+  "nome": "Story Sem hora marcada. Vaga na frente. (foto real das vagas)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "ebbef18f5f587626.jpg"
+   "29ec9c46de89544c.jpg"
   ],
   "capa": null
  },
  {
-  "id": "SPA|202612102030|Story|15h30_STORY_empresas-artes-2-e-3",
+  "id": "SPA|202612102030|Story|20h30_STORY_manda-pra-quem-fechou-o-ano-no-ombro",
   "loja": "SPA",
   "quando": "2026-12-10T20:30",
   "fmt": "Story",
-  "nome": "Empresas (artes 2 e 3)",
+  "nome": "Story Manda pra quem fechou o ano no ombro. (foto real, homem)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "44dc125d1e7ac6ca.jpg",
-   "9fbb36540cbd7b04.jpg"
+   "2486f3050308ecd3.jpg"
   ],
   "capa": null
  },

@@ -990,19 +990,6 @@
   "capa": "cab04fd7bb525b34.jpg"
  },
  {
-  "id": "ESCOVA|202612082030|Reel|20h30_REEL_reel-plano-anual-natal-(vídeo-da-franquia)",
-  "loja": "ESCOVA",
-  "quando": "2026-12-08T20:30",
-  "fmt": "Reel",
-  "nome": "Reel Plano Anual Natal (vídeo da franquia) [vídeo longo]",
-  "status": "AUTO",
-  "legenda": "O presente de Natal que dura o ano inteiro. 💛 Plano Anual de Natal: 12 escovas + 12 serviços de unha (pé ou mão). De presente: 12 hidratações e 4 produtos de lançamento ao longo do ano. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PlanoAnual",
-  "arquivos": [
-   "df38c4dcd10c126f.mp4"
-  ],
-  "capa": null
- },
- {
   "id": "ESCOVA|202612090800|Story|8h_STORY_estamos-abertos-arte-do-dia",
   "loja": "ESCOVA",
   "quando": "2026-12-09T08:00",
@@ -1025,6 +1012,19 @@
   "legenda": "",
   "arquivos": [
    "8ee4fcd121c6477a.jpg"
+  ],
+  "capa": null
+ },
+ {
+  "id": "ESCOVA|202612091030|Reel|20h30_REEL_reel-plano-anual-natal-(vídeo-da-franquia)",
+  "loja": "ESCOVA",
+  "quando": "2026-12-09T10:30",
+  "fmt": "Reel",
+  "nome": "Reel Plano Anual Natal (vídeo da franquia) [vídeo longo]",
+  "status": "AUTO",
+  "legenda": "O presente de Natal que dura o ano inteiro. 💛 Plano Anual de Natal: 12 escovas + 12 serviços de unha (pé ou mão). De presente: 12 hidratações e 4 produtos de lançamento ao longo do ano. Pergunte na recepção. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo #PlanoAnual",
+  "arquivos": [
+   "df38c4dcd10c126f.mp4"
   ],
   "capa": null
  },

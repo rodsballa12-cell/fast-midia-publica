@@ -1148,6 +1148,19 @@
   "capa": null
  },
  {
+  "id": "ESCOVA|202612101800|Reel|18h_REEL_premium-repair",
+  "loja": "ESCOVA",
+  "quando": "2026-12-10T18:00",
+  "fmt": "Reel",
+  "nome": "Reel Premium Repair (videomaker, IMG_7723)",
+  "status": "AUTO",
+  "legenda": "Premium Repair, já conhece? 💛 Pergunte na recepção. Fast Escova Limão · Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #PremiumRepair",
+  "arquivos": [
+   "45917ea538746138.mp4"
+  ],
+  "capa": "82c35394de31378a.jpg"
+ },
+ {
   "id": "SPA|202612101800|Story|18h_STORY_plano-anual-foto-do-spa-(story)",
   "loja": "SPA",
   "quando": "2026-12-10T18:00",

@@ -113,7 +113,7 @@ def carrega_fila_nuvem(caminho):
     for it in json.load(open(caminho, encoding='utf-8')):
         itens.append(dict(id=it['id'], loja=it['loja'], quando=datetime.datetime.fromisoformat(it['quando']), fmt=it['fmt'], nome=it['nome'],
                           status=it['status'], legenda=it.get('legenda') or '', arqs=[os.path.join('.', n) for n in it['arquivos']],
-                          capa=os.path.join('.', it['capa']) if it.get('capa') else None))
+                          capa=os.path.join('.', it['capa']) if it.get('capa') else None, colab=it.get('colab'), so_facebook=bool(it.get('so_facebook'))))
     return sorted(itens, key=lambda x: x['quando'])
 
 
@@ -126,7 +126,7 @@ def exportar_nuvem(destino):
         nomes = [nome_publico(a) for a in it['arqs'] if a.lower().endswith(('.png', '.jpg', '.jpeg', '.mp4', '.mov'))]
         if not nomes:
             continue
-        out.append(dict(id=it['id'], loja=it['loja'], quando=it['quando'].isoformat(timespec='minutes'), fmt=it['fmt'], nome=it['nome'], status='AUTO', legenda=it['legenda'], arquivos=nomes, capa=nome_publico(it['capa']) if it.get('capa') else None))
+        out.append(dict(id=it['id'], loja=it['loja'], quando=it['quando'].isoformat(timespec='minutes'), fmt=it['fmt'], nome=it['nome'], status='AUTO', legenda=it['legenda'], arquivos=nomes, capa=nome_publico(it['capa']) if it.get('capa') else None, colab=it.get('colab'), so_facebook=it.get('so_facebook', False)))
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     json.dump(out, open(destino, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return len(out)
@@ -154,7 +154,7 @@ def carrega_fila(caminho):
             else:
                 arqs = [PASTA + d + it['pref'] + '_%d' % (k + 1) + os.path.splitext(a)[1] for k, a in enumerate(it['arquivos'])]
             itens.append(dict(id='%s|%s|%s|%s' % (loja, quando.strftime('%Y%m%d%H%M'), it['fmt'], it['pref']), loja=loja, quando=quando,
-                              fmt=it['fmt'], nome=it['nome'], status=it['status'], legenda=it.get('legenda') or '', arqs=arqs, capa=it.get('capa')))
+                              fmt=it['fmt'], nome=it['nome'], status=it['status'], legenda=it.get('legenda') or '', arqs=arqs, capa=it.get('capa'), colab=it.get('colab'), so_facebook=bool(it.get('so_facebook'))))
     return sorted(itens, key=lambda x: x['quando'])
 
 
@@ -219,6 +219,15 @@ def pub_facebook(it, quando_utc_epoch, agendar):
         except urllib.error.HTTPError as e:
             raise RuntimeError('envio do reel recusado: %s' % e.read().decode()[:300])
         fim = http('%s/%s/video_reels' % (GRAPH, c['page']), dict(access_token=tk, upload_phase='finish', video_id=ini['video_id'], video_state='PUBLISHED', description=it['legenda']))
+        if it.get('capa') and (it.get('colab') or it.get('so_facebook')):  # capa no Facebook; se a Meta recusar, o reel fica e o log avisa
+            for tentativa in range(4):
+                try:
+                    time.sleep(15)  # o vídeo precisa terminar de processar
+                    http('%s/%s/thumbnails' % (GRAPH, ini['video_id']), dict(access_token=tk, is_preferred='true'), {'source': it['capa']})
+                    print('Capa enviada ao Facebook:', it['loja'], it['nome']); break
+                except Exception as e:
+                    if tentativa == 3:
+                        print('AVISO capa recusada no Facebook (trocar à mão): %s %s | %s' % (it['loja'], it['nome'], e))
         return [ini['video_id']]
     if it['fmt'] == 'Feed' and len(it['arqs']) > 1:  # carrossel de fotos no Facebook = post com várias fotos
         fotos = [http('%s/%s/photos' % (GRAPH, c['page']), dict(access_token=tk, published='false'), {'source': a})['id'] for a in it['arqs']]
@@ -263,9 +272,18 @@ def pub_instagram(it):
     c = CONTAS[it['loja']]; tk = token_pagina(it['loja']); ig = c['ig']
     urls = [url_publica(a) for a in it['arqs']]
     if it['fmt'] == 'Reel':
-        r = http('%s/%s/media' % (GRAPH, ig), dict(access_token=tk, video_url=urls[0], media_type='REELS', caption=it['legenda'], share_to_feed='true',
-                 **({'cover_url': url_publica(it['capa'])} if it.get('capa') else {})))
-        espera_video(r['id'], tk)
+        dados = dict(access_token=tk, video_url=urls[0], media_type='REELS', caption=it['legenda'], share_to_feed='true',
+                     **({'cover_url': url_publica(it['capa'])} if it.get('capa') else {}))
+        # collab: a outra loja é convidada e precisa aceitar no app. Se a Meta recusar o convite, o reel sobe sem ele e o log avisa.
+        try:
+            r = http('%s/%s/media' % (GRAPH, ig), dict(dados, **({'collaborators': json.dumps(it['colab'])} if it.get('colab') else {})))
+            espera_video(r['id'], tk)
+        except RuntimeError as e:
+            if not it.get('colab'):
+                raise
+            print('AVISO collab recusado, publicando SEM o convite (convidar à mão no app): %s | %s' % (it['nome'], e))
+            r = http('%s/%s/media' % (GRAPH, ig), dados)
+            espera_video(r['id'], tk)
     elif it['fmt'] == 'Story':  # uma publicação por arte
         ids = []
         for u in urls:
@@ -314,8 +332,16 @@ def rodar(args):
         try:
             ep = int((it['quando'] + datetime.timedelta(hours=3)).replace(tzinfo=datetime.timezone.utc).timestamp())  # BRT=UTC-3
             # Facebook e Instagram saem juntos, na hora marcada (o Instagram não aceita agendar pela API)
-            fb = pub_facebook(it, ep, False)
-            ig = pub_instagram(it)
+            parcial = it['id'] + '#fb'  # collab: se o Instagram falhar, a nova tentativa não repete o Facebook
+            if parcial in est:
+                fb = est[parcial]['fb']
+            else:
+                fb = pub_facebook(it, ep, False)
+                if it.get('colab'):
+                    est[parcial] = dict(fb=fb); grava_estado(est)
+            # so_facebook: o Instagram desta loja já recebe o reel pelo collab da outra
+            ig = 'PELO_COLLAB' if it.get('so_facebook') else pub_instagram(it)
+            est.pop(parcial, None)
             est[it['id']] = dict(fb=fb, ig=ig, feito_em=agora.isoformat(timespec='minutes')); grava_estado(est); feitos += 1
             print('PUBLICADO ->', rotulo)
         except Exception as e:

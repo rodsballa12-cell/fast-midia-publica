@@ -1108,9 +1108,9 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612090800|Story|8h_STORY_estamos-abertos-arte-do-dia",
+  "id": "ESCOVA|202612091130|Story|11h30_STORY_estamos-abertos-arte-do-dia",
   "loja": "ESCOVA",
-  "quando": "2026-12-09T08:00",
+  "quando": "2026-12-09T11:30",
   "fmt": "Story",
   "nome": "Estamos abertos (arte do dia)",
   "status": "AUTO",
@@ -1123,24 +1123,9 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612090800|Story|8h_STORY_estamos-abertos-arte-do-dia",
-  "loja": "SPA",
-  "quando": "2026-12-09T08:00",
-  "fmt": "Story",
-  "nome": "Estamos abertos (arte do dia)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "51d20227a5119b1c.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612091030|Reel|20h30_REEL_reel-plano-anual-natal-(vídeo-da-franquia)",
+  "id": "ESCOVA|202612091130|Reel|11h30_REEL_reel-plano-anual-natal-(vídeo-da-franquia)",
   "loja": "ESCOVA",
-  "quando": "2026-12-09T10:30",
+  "quando": "2026-12-09T11:30",
   "fmt": "Reel",
   "nome": "Reel Plano Anual Natal (vídeo da franquia) [vídeo longo]",
   "status": "AUTO",
@@ -1153,9 +1138,24 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612091030|Story|10h30_STORY_combo-do-dia-quarta-spa",
+  "id": "SPA|202612091130|Story|11h30_STORY_estamos-abertos-arte-do-dia",
   "loja": "SPA",
-  "quando": "2026-12-09T10:30",
+  "quando": "2026-12-09T11:30",
+  "fmt": "Story",
+  "nome": "Estamos abertos (arte do dia)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "51d20227a5119b1c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612091130|Story|11h30_STORY_combo-do-dia-quarta-spa",
+  "loja": "SPA",
+  "quando": "2026-12-09T11:30",
   "fmt": "Story",
   "nome": "Combo do dia · quarta (Spa)",
   "status": "AUTO",
@@ -1892,6 +1892,21 @@
   "legenda": "Amigo secreto sem ideia? 💛 Presente que vale em qualquer serviço da Fast Escova do Limão. Pergunte na recepção. Sem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358\n#FastEscovaLimao #AmigoSecreto #PresenteDeNatal #SemHoraMarcada #Limao",
   "arquivos": [
    "b4851d2432a3db06.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612142000|Reel|20h_REEL_selos-em-dobro-franquia",
+  "loja": "SPA",
+  "quando": "2026-12-14T20:00",
+  "fmt": "Reel",
+  "nome": "Reel Selos em Dobro Spa Club (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Dezembro com Selos em Dobro Spa Club! ✨\n\nAlém de se cuidar mais de você em Dezembro, você ainda acumula mais benefícios.\n\nA cada visita ao Fast Spa, você soma selos no seu cartão digital. Ao completar 15 selos válidos, escolhe uma terapia disponível na unidade participante para viver seu próximo momento de cuidado.\n\nSimples assim: quanto mais o Fast Spa faz parte da sua rotina, mais a sua rotina devolve pra você.\n\nSeu cuidado continua. Seus benefícios também.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\n#FastSpaLimao #SpaClub #SelosEmDobro #LimaoSP",
+  "arquivos": [
+   "a451a63a7a91f1ab.mp4"
   ],
   "capa": null,
   "colab": null,

@@ -1215,6 +1215,21 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202612091800|Feed|12h_FEED_combo-do-dia-quarta-spa",
+  "loja": "SPA",
+  "quando": "2026-12-09T18:00",
+  "fmt": "Feed",
+  "nome": "Combo do dia · quarta (Spa)",
+  "status": "AUTO",
+  "legenda": "Combo do dia · quarta 🩵 Spa Detox + Máscara de LED: de R$ 258 por R$ 199. Sem hora marcada: pode vir como está. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
+  "arquivos": [
+   "dc1b3c7a1bfdd7d4.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202612091930|Story|19h30_STORY_make-e-unha",
   "loja": "ESCOVA",
   "quando": "2026-12-09T19:30",
@@ -1346,6 +1361,21 @@
   "legenda": "",
   "arquivos": [
    "36f13d9fb4f20605.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612101200|Feed|12h_FEED_vale-para-dois",
+  "loja": "SPA",
+  "quando": "2026-12-10T12:00",
+  "fmt": "Feed",
+  "nome": "Vale Para Dois",
+  "status": "AUTO",
+  "legenda": "Vale Para Dois 🩵 Duas terapias, no mesmo dia, na sala dupla. Para casais, mãe e filha, amigas. Sem hora marcada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
+  "arquivos": [
+   "ea157bc8a5de33ad.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -1562,15 +1592,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612121000|Story|10h_STORY_reserva-story-10h",
+  "id": "ESCOVA|202612121000|Story|10h_STORY_antes-de-sair-de-casa",
   "loja": "ESCOVA",
   "quando": "2026-12-12T10:00",
   "fmt": "Story",
-  "nome": "Reserva: Story 10h",
+  "nome": "Story Antes de sair de casa: 3 respostas do direct (foto real da entrada)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "4d0c2c8d27a9f44a.jpg"
+   "bc8bda265d348cf2.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -1656,15 +1686,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612122030|Story|15h30_STORY_arvore-premiada",
+  "id": "SPA|202612122030|Story|20h30_STORY_chegou-a-recepcao",
   "loja": "SPA",
   "quando": "2026-12-12T20:30",
   "fmt": "Story",
-  "nome": "Árvore Premiada",
+  "nome": "Story Chegou? A recepção cuida do resto. (foto real da recepção)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "36013df0e73380d6.jpg"
+   "50300b2f85b0c148.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -1902,9 +1932,9 @@
   "loja": "SPA",
   "quando": "2026-12-14T20:00",
   "fmt": "Reel",
-  "nome": "Reel Selos em Dobro Spa Club (vídeo da franquia, áudio original)",
+  "nome": "Reel Selos em Dobro no cartão do Spa (vídeo da franquia, áudio original)",
   "status": "AUTO",
-  "legenda": "Dezembro com Selos em Dobro Spa Club! ✨\n\nAlém de se cuidar mais de você em Dezembro, você ainda acumula mais benefícios.\n\nA cada visita ao Fast Spa, você soma selos no seu cartão digital. Ao completar 15 selos válidos, escolhe uma terapia disponível na unidade participante para viver seu próximo momento de cuidado.\n\nSimples assim: quanto mais o Fast Spa faz parte da sua rotina, mais a sua rotina devolve pra você.\n\nSeu cuidado continua. Seus benefícios também.\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\n#FastSpaLimao #SpaClub #SelosEmDobro #LimaoSP",
+  "legenda": "Dezembro com selos em dobro no cartão do Spa! ✨\n\nAlém de se cuidar mais em dezembro, você acumula mais benefícios: de 01 a 31/12, cada visita ao Fast Spa vale selo em dobro no seu cartão. Pergunte na recepção.\n\nSeu cuidado continua. Seus benefícios também.\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\n#FastSpaLimao #FastSpa #SelosEmDobro",
   "arquivos": [
    "a451a63a7a91f1ab.mp4"
   ],
@@ -2116,7 +2146,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "bc7c507409745b6f.jpg"
+   "baa0279b14598629.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2144,9 +2174,9 @@
   "fmt": "Feed",
   "nome": "Combo do dia · quarta",
   "status": "AUTO",
-  "legenda": "Combo do dia · quarta 💛 Pé e Mão e ganhe Esfoliação ou sessão de Ledterapia. De R$ 175 por R$ 96. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
+  "legenda": "Combo do dia · quarta 💛 Pé e Mão e ganhe Esfoliação ou sessão de Velaterapia. De R$ 175 por R$ 96. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
   "arquivos": [
-   "8dc2cbfba7394a1c.jpg"
+   "b23599fa32fd4c26.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2997,7 +3027,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "90e91c89cfaa7814.jpg"
+   "432f989b82a52304.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3025,9 +3055,9 @@
   "fmt": "Feed",
   "nome": "Combo do dia · quarta",
   "status": "AUTO",
-  "legenda": "Combo do dia · quarta 💛 Pé e Mão e ganhe Esfoliação ou sessão de Ledterapia. De R$ 175 por R$ 96. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
+  "legenda": "Combo do dia · quarta 💛 Pé e Mão e ganhe Esfoliação ou sessão de Velaterapia. De R$ 175 por R$ 96. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
   "arquivos": [
-   "05d137c7e61e19ff.jpg"
+   "830651c54a728160.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3747,7 +3777,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "936a162343e1309c.jpg"
+   "4211ddb93ea1d1b9.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3775,9 +3805,9 @@
   "fmt": "Feed",
   "nome": "Combo do dia · quarta",
   "status": "AUTO",
-  "legenda": "Combo do dia · quarta 💛 Pé e Mão e ganhe Esfoliação ou sessão de Ledterapia. De R$ 175 por R$ 96. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
+  "legenda": "Combo do dia · quarta 💛 Pé e Mão e ganhe Esfoliação ou sessão de Velaterapia. De R$ 175 por R$ 96. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
   "arquivos": [
-   "44355d34ca0cb8cb.jpg"
+   "9b3d7f02868a7852.jpg"
   ],
   "capa": null,
   "colab": null,

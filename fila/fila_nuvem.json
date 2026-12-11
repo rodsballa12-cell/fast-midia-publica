@@ -1731,6 +1731,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612131030|Story|10h30_STORY_mora-perto",
+  "loja": "ESCOVA",
+  "quando": "2026-12-13T10:30",
+  "fmt": "Story",
+  "nome": "Story Mora perto? Escova antes do almoço. (foto real da fachada)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "ce4709d634e4e111.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202612131130|Story|11h30_STORY_horarios-fim-de-ano",
   "loja": "ESCOVA",
   "quando": "2026-12-13T11:30",
@@ -1746,15 +1761,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612131130|Story|11h30_STORY_plano-anual-cuidado-continua",
+  "id": "SPA|202612131130|Story|11h30_STORY_antes-da-segunda",
   "loja": "SPA",
   "quando": "2026-12-13T11:30",
   "fmt": "Story",
-  "nome": "Plano Anual: o cuidado que faz bem hoje (foto da franquia)",
+  "nome": "Story Antes da segunda, uma pausa. (homem, foto SULTS)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "ccb4a3d2a4134705.jpg"
+   "907a5daadbb0d1fb.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -1770,21 +1785,6 @@
   "legenda": "Horários de fim de ano ✨ 24/12 até as 15h. 25/12 fechado. 31/12 até as 15h. De 01 a 03/01 fechado. Voltamos em 04/01.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362",
   "arquivos": [
    "0f9b8a7059f9e2a4.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612131400|Story|14h_STORY_reserva-story-14h",
-  "loja": "ESCOVA",
-  "quando": "2026-12-13T14:00",
-  "fmt": "Story",
-  "nome": "Reserva: Story 14h",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "7b8fe823e572e62b.jpg"
   ],
   "capa": null,
   "colab": null,

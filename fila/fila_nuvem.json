@@ -2018,15 +2018,17 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612151200|Feed|12h_FEED_cartao-presente-unissex",
+  "id": "SPA|202612151200|Feed|12h_FEED_amigo-secreto-franquia-1012",
   "loja": "SPA",
   "quando": "2026-12-15T12:00",
   "fmt": "Feed",
-  "nome": "Cartão Presente (unissex)",
+  "nome": "Carrossel amigo secreto (Post do Dia, telas 1, 2 e 6)",
   "status": "AUTO",
-  "legenda": "Para quem você quiser. 🩵 O Cartão Presente Fast Spa deixa a pessoa escolher a terapia. Valor e validade no cartão. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
+  "legenda": "No amigo secreto, o cuidado pode ser a sua forma de dizer: “lembrei de você”. 🩵\n\nDe quem está sempre por perto. De quem cuida de tanta gente. De quem merece um momento para também receber atenção.\n\nCom o vale-presente do Fast Spa, você oferece uma pausa para relaxar e deixar que alguém cuide de cada detalhe.\n\nNeste Natal, presenteie com cuidado. Pergunte na recepção e escolha o vale-presente.\n\nO presente muda tudo!\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\n#FastSpaLimao #FastSpa #AmigoSecreto #OPresenteMudaTudo",
   "arquivos": [
-   "02210723f3d201c3.jpg"
+   "42d33a570d50d7e3.jpg",
+   "3ce5721f58dd71b1.jpg",
+   "e2da9899d1ff7ae3.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2455,17 +2457,17 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612182000|Reel|20h_REEL_como-surgiu",
+  "id": "SPA|202612182000|Reel|20h_REEL_plano-anual-natal-franquia-1012",
   "loja": "SPA",
   "quando": "2026-12-18T20:00",
   "fmt": "Reel",
-  "nome": "Reel como surgiu (videomaker)",
+  "nome": "Reel Plano Anual de Natal do Spa (vídeo da franquia, áudio original)",
   "status": "AUTO",
-  "legenda": "Você pergunta, a gente responde: como o Fast Spa nasceu. 🩵 #FastSpaLimao",
+  "legenda": "Você esteve presente para tanta gente neste ano. E para você?\n\nNeste Natal, o convite é reservar um tempo para se cuidar e presentear quem você ama com essa mesma possibilidade. 🩵\n\nNo Plano Anual Fast Spa, você compra 10 terapias e ganha mais 2 à sua escolha. São 12 oportunidades de colocar o seu bem-estar na agenda.\n\nConheça o plano na recepção e escolha quem vai receber esse cuidado. Pode começar por você.\n\nFast Spa. O Presente Muda Tudo.\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\n#FastSpaLimao #FastSpa #PlanoAnual #OPresenteMudaTudo",
   "arquivos": [
-   "f16cf53e807fc148.mp4"
+   "054f7a2f77147026.mp4"
   ],
-  "capa": "d87d3650ba77f709.jpg",
+  "capa": null,
   "colab": null,
   "so_facebook": false
  },

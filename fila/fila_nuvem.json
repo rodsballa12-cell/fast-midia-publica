@@ -1671,6 +1671,21 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202612122000|Reel|20h_REEL_arvore-franquia",
+  "loja": "SPA",
+  "quando": "2026-12-12T20:00",
+  "fmt": "Reel",
+  "nome": "Reel Árvore Premiada (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Árvore Premiada de Natal Fast Spa 🎄\n\nNeste Natal, transforme essa vontade em uma experiência de relaxamento e cuidado. Para quem você ama. Para você também.\n\nNa compra de um pacote de 5 ou mais terapias você tem direito a retirar um voucher premiado da nossa árvore.\n\nViva e presenteie Fast Spa. Sem hora marcada. 🩵\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #SemHoraMarcada #PresentearAlguem",
+  "arquivos": [
+   "d921430391af76f3.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202612122030|Reel|20h30_REEL_cartao-fidelidade-video-loja-sults",
   "loja": "ESCOVA",
   "quando": "2026-12-12T20:30",
@@ -1853,6 +1868,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612141030|Story|10h30_STORY_chegou-foi-atendida",
+  "loja": "ESCOVA",
+  "quando": "2026-12-14T10:30",
+  "fmt": "Story",
+  "nome": "Story Chegou, foi atendida. (foto real do balcão, avaliações do Google)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "e443bbe82aeb9a4c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612141030|Story|10h30_STORY_combo-do-dia-segunda-spa",
   "loja": "SPA",
   "quando": "2026-12-14T10:30",
@@ -1877,21 +1907,6 @@
   "legenda": "Combo do dia · segunda 💛 Fast Retoque + Escova Lisa e ganhe sessão de Ozonioterapia. De R$ 357 por R$ 278. Entra sem marcar. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #ComboDoDia",
   "arquivos": [
    "f1319abbf96732a8.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612141200|Story|12h_STORY_combo-do-dia-segunda",
-  "loja": "ESCOVA",
-  "quando": "2026-12-14T12:00",
-  "fmt": "Story",
-  "nome": "Combo do dia · segunda",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "9156f5422ed1fa6a.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -1943,15 +1958,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612142030|Story|15h30_STORY_desincha",
+  "id": "SPA|202612142030|Story|20h30_STORY_dezembro-em-pe",
   "loja": "SPA",
   "quando": "2026-12-14T20:30",
   "fmt": "Story",
-  "nome": "Desincha",
+  "nome": "Story Dezembro inteiro em pé? (Desincha, terapeuta e perna, foto SULTS)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "e5c20d96467b9e80.jpg"
+   "8ec45fd6335651ff.jpg"
   ],
   "capa": null,
   "colab": null,

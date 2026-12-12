@@ -1592,15 +1592,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612121000|Story|10h_STORY_antes-de-sair-de-casa",
+  "id": "ESCOVA|202612120900|Story|9h_STORY_miriam-plano-anual",
   "loja": "ESCOVA",
-  "quando": "2026-12-12T10:00",
+  "quando": "2026-12-12T09:00",
   "fmt": "Story",
-  "nome": "Story Antes de sair de casa: 3 respostas do direct (foto real da entrada)",
+  "nome": "Story Miriam: Plano Anual (12 escovas, 12 unhas, 12 hidratações), áudio original",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "bc8bda265d348cf2.jpg"
+   "8dfb89adbbd96adc.mp4"
   ],
   "capa": null,
   "colab": null,
@@ -1958,6 +1958,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612142030|Reel|20h30_REEL_da-tempo-22-23",
+  "loja": "ESCOVA",
+  "quando": "2026-12-14T20:30",
+  "fmt": "Reel",
+  "nome": "Reel \"Só quer 22 ou 23? Vem antes. Dá tempo.\" (bastidor sem rosto, trilha própria)",
+  "status": "AUTO",
+  "legenda": "Só quer 22 ou 23? Vem antes. Dá tempo. 💛\n\nSem hora marcada: chegou, fez, saiu. Escova, pés e mãos no ritmo do seu dia.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\nChama no direct para saber o melhor horário.\n\n#FastEscovaLimao #FastEscova #SemHoraMarcada #EscovaLimao #PresenteDeNatal #BelezaNoSeuTempo #ZonaNorteSP #Limao",
+  "arquivos": [
+   "41bf8de429f4fa5d.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612142030|Story|20h30_STORY_dezembro-em-pe",
   "loja": "SPA",
   "quando": "2026-12-14T20:30",
@@ -2070,15 +2085,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612151930|Story|15h30_STORY_confira-o-regulamento-da-campanha",
+  "id": "ESCOVA|202612151930|Story|19h30_STORY_raiz-antes-da-festa",
   "loja": "ESCOVA",
   "quando": "2026-12-15T19:30",
   "fmt": "Story",
-  "nome": "Confira o regulamento da campanha",
+  "nome": "Story Raiz aparecendo antes da festa? (Fast Retoque, foto real do lavatório)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "15e295c32bfc3ed3.jpg"
+   "2e35cfd183d6e6ca.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2100,15 +2115,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612152030|Story|15h30_STORY_cartao-presente-unissex",
+  "id": "SPA|202612152030|Story|20h30_STORY_dezembro-lotado",
   "loja": "SPA",
   "quando": "2026-12-15T20:30",
   "fmt": "Story",
-  "nome": "Cartão Presente (unissex)",
+  "nome": "Story Dezembro lotado? Sua pausa não precisa de agenda. (sala real, SULTS)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "2a73d509a7b9785e.jpg"
+   "a9d68211b935575b.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2160,15 +2175,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612161200|Story|12h_STORY_combo-do-dia-quarta",
+  "id": "ESCOVA|202612161200|Story|10h_STORY_antes-de-sair-de-casa",
   "loja": "ESCOVA",
   "quando": "2026-12-16T12:00",
   "fmt": "Story",
-  "nome": "Combo do dia · quarta",
+  "nome": "Story Antes de sair de casa: 3 respostas do direct (foto real da entrada)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "baa0279b14598629.jpg"
+   "bc8bda265d348cf2.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2274,21 +2289,6 @@
   "legenda": "",
   "arquivos": [
    "514acaa0a73b4f81.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "SPA|202612171200|Feed|12h_FEED_vale-para-dois",
-  "loja": "SPA",
-  "quando": "2026-12-17T12:00",
-  "fmt": "Feed",
-  "nome": "Vale Para Dois",
-  "status": "AUTO",
-  "legenda": "Vale Para Dois 🩵 Duas terapias, no mesmo dia, na sala dupla. Para casais, mãe e filha, amigas. Sem hora marcada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
-  "arquivos": [
-   "d2a203ba72933f89.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2426,21 +2426,6 @@
    "8d3e75e4b00e46df.jpg",
    "86aad6c098559e11.jpg",
    "a6ca9fca948e593d.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612181230|Feed|12h30_FEED_kit-travel-premium-repair",
-  "loja": "ESCOVA",
-  "quando": "2026-12-18T12:30",
-  "fmt": "Feed",
-  "nome": "Kit Travel Premium Repair",
-  "status": "AUTO",
-  "legenda": "Kit Travel Premium Repair 💛 Shampoo + Máscara Premium Repair em uma frasqueira exclusiva. Para presentear quem ama cuidar dos fios ou para a sua viagem. R$ 120. Enquanto durar o estoque. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
-  "arquivos": [
-   "cefe2ce6c0eeec02.jpg"
   ],
   "capa": null,
   "colab": null,

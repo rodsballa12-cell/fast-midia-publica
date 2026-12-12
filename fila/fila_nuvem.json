@@ -2050,15 +2050,20 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612151230|Feed|12h30_FEED_autocuidado-em-dezembro-rende-um-present",
+  "id": "ESCOVA|202612151230|Feed|12h30_FEED_carrossel-4-formas-franquia-1112",
   "loja": "ESCOVA",
   "quando": "2026-12-15T12:30",
   "fmt": "Feed",
-  "nome": "Autocuidado em dezembro rende um presente em janeiro",
+  "nome": "Carrossel 4 formas de cuidar de você neste fim de ano (Post do Dia)",
   "status": "AUTO",
-  "legenda": "Seu autocuidado em dezembro rende um presente em janeiro. 💛 A cada 4 visitas, uma Lavada Detox. Peça o seu Cartão Fidelidade de Natal na recepção. Escova, sem hora marcada. Dá tempo. Av. Dep. Emílio Carlos, 358 #FastEscovaLimao #OPresenteMudaTudo",
+  "legenda": "Neste Natal, cuidar de você tem ainda mais vantagens! ✨\n\nA Fast Escova preparou quatro formas especiais de transformar seus momentos de beleza em ainda mais benefícios: Plano Anual, Cartão Fidelidade, Árvore Premiada e o exclusivo Kit Travel Premium Repair Home Care.\n\nPara presentear quem você ama, inclusive você.\n\nPergunte na recepção e aproveite as condições especiais de Natal. Sem hora marcada.\n\nAv. Dep. Emílio Carlos, 358\n\n#FastEscovaLimao #FastEscova #OPresenteMudaTudo #PostFastEscova",
   "arquivos": [
-   "1ad7741a13069c65.jpg"
+   "664681acdaf2dd91.jpg",
+   "16761c3644052d7b.jpg",
+   "43adbe2612ba547c.jpg",
+   "b80d037f2c52fb30.jpg",
+   "b8bca8078d0533ee.jpg",
+   "5a46b9570bf8f954.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2215,15 +2220,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612162030|Story|15h30_STORY_cartao-presente-unissex",
+  "id": "SPA|202612162030|Story|20h30_STORY_empresas-franquia-1112",
   "loja": "SPA",
   "quando": "2026-12-16T20:30",
   "fmt": "Story",
-  "nome": "Cartão Presente (unissex)",
+  "nome": "Story Presentes para empresas (vídeo da franquia, áudio original)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "3e6e1fd26915b3fc.jpg"
+   "1e3576bbb7bdb6fa.mp4"
   ],
   "capa": null,
   "colab": null,
@@ -2691,21 +2696,6 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612201200|Story|12h_STORY_reserva-story-12h",
-  "loja": "SPA",
-  "quando": "2026-12-20T12:00",
-  "fmt": "Story",
-  "nome": "Reserva: Story 12h",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "6dd96bc9af5e9b61.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "ESCOVA|202612201230|Story|12h30_STORY_reserva-story-12h30",
   "loja": "ESCOVA",
   "quando": "2026-12-20T12:30",
@@ -2961,17 +2951,17 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612222000|Reel|20h_REEL_ambiente",
+  "id": "SPA|202612222000|Reel|20h_REEL_lista-fim-de-ano-franquia-1112",
   "loja": "SPA",
   "quando": "2026-12-22T20:00",
   "fmt": "Reel",
-  "nome": "Reel ambiente (videomaker)",
+  "nome": "Reel Lista de fim de ano: coloque você na sua lista (vídeo da franquia, áudio original)",
   "status": "AUTO",
-  "legenda": "Luz baixa, silêncio e um espaço pensado pra desacelerar. 🩵 Sem hora marcada. #FastSpaLimao",
+  "legenda": "Que entre tantos planos para o próximo ano, um deles seja cuidar mais de você. 🩵\n\nQue o autocuidado deixe de ser uma promessa anotada no papel e encontre espaço na sua rotina. Que você se permita desacelerar, respeitar seus limites e viver momentos inteiramente seus.\n\nNeste Natal, presenteie-se com o bem-estar que você merece.\n\nFast Spa. O presente muda tudo. ✨\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\n#FastSpaLimao #FastSpa #OPresenteMudaTudo #SemHoraMarcada",
   "arquivos": [
-   "5eb91987e8c4b6eb.mp4"
+   "5a81d0fefb33caf8.mp4"
   ],
-  "capa": "cd8b0c55a8fff64a.jpg",
+  "capa": "975d96c1f50889b1.jpg",
   "colab": null,
   "so_facebook": false
  },
@@ -3051,15 +3041,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612231200|Feed|12h_FEED_vale-amigo-secreto-ultimos-dias",
+  "id": "SPA|202612231200|Feed|12h_FEED_falta-alguem-na-lista-franquia-1112",
   "loja": "SPA",
   "quando": "2026-12-23T12:00",
   "fmt": "Feed",
-  "nome": "Vale Amigo Secreto, últimos dias",
+  "nome": "Ainda falta alguém na sua lista? Cartão Presente (Post do Dia)",
   "status": "AUTO",
-  "legenda": "Ainda dá tempo do amigo secreto. 🩵 Vale Amigo Secreto: a pessoa escolhe a terapia. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362 #FastSpaLimao #PresentearAlguem",
+  "legenda": "Ainda não comprou o presente do amigo secreto? Que tal surpreender com algo que não vai ficar esquecido no armário?\n\nPresenteie com uma experiência de bem-estar no Fast Spa. Um momento de relaxamento, cuidado e tranquilidade em meio à correria do fim de ano. 🩵\n\nEscolha um Vale-Presente na recepção e transforme a troca de presentes em uma memória especial. Hoje até as 20h; amanhã, 24/12, até as 15h.\n\nNeste Natal, o presente muda tudo. ✨\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\n#FastSpaLimao #FastSpa #AmigoSecreto #OPresenteMudaTudo",
   "arquivos": [
-   "eccf245ab3e9ee3b.jpg"
+   "e5665277db6e9cd3.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3150,6 +3140,22 @@
   "legenda": "Estamos abertos hoje, até as 15h. 🩵 Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n#FastSpaLimao #FastSpa #SemHoraMarcada #BemEstar\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "c7fc89a77e12492d.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612241000|Story|10h_STORY_presente-hoje-franquia-1112",
+  "loja": "SPA",
+  "quando": "2026-12-24T10:00",
+  "fmt": "Story",
+  "nome": "Vai escolher seu presente hoje? Cartão Presente (2 telas, Post do Dia)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "3afa9e5d362efa5f.jpg",
+   "82fa299e7db2db6d.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3962,6 +3968,21 @@
    "c3f8ceaf6be8c5d6.jpg"
   ],
   "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701052000|Reel|20h_REEL_ambiente",
+  "loja": "SPA",
+  "quando": "2027-01-05T20:00",
+  "fmt": "Reel",
+  "nome": "Reel ambiente (videomaker)",
+  "status": "AUTO",
+  "legenda": "Luz baixa, silêncio e um espaço pensado pra desacelerar. 🩵 Sem hora marcada. #FastSpaLimao",
+  "arquivos": [
+   "5eb91987e8c4b6eb.mp4"
+  ],
+  "capa": "cd8b0c55a8fff64a.jpg",
   "colab": null,
   "so_facebook": false
  }

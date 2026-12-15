@@ -2310,30 +2310,30 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612171700|Story|17h_STORY_retrospectiva-corpo-2026",
+  "id": "SPA|202612171700|Story|17h_STORY_onde-fica-o-spa",
   "loja": "SPA",
   "quando": "2026-12-17T17:00",
   "fmt": "Story",
-  "nome": "Story Retrospectiva do corpo 2026 (pausa)",
+  "nome": "Story Onde fica o Fast Spa? (fachada real, 362)",
   "status": "AUTO",
-  "legenda": "O que seu corpo aguentou em 2026? Feche o ano com uma pausa. 🩵 Pergunte na recepção do Fast Spa Limão. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
+  "legenda": "",
   "arquivos": [
-   "9d3ab48917d84efc.jpg"
+   "0bcc39a96de2a797.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612171930|Story|15h30_STORY_estoura-balao-acima-de-r-200",
+  "id": "ESCOVA|202612171930|Story|19h30_STORY_procurando-a-gente",
   "loja": "ESCOVA",
   "quando": "2026-12-17T19:30",
   "fmt": "Story",
-  "nome": "Estoura Balão (acima de R$ 200)",
+  "nome": "Story Procurando a gente? (fachada real, 358)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "f87329a1f3cfe69c.jpg"
+   "630ff4ca1bdfd4ab.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2600,15 +2600,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612192030|Story|15h30_STORY_desincha",
+  "id": "SPA|202612192030|Story|20h30_STORY_lembrou-de-todo-mundo",
   "loja": "SPA",
   "quando": "2026-12-19T20:30",
   "fmt": "Story",
-  "nome": "Desincha",
+  "nome": "Story Você lembrou de todo mundo. E de você? (maca pronta, SULTS)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "ff045c346a03ef5b.jpg"
+   "ee9365283e0ec950.jpg"
   ],
   "capa": null,
   "colab": null,

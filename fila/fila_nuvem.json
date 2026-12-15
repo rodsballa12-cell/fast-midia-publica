@@ -2175,15 +2175,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612161200|Story|10h_STORY_antes-de-sair-de-casa",
+  "id": "ESCOVA|202612161200|Story|12h_STORY_tenho-estreia",
   "loja": "ESCOVA",
   "quando": "2026-12-16T12:00",
   "fmt": "Story",
-  "nome": "Story Antes de sair de casa: 3 respostas do direct (foto real da entrada)",
+  "nome": "Story Chefe, hoje saio no horário. Tenho estreia. (foto real da escova)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "00d62ce25fd7ad9f.jpg"
+   "c3d026aaf829266a.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2220,15 +2220,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612161930|Story|15h30_STORY_estoura-balao-acima-de-r-200",
+  "id": "ESCOVA|202612161930|Story|19h30_STORY_antes-de-sair-de-casa",
   "loja": "ESCOVA",
   "quando": "2026-12-16T19:30",
   "fmt": "Story",
-  "nome": "Estoura Balão (acima de R$ 200)",
+  "nome": "Story Antes de sair de casa: 3 respostas do direct (foto real da entrada)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "f87329a1f3cfe69c.jpg"
+   "00d62ce25fd7ad9f.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2325,30 +2325,30 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612171930|Story|15h30_STORY_plano-anual",
+  "id": "ESCOVA|202612171930|Story|15h30_STORY_estoura-balao-acima-de-r-200",
   "loja": "ESCOVA",
   "quando": "2026-12-17T19:30",
   "fmt": "Story",
-  "nome": "Plano Anual",
+  "nome": "Estoura Balão (acima de R$ 200)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "abbfbcac1c12acd2.jpg"
+   "f87329a1f3cfe69c.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "SPA|202612172030|Story|15h30_STORY_vale-para-dois",
+  "id": "SPA|202612172030|Story|20h30_STORY_quem-tirou-voce",
   "loja": "SPA",
   "quando": "2026-12-17T20:30",
   "fmt": "Story",
-  "nome": "Vale Para Dois",
+  "nome": "Story Manda pra quem tirou você. (Cartão Presente, foto SULTS da recepção)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "5f90874e67296040.jpg"
+   "7aba960afa44f7ad.jpg"
   ],
   "capa": null,
   "colab": null,

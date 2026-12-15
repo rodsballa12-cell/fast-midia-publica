@@ -218,6 +218,10 @@ def preparar(itens):
 
 
 def pub_facebook(it, est=None):
+    # O Instagram das duas lojas compartilha o reel sozinho no Facebook; mandar também duplicava (10 a 13/12).
+    # so_facebook (o Instagram vem pelo collab) e vídeo longo continuam indo. Se desligarem o compartilhamento no app, apagar este if.
+    if it['fmt'] == 'Reel' and not it.get('so_facebook') and '[vídeo longo]' not in it['nome']:
+        return ['PELO_INSTAGRAM']
     c = CONTAS[it['loja']]; tk = token_pagina(it['loja'])
     if it['fmt'] == 'Reel' and '[vídeo longo]' in it['nome']:  # reel do Facebook só aceita 90 s por aqui: sobe como vídeo comum
         r = http('%s/%s/videos' % (GRAPH, c['page']), dict(access_token=tk, file_url=url_publica(it['arqs'][0]), description=it['legenda']))
@@ -326,7 +330,24 @@ def pub_instagram(it, est=None):
     return p.get('id')
 
 
+def trava(caminho=PASTA + 'publicador.lock'):
+    """Uma rodada por vez (14/12: duas juntas repetiram um story). O Windows solta a trava se o processo morrer."""
+    f = open(caminho, 'a')
+    if NUVEM:  # o GitHub Actions é Linux e já roda um de cada vez
+        return f
+    import msvcrt
+    try:
+        f.seek(0); msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+    except OSError:
+        f.close(); return None
+    return f
+
+
 def rodar(args):
+    if args.executar:
+        rodar.trava = trava()  # guardada na função: se o arquivo fechar, a trava solta
+        if not rodar.trava:
+            print('Outra rodada ainda está publicando; esta não faz nada.'); return
     if not NUVEM and args.executar and os.path.exists(PASTA + 'NUVEM_ATIVA.txt'):
         print('Nuvem ativa: o publicador do PC está em espera (nada publicado aqui).'); return
     if args.agora:

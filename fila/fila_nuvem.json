@@ -2681,6 +2681,21 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202612201200|Story|12h_STORY_presente-fim-de-ano-franquia-1412",
+  "loja": "SPA",
+  "quando": "2026-12-20T12:00",
+  "fmt": "Story",
+  "nome": "Story O presente de fim de ano que você procura está aqui (Post do Dia)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "3276b721d375fd8c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202612201230|Story|12h30_STORY_reserva-story-12h30",
   "loja": "ESCOVA",
   "quando": "2026-12-20T12:30",

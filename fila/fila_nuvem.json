@@ -2310,9 +2310,9 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612171230|Feed|12h30_FEED_plano-anual-seu-presente-pode-durar-o-an",
+  "id": "ESCOVA|202612171430|Feed|14h30_FEED_plano-anual-seu-presente-pode-durar-o-an",
   "loja": "ESCOVA",
-  "quando": "2026-12-17T12:30",
+  "quando": "2026-12-17T14:30",
   "fmt": "Feed",
   "nome": "Plano Anual: seu presente pode durar o ano inteiro",
   "status": "AUTO",
@@ -2334,6 +2334,36 @@
   "legenda": "",
   "arquivos": [
    "0bcc39a96de2a797.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612171800|Story|18h_STORY_aviso-horario-9h",
+  "loja": "ESCOVA",
+  "quando": "2026-12-17T18:00",
+  "fmt": "Story",
+  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "22f5e12bb4fbf667.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612171830|Story|18h30_STORY_aviso-horario-9h",
+  "loja": "SPA",
+  "quando": "2026-12-17T18:30",
+  "fmt": "Story",
+  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "ed66257eef2cae3b.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2400,6 +2430,36 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612181030|Story|10h30_STORY_aviso-horario-9h",
+  "loja": "ESCOVA",
+  "quando": "2026-12-18T10:30",
+  "fmt": "Story",
+  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "4ad7d7d7f034513a.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612181030|Story|10h30_STORY_aviso-horario-9h",
+  "loja": "SPA",
+  "quando": "2026-12-18T10:30",
+  "fmt": "Story",
+  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "a73275f3a0ea77d8.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202612181130|Story|11h30_STORY_23-ou-24",
   "loja": "ESCOVA",
   "quando": "2026-12-18T11:30",
@@ -2415,15 +2475,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612181130|Story|11h30_STORY_avaliacao-do-google",
+  "id": "SPA|202612181130|Story|11h30_STORY_pos-credito",
   "loja": "SPA",
   "quando": "2026-12-18T11:30",
   "fmt": "Story",
-  "nome": "Avaliação do Google",
+  "nome": "Story Ficou até a cena pós-crédito? Seu pescoço também. (estreia do filme; mãos nos ombros de homem, SULTS)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "b5a79e9e85d37fdb.jpg"
+   "7f6dfdec54a1b2f3.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2537,6 +2597,51 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612191030|Story|10h30_STORY_aviso-horario-9h",
+  "loja": "ESCOVA",
+  "quando": "2026-12-19T10:30",
+  "fmt": "Story",
+  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "6718a2d42a1adb86.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612191030|Story|10h30_STORY_aviso-horario-9h",
+  "loja": "SPA",
+  "quando": "2026-12-19T10:30",
+  "fmt": "Story",
+  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "51125ad4ad999205.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612191130|Story|11h30_STORY_pos-credito",
+  "loja": "ESCOVA",
+  "quando": "2026-12-19T11:30",
+  "fmt": "Story",
+  "nome": "Story Cena pós-crédito: a escova ainda no lugar. (estreia do filme; SULTS de costas, 358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "80b6297dcfeceaa9.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612191200|Feed|12h_FEED_desincha-segunda-chamada",
   "loja": "SPA",
   "quando": "2026-12-19T12:00",
@@ -2600,21 +2705,6 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612191930|Story|15h30_STORY_cartao-fidelidade",
-  "loja": "ESCOVA",
-  "quando": "2026-12-19T19:30",
-  "fmt": "Story",
-  "nome": "Cartão Fidelidade",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "9cac9c923df21545.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "SPA|202612192030|Story|20h30_STORY_lembrou-de-todo-mundo",
   "loja": "SPA",
   "quando": "2026-12-19T20:30",
@@ -2666,11 +2756,11 @@
   "fmt": "Feed",
   "nome": "Carrossel Horários de fim de ano",
   "status": "AUTO",
-  "legenda": "Horário de funcionamento da Fast Escova no Limão, Zona Norte, no fim de ano 💛 Segunda a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos ao horário normal. Sem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358",
+  "legenda": "Horário de funcionamento da Fast Escova no Limão, Zona Norte, no fim de ano 💛 Segunda, terça e quarta, das 9h às 20h (novo horário a partir de 21/12). Quinta a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos às 9h. Sem marcar. Dá tempo.\n\nAv. Dep. Emílio Carlos, 358",
   "arquivos": [
    "1fc90ac540a7c75d.jpg",
-   "75473ba9a019b0ea.jpg",
-   "52c7f8e1ed8c4139.jpg",
+   "719aa8ad7301af5e.jpg",
+   "00ded51153670da4.jpg",
    "560cf4e9b184e9e6.jpg"
   ],
   "capa": null,
@@ -2684,11 +2774,11 @@
   "fmt": "Feed",
   "nome": "Carrossel Horários de fim de ano",
   "status": "AUTO",
-  "legenda": "Horário de funcionamento do Fast Spa no Limão, Zona Norte, no fim de ano 🩵 Segunda a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos ao horário normal. Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
+  "legenda": "Horário de funcionamento do Fast Spa no Limão, Zona Norte, no fim de ano 🩵 Segunda, terça e quarta, das 9h às 20h (novo horário a partir de 21/12). Quinta a sábado, das 8h às 20h. Domingo e feriado, das 9h às 15h. Dia 24/12 e dia 31/12 abrimos até as 15h. Dia 25/12 fechado. De 01/01 a 03/01 fechado. Dia 4/01, segunda, voltamos às 9h. Pode vir como está, sem hora marcada.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "e237c9fd642ea744.jpg",
-   "648c4df1a4430f46.jpg",
-   "6a5494d81b6de24b.jpg",
+   "82858a3c3d06401a.jpg",
+   "0fc28f804b35cb7e.jpg",
    "61417f12e756fdb2.jpg"
   ],
   "capa": null,
@@ -2726,6 +2816,36 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612201830|Story|18h30_STORY_aviso-horario-9h",
+  "loja": "ESCOVA",
+  "quando": "2026-12-20T18:30",
+  "fmt": "Story",
+  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "89abdb3a1c1965d7.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612201830|Story|18h30_STORY_aviso-horario-9h",
+  "loja": "SPA",
+  "quando": "2026-12-20T18:30",
+  "fmt": "Story",
+  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "cfe3f1f5d9262e1e.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612202030|Story|15h30_STORY_plano-anual-segunda-foto-do-spa-(story)",
   "loja": "SPA",
   "quando": "2026-12-20T20:30",
@@ -2741,30 +2861,30 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612210800|Story|8h_STORY_estamos-abertos",
+  "id": "ESCOVA|202612210900|Story|9h_STORY_estamos-abertos",
   "loja": "ESCOVA",
-  "quando": "2026-12-21T08:00",
+  "quando": "2026-12-21T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "e5c5aae6eb1ca850.jpg"
+   "46d104a132c0e974.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "SPA|202612210800|Story|8h_STORY_estamos-abertos",
+  "id": "SPA|202612210900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
-  "quando": "2026-12-21T08:00",
+  "quando": "2026-12-21T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "0775ecb154cd5fb4.jpg"
+   "fe729350f869fc40.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2876,30 +2996,30 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612220800|Story|8h_STORY_estamos-abertos",
+  "id": "ESCOVA|202612220900|Story|9h_STORY_estamos-abertos",
   "loja": "ESCOVA",
-  "quando": "2026-12-22T08:00",
+  "quando": "2026-12-22T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "c036bdf82e893121.jpg"
+   "505e3691ecff36d1.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "SPA|202612220800|Story|8h_STORY_estamos-abertos",
+  "id": "SPA|202612220900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
-  "quando": "2026-12-22T08:00",
+  "quando": "2026-12-22T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "01fb5943141785b8.jpg"
+   "e604add65e1b7d3a.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2996,30 +3116,30 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612230800|Story|8h_STORY_estamos-abertos",
+  "id": "ESCOVA|202612230900|Story|9h_STORY_estamos-abertos",
   "loja": "ESCOVA",
-  "quando": "2026-12-23T08:00",
+  "quando": "2026-12-23T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "f00a52381e8fd738.jpg"
+   "24e175b2eedf5b44.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "SPA|202612230800|Story|8h_STORY_estamos-abertos",
+  "id": "SPA|202612230900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
-  "quando": "2026-12-23T08:00",
+  "quando": "2026-12-23T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "1036d5bfc27c62db.jpg"
+   "aac98b527fd480a2.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3492,30 +3612,30 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612280800|Story|8h_STORY_estamos-abertos",
+  "id": "ESCOVA|202612280900|Story|9h_STORY_estamos-abertos",
   "loja": "ESCOVA",
-  "quando": "2026-12-28T08:00",
+  "quando": "2026-12-28T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "7f0d53a7840b622c.jpg"
+   "844b37eb04e65222.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "SPA|202612280800|Story|8h_STORY_estamos-abertos",
+  "id": "SPA|202612280900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
-  "quando": "2026-12-28T08:00",
+  "quando": "2026-12-28T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "e0e3d6e8ddc84c53.jpg"
+   "eb7e4ad81f39f97d.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3627,30 +3747,30 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612290800|Story|8h_STORY_estamos-abertos",
+  "id": "ESCOVA|202612290900|Story|9h_STORY_estamos-abertos",
   "loja": "ESCOVA",
-  "quando": "2026-12-29T08:00",
+  "quando": "2026-12-29T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "9ef4f45f284a39ce.jpg"
+   "d906106cf225621d.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "SPA|202612290800|Story|8h_STORY_estamos-abertos",
+  "id": "SPA|202612290900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
-  "quando": "2026-12-29T08:00",
+  "quando": "2026-12-29T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "26a4734ed7930a8a.jpg"
+   "891fb62a2bd2cb2e.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3762,30 +3882,30 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612300800|Story|8h_STORY_estamos-abertos",
+  "id": "ESCOVA|202612300900|Story|9h_STORY_estamos-abertos",
   "loja": "ESCOVA",
-  "quando": "2026-12-30T08:00",
+  "quando": "2026-12-30T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "c43cf611c19c9387.jpg"
+   "d6476ac8d9e8b74e.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "SPA|202612300800|Story|8h_STORY_estamos-abertos",
+  "id": "SPA|202612300900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
-  "quando": "2026-12-30T08:00",
+  "quando": "2026-12-30T09:00",
   "fmt": "Story",
   "nome": "Estamos abertos",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "9502710e430db298.jpg"
+   "bddef82610f88b38.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3957,9 +4077,9 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202701040800|Story|8h_STORY_voltamos-em-04/01",
+  "id": "ESCOVA|202701040900|Story|8h_STORY_voltamos-em-04/01",
   "loja": "ESCOVA",
-  "quando": "2027-01-04T08:00",
+  "quando": "2027-01-04T09:00",
   "fmt": "Story",
   "nome": "Voltamos em 04/01",
   "status": "AUTO",
@@ -3972,9 +4092,9 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202701040800|Story|8h_STORY_voltamos-em-04/01",
+  "id": "SPA|202701040900|Story|8h_STORY_voltamos-em-04/01",
   "loja": "SPA",
-  "quando": "2027-01-04T08:00",
+  "quando": "2027-01-04T09:00",
   "fmt": "Story",
   "nome": "Voltamos em 04/01",
   "status": "AUTO",

@@ -2340,36 +2340,6 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612171800|Story|18h_STORY_aviso-horario-9h",
-  "loja": "ESCOVA",
-  "quando": "2026-12-17T18:00",
-  "fmt": "Story",
-  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "22f5e12bb4fbf667.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "SPA|202612171830|Story|18h30_STORY_aviso-horario-9h",
-  "loja": "SPA",
-  "quando": "2026-12-17T18:30",
-  "fmt": "Story",
-  "nome": "Aviso: novo horario seg/ter/qua abre as 9h (a partir de 21/12)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "ed66257eef2cae3b.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "ESCOVA|202612171930|Story|19h30_STORY_procurando-a-gente",
   "loja": "ESCOVA",
   "quando": "2026-12-17T19:30",
@@ -2475,28 +2445,13 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612181130|Story|11h30_STORY_pos-credito",
-  "loja": "SPA",
-  "quando": "2026-12-18T11:30",
-  "fmt": "Story",
-  "nome": "Story Ficou até a cena pós-crédito? Seu pescoço também. (estreia do filme; mãos nos ombros de homem, SULTS)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "7f6dfdec54a1b2f3.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "SPA|202612181200|Feed|12h_FEED_carrossel-cartao-presente-presente-de-ul",
   "loja": "SPA",
   "quando": "2026-12-18T12:00",
   "fmt": "Feed",
   "nome": "Carrossel Cartão Presente, presente de última hora",
   "status": "AUTO",
-  "legenda": "Cartão Presente de massagem no Limão, Zona Norte: presente de última hora. 🩵 Cartão Presente Fast Spa: a pessoa escolhe a terapia. Valor e validade no cartão. Fale com a recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
+  "legenda": "Cartão Presente de massagem no Limão, Zona Norte: presente de última hora. 🩵 Cartão Presente Fast Spa: a pessoa escolhe a terapia. Fale com a recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
   "arquivos": [
    "8d3e75e4b00e46df.jpg",
    "86aad6c098559e11.jpg",
@@ -2590,7 +2545,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "82816774c40132c4.jpg"
+   "0441544eea8c3fa5.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2621,21 +2576,6 @@
   "legenda": "",
   "arquivos": [
    "51125ad4ad999205.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612191130|Story|11h30_STORY_pos-credito",
-  "loja": "ESCOVA",
-  "quando": "2026-12-19T11:30",
-  "fmt": "Story",
-  "nome": "Story Cena pós-crédito: a escova ainda no lugar. (estreia do filme; SULTS de costas, 358)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "80b6297dcfeceaa9.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2786,15 +2726,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612201200|Story|12h_STORY_presente-fim-de-ano-franquia-1412",
+  "id": "SPA|202612201200|Story|12h_STORY_ontem-em-pe",
   "loja": "SPA",
   "quando": "2026-12-20T12:00",
   "fmt": "Story",
-  "nome": "Story O presente de fim de ano que você procura está aqui (Post do Dia)",
+  "nome": "Story Dezembro inteiro em pé? Hoje, pausa. (362)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "3276b721d375fd8c.jpg"
+   "c6f78663f7f41981.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2854,7 +2794,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "efba5b378758464d.jpg"
+   "53b14e94588ad91a.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3086,17 +3026,32 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612222000|Reel|20h_REEL_lista-fim-de-ano-franquia-1112",
+  "id": "SPA|202612222000|Reel|20h_REEL_nao-resolve",
   "loja": "SPA",
   "quando": "2026-12-22T20:00",
   "fmt": "Reel",
-  "nome": "Reel Lista de fim de ano: coloque você na sua lista (vídeo da franquia, áudio original)",
+  "nome": "Reel Massagem não resolve o seu dezembro. Mas cuida de você. (cenas SULTS, sem fala)",
   "status": "AUTO",
-  "legenda": "Autocuidado e massagem no Limão, Zona Norte.\n\nQue entre tantos planos para o próximo ano, um deles seja cuidar mais de você. 🩵\n\nQue o autocuidado deixe de ser uma promessa anotada no papel e encontre espaço na sua rotina. Que você se permita desacelerar, respeitar seus limites e viver momentos inteiramente seus.\n\nNeste Natal, presenteie-se com o bem-estar que você merece.\n\nFast Spa. O presente muda tudo. ✨\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362",
+  "legenda": "Massagem no Limão, Zona Norte, para quem passou dezembro em pé. 🩵 A gente cuida. Pode vir como está, sem hora marcada. Av. Dep. Emílio Carlos, 362. Massagem é um cuidado complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
-   "5a81d0fefb33caf8.mp4"
+   "9636b9ba1f7b8616.mp4"
   ],
-  "capa": "975d96c1f50889b1.jpg",
+  "capa": "0c716ba180deaf8c.jpg",
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612222030|Reel|20h30_REEL_nao-resolve",
+  "loja": "ESCOVA",
+  "quando": "2026-12-22T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Escova não resolve todos os problemas. Mas resolve o cabelo. (cena real do lavatório, sem fala)",
+  "status": "AUTO",
+  "legenda": "Escova no Limão, Zona Norte, sem hora marcada. 💛 Não resolve todos os problemas, mas o cabelo a gente resolve. Manda pra amiga que está precisando. Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "487f042cbbeeb398.mp4"
+  ],
+  "capa": "d96fd1dbd18dc29c.jpg",
   "colab": null,
   "so_facebook": false
  },
@@ -3417,15 +3372,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612261400|Story|14h_STORY_reserva-story-14h",
+  "id": "ESCOVA|202612261400|Story|14h_STORY_natal-cozinha",
   "loja": "ESCOVA",
   "quando": "2026-12-26T14:00",
   "fmt": "Story",
-  "nome": "Reserva: Story 14h",
+  "nome": "Story Passou o Natal na cozinha? Agora é a sua vez na cadeira. (358)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "0b1edec2dd711128.jpg"
+   "7eb6d0065e180659.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3582,15 +3537,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612271200|Story|12h_STORY_reserva-story-12h",
+  "id": "SPA|202612271200|Story|12h_STORY_ganhou-massagem",
   "loja": "SPA",
   "quando": "2026-12-27T12:00",
   "fmt": "Story",
-  "nome": "Reserva: Story 12h",
+  "nome": "Story Ganhou massagem de presente? Pode vir como está. (362)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "6331f38a2a638cd1.jpg"
+   "d2cc82ab56015a54.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3603,9 +3558,9 @@
   "fmt": "Feed",
   "nome": "Plano Anual: em 2027, mais bem-estar",
   "status": "AUTO",
-  "legenda": "Plano Anual de massagem no Limão, Zona Norte: em 2027, mais bem-estar. 🩵 10 terapias + 2 à sua escolha. Só até 31/12. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
+  "legenda": "Plano Anual de massagem no Limão, Zona Norte: em 2027, mais bem-estar. 🩵 10 terapias + 2 à sua escolha. Até 30/01. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
   "arquivos": [
-   "867ed10f4d60c98d.jpg"
+   "605be2d2d185114c.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3875,7 +3830,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "041bd046cb8a0df7.jpg"
+   "10be45a32cd63c16.jpg"
   ],
   "capa": null,
   "colab": null,

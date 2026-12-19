@@ -2906,6 +2906,21 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202612212000|Reel|20h_REEL_filme-natal-franquia-1812",
+  "loja": "SPA",
+  "quando": "2026-12-21T20:00",
+  "fmt": "Reel",
+  "nome": "Reel Filme de Natal Fast Spa 2026, 2 min (franquia, áudio original) [vídeo longo]",
+  "status": "AUTO",
+  "legenda": "Massagem e pausa no Limão, Zona Norte, para quem passou dezembro cuidando de todo mundo. 🩵\n\nTrabalho para concluir, presentes para escolher, casa para organizar, ceia para preparar. Em dezembro, parece que tudo precisa de você. E como você está?\n\nO descanso vai ficando para depois, mas receber cuidado também pode fazer parte desses dias.\n\nNeste Natal, encontre no Fast Spa um momento para desacelerar e aproveitar os encontros com quem você ama. E, na hora de presentear, ofereça esse cuidado também.\n\nO Presente Muda Tudo. Inclusive o tempo que você se permite viver agora. ✨\n\nMassagem é um cuidado complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362",
+  "arquivos": [
+   "0a6f9b9283fb5ca2.mp4"
+  ],
+  "capa": "3dc727e1596e423d.jpg",
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202612212030|Reel|20h30_REEL_kit-travel",
   "loja": "ESCOVA",
   "quando": "2026-12-21T20:30",
@@ -3176,17 +3191,17 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612232030|Reel|20h30_REEL_fast-cuticulas",
+  "id": "ESCOVA|202612232030|Reel|20h30_REEL_teaser-natal-03-franquia-1812",
   "loja": "ESCOVA",
   "quando": "2026-12-23T20:30",
   "fmt": "Reel",
-  "nome": "Reel Fast Cutículas (Brenda, vídeo da franquia, áudio original)",
+  "nome": "Reel Teaser de Natal 03: tudo é uma questão de tempo (vídeo da franquia, áudio original)",
   "status": "AUTO",
-  "legenda": "Fast Cutículas, cuidado de unha e cutícula no Limão, Zona Norte. 💛 Cutícula com aspecto de unha recém-feita entre uma manicure e outra. Fast Cutículas: pergunte na recepção.\n\nAv. Dep. Emílio Carlos, 358",
+  "legenda": "Escova e cuidado com o cabelo no Limão, Zona Norte, para quem deixou o próprio descanso para depois. 💛\n\nA gente aprende a dar um jeito em tudo. Encaixa mais um compromisso, resolve só mais uma coisinha, deixa o descanso para amanhã e promete que semana que vem vai ser diferente.\n\nMas quando foi que cuidar de si mesma virou algo que precisa caber na agenda?\n\nNeste Natal, queremos te lembrar que você também merece estar na sua própria lista de prioridades.\n\nPorque o presente muda tudo. E, às vezes, tudo o que a gente precisa é de um momento só nosso.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
   "arquivos": [
-   "6376e1707fb3d38e.mp4"
+   "457598c9b67abaca.mp4"
   ],
-  "capa": null,
+  "capa": "69986f27369ccb14.jpg",
   "colab": null,
   "so_facebook": false
  },
@@ -3417,21 +3432,6 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612262000|Reel|20h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
-  "loja": "SPA",
-  "quando": "2026-12-26T20:00",
-  "fmt": "Reel",
-  "nome": "Reel Tour Fast Spa (vídeo da franquia, áudio original)",
-  "status": "AUTO",
-  "legenda": "Massagem no Limão, Zona Norte: tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir. 🩵 Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
-  "arquivos": [
-   "1e0530cac7bdb2b0.mp4"
-  ],
-  "capa": "cfbde9a00bf0daa9.jpg",
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "SPA|202612262030|Story|15h30_STORY_desincha",
   "loja": "SPA",
   "quando": "2026-12-26T20:30",
@@ -3441,21 +3441,6 @@
   "legenda": "",
   "arquivos": [
    "2d76ec0be1e68aa5.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612262030|Reel|reel_0901",
-  "loja": "ESCOVA",
-  "quando": "2026-12-26T20:30",
-  "fmt": "Reel",
-  "nome": "Reel do videomaker: Seu estresse pode ser falta disso (IMG_0901)",
-  "status": "AUTO",
-  "legenda": "Você sabia que talvez seu estresse seja falta disso aqui? 💛\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
-  "arquivos": [
-   "b9ac3b0ea4747375.mp4"
   ],
   "capa": null,
   "colab": null,
@@ -3687,15 +3672,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612282030|Reel|reel_7723",
+  "id": "ESCOVA|202612282030|Reel|reel_0901",
   "loja": "ESCOVA",
   "quando": "2026-12-28T20:30",
   "fmt": "Reel",
-  "nome": "Reel do videomaker: Premium Repair, Detox e Lavagem, versão 2 (IMG_7723)",
+  "nome": "Reel do videomaker: Seu estresse pode ser falta disso (IMG_0901)",
   "status": "AUTO",
-  "legenda": "Peça uma lavagem na sua próxima escova. 💛\nPremium Repair e Detox no lavatório, com a gente.\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
+  "legenda": "Você sabia que talvez seu estresse seja falta disso aqui? 💛\nEscova, sem hora marcada. Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358\n#FastEscovaLimao #FastEscova #SemHoraMarcada #JeitoFastDeSer #Limao",
   "arquivos": [
-   "45917ea538746138.mp4"
+   "b9ac3b0ea4747375.mp4"
   ],
   "capa": null,
   "colab": null,
@@ -3936,6 +3921,36 @@
   "legenda": "",
   "arquivos": [
    "86ddbd3aebb13610.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612302000|Reel|20h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
+  "loja": "SPA",
+  "quando": "2026-12-30T20:00",
+  "fmt": "Reel",
+  "nome": "Reel Tour Fast Spa (vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Massagem no Limão, Zona Norte: tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir. 🩵 Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
+  "arquivos": [
+   "1e0530cac7bdb2b0.mp4"
+  ],
+  "capa": "cfbde9a00bf0daa9.jpg",
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612302030|Reel|20h30_REEL_fast-cuticulas",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Fast Cutículas (Brenda, vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Fast Cutículas, cuidado de unha e cutícula no Limão, Zona Norte. 💛 Cutícula com aspecto de unha recém-feita entre uma manicure e outra. Fast Cutículas: pergunte na recepção.\n\nAv. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "6376e1707fb3d38e.mp4"
   ],
   "capa": null,
   "colab": null,

@@ -2854,7 +2854,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "cb1747cc8d4cec4e.jpg"
+   "01fea8a51d12c97d.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2869,7 +2869,7 @@
   "status": "AUTO",
   "legenda": "Limpeza de pele no Limão, Zona Norte: Pele de Réveillon 🩵 Limpeza de Pele + máscara de LED, de 21 a 31/12, para chegar bem na virada. Pergunte na recepção. Massagem é um cuidado complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
   "arquivos": [
-   "1aa4b159e72f8354.jpg"
+   "942383788affc866.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -2936,15 +2936,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612212030|Story|15h30_STORY_pele-de-reveillon",
+  "id": "SPA|202612212030|Story|20h30_STORY_depois-do-trabalho",
   "loja": "SPA",
   "quando": "2026-12-21T20:30",
   "fmt": "Story",
-  "nome": "Pele de Réveillon",
+  "nome": "Story Vai fazer o que depois do trabalho? Descansar do trabalho. (362)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "d19f8ee6161ed772.jpg"
+   "b20c68b9c59b0a77.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3004,7 +3004,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "ff8309818ec02157.jpg"
+   "ff27b892be1f5e25.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3035,6 +3035,21 @@
   "legenda": "Vale presente de escova e unha no Limão, Zona Norte: presente de fim de ano para qualquer serviço da Fast Escova. 💛 Pergunte na recepção.\n\nAv. Dep. Emílio Carlos, 358",
   "arquivos": [
    "5534e0be66f40922.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612221930|Story|19h30_STORY_ninguem-marca",
+  "loja": "ESCOVA",
+  "quando": "2026-12-22T19:30",
+  "fmt": "Story",
+  "nome": "Story A das 9h quer vir às 14h? Pode. Aqui ninguém marca. (358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "61a276a5fedc116c.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3139,7 +3154,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "75af1f2843913731.jpg"
+   "10221c3aa6f1ee55.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3251,16 +3266,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612241000|Story|10h_STORY_presente-hoje-franquia-1112",
+  "id": "SPA|202612241000|Story|10h_STORY_presente-ultima-hora",
   "loja": "SPA",
   "quando": "2026-12-24T10:00",
   "fmt": "Story",
-  "nome": "Vai escolher seu presente hoje? Cartão Presente (2 telas, Post do Dia)",
+  "nome": "Story Presente de última hora? Cartão Presente, hoje das 8h às 15h (362)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "3afa9e5d362efa5f.jpg",
-   "82fa299e7db2db6d.jpg"
+   "f0f7d1d5bfa0d1f4.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3335,7 +3349,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "f104a4332a4a7fb2.jpg"
+   "f4fb9e4858d2e29b.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3350,7 +3364,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "713a094f6ed1ba11.jpg"
+   "a182e90aab19c24d.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3425,22 +3439,22 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "e6140dd4a705714a.jpg"
+   "b3487e75d8d0175f.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "SPA|202612262030|Story|15h30_STORY_desincha",
+  "id": "SPA|202612262030|Story|20h30_STORY_maca-ferias",
   "loja": "SPA",
   "quando": "2026-12-26T20:30",
   "fmt": "Story",
-  "nome": "Desincha",
+  "nome": "Story Muita maca entrou de férias. A nossa, não. (362)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "2d76ec0be1e68aa5.jpg"
+   "f71ce18b5f237c8c.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3455,7 +3469,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "2c4ea56c47183b5f.jpg"
+   "ded26140b787ceaa.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3507,15 +3521,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612271200|Story|12h_STORY_reserva-story-12h",
+  "id": "ESCOVA|202612271200|Story|12h_STORY_depois-do-almoco",
   "loja": "ESCOVA",
   "quando": "2026-12-27T12:00",
   "fmt": "Story",
-  "nome": "Reserva: Story 12h",
+  "nome": "Story E depois do almoço? Cabelo e make, hoje das 9h às 15h (358)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "fb4471966207332d.jpg"
+   "5d130d1ccdd43b6a.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3560,7 +3574,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "844b37eb04e65222.jpg"
+   "4c3e2d2dff25d7ef.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3590,7 +3604,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "5f3373e87ec4e79f.jpg"
+   "d8a1d72152f3e366.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3605,7 +3619,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "cb1747cc8d4cec4e.jpg"
+   "01fea8a51d12c97d.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3642,15 +3656,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612281930|Story|15h30_STORY_estoura-balao-ultima-semana",
+  "id": "ESCOVA|202612281930|Story|19h30_STORY_mostrar-o-cabelo",
   "loja": "ESCOVA",
   "quando": "2026-12-28T19:30",
   "fmt": "Story",
-  "nome": "Estoura Balão: última semana",
+  "nome": "Story Vai fazer o que depois do salão? Nada. Só mostrar o cabelo. (358)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "c6b17553d28c8026.jpg"
+   "075dc284699d7c90.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3665,7 +3679,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "17d37f87935d2f35.jpg"
+   "34fae95c4b229b07.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3680,7 +3694,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "d906106cf225621d.jpg"
+   "f8c4d5a077a5eec3.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3725,7 +3739,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "ff8309818ec02157.jpg"
+   "ff27b892be1f5e25.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3756,6 +3770,21 @@
   "legenda": "Plano Anual de escova e unha no Limão, Zona Norte: em 2027, a meta é se cuidar! 💛 Plano Anual de Natal: 12 escovas + 12 serviços de unha (pé ou mão), com 12 hidratações e 4 produtos de lançamento ao longo do ano. Os produtos chegam durante 2027 e você retira aqui na loja. Pergunte na recepção. Av. Dep. Emílio Carlos, 358",
   "arquivos": [
    "cd1f24899399a1e3.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612291930|Story|19h30_STORY_primeira-vez-retoque",
+  "loja": "ESCOVA",
+  "quando": "2026-12-29T19:30",
+  "fmt": "Story",
+  "nome": "Story Primeira vez no Retoque? A gente explica antes de começar. (358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "07c6a5453912ef71.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3815,7 +3844,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "d6476ac8d9e8b74e.jpg"
+   "8c5d0cddcee18377.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3860,7 +3889,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "75af1f2843913731.jpg"
+   "10221c3aa6f1ee55.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4010,7 +4039,7 @@
   "status": "AUTO",
   "legenda": "Feliz Ano Novo da Fast Escova Limão, Zona Norte. 💛 2027 começa cuidando de você. Av. Dep. Emílio Carlos, 358",
   "arquivos": [
-   "aceb38c8984d21af.jpg"
+   "f3c8a12cea019480.jpg"
   ],
   "capa": null,
   "colab": null,

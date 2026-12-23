@@ -3403,6 +3403,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612240930|Story|9h30_STORY_plastica-pes-ceia",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T09:30",
+  "fmt": "Story",
+  "nome": "Story Pés prontos pra ceia? Plástica dos Pés R$ 99 / VIP R$ 129 (358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "7697ce044bc26ecc.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612241000|Story|10h_STORY_presente-ultima-hora",
   "loja": "SPA",
   "quando": "2026-12-24T10:00",
@@ -3457,6 +3472,21 @@
   "legenda": "Feliz Natal do Fast Spa Limão, Zona Norte. 🩵 Que o seu dia seja leve. Obrigada por escolher o Fast Spa. Este cuidado é complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
   "arquivos": [
    "4bd53ab17134104d.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612241300|Story|13h_STORY_antes-da-ceia",
+  "loja": "SPA",
+  "quando": "2026-12-24T13:00",
+  "fmt": "Story",
+  "nome": "Story Antes da ceia, uma pausa. (homem, foto real, 362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "933dae03b2fa5b2c.jpg"
   ],
   "capa": null,
   "colab": null,

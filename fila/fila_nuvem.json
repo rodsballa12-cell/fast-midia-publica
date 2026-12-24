@@ -3628,6 +3628,21 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202612262000|Reel|20h_REEL_cuidou-de-todo-mundo",
+  "loja": "SPA",
+  "quando": "2026-12-26T20:00",
+  "fmt": "Reel",
+  "nome": "Reel Cuidou de todo mundo em dezembro? Agora é a sua vez. (cenas SULTS, só mãos, sem fala)",
+  "status": "AUTO",
+  "legenda": "Spa no Limão, Zona Norte de São Paulo: cuidou de todo mundo em dezembro? Agora é a sua vez. Pedras quentes, pés e costas no Fast Spa Limão, sem hora marcada, para mulheres e homens. Manda pra quem cuidou de todo mundo. Av. Dep. Emílio Carlos, 362, Limão. Pode vir como está. 🩵\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "c70e5b4b0551790a.mp4"
+  ],
+  "capa": "938dc4fe24ed2e9a.jpg",
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612262030|Story|20h30_STORY_maca-ferias",
   "loja": "SPA",
   "quando": "2026-12-26T20:30",
@@ -3727,6 +3742,23 @@
   "legenda": "Presente de spa no Limão, Zona Norte de São Paulo: ganhou uma pausa de presente? Pode vir como está. Domingo, 27, das 9h às 15h. Sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Passe na recepção. Este cuidado é complementar e não substitui acompanhamento de saúde. #spalimao #presente #zonanorte",
   "arquivos": [
    "6623397c376ed0eb.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612271230|Feed|12h30_FEED_carrossel-calor-la-fora",
+  "loja": "ESCOVA",
+  "quando": "2026-12-27T12:30",
+  "fmt": "Feed",
+  "nome": "Carrossel Calor lá fora. Cabelo pronto aqui. (3 telas, foto real, 358)",
+  "status": "AUTO",
+  "legenda": "Escova no Limão, Zona Norte de São Paulo, para os dias de calor: lá fora o sol, aqui a escova, sem hora marcada. Escova, maquiagem e unhas no mesmo lugar, na Fast Escova Limão. Chama quem vai sair com você. Av. Dep. Emílio Carlos, 358, Limão.",
+  "arquivos": [
+   "148355c0694c72a9.jpg",
+   "3a55649833878df2.jpg",
+   "5de9202501559ed6.jpg"
   ],
   "capa": null,
   "colab": null,

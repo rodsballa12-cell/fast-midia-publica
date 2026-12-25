@@ -3478,6 +3478,66 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612241230|Story|12h30_STORY_maquiagem-1",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T12:30",
+  "fmt": "Story",
+  "nome": "Maquiagem 1/4: O trabalho da nossa maquiadora, passo a passo",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "6174bcc7ba30ef20.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612241231|Story|12h31_STORY_maquiagem-2",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T12:31",
+  "fmt": "Story",
+  "nome": "Maquiagem 2/4: Batom e delineado, um detalhe de cada vez",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "62f04a1d825474c4.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612241232|Story|12h32_STORY_maquiagem-3",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T12:32",
+  "fmt": "Story",
+  "nome": "Maquiagem 3/4: Cada detalhe nos labios",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "410f1659da2aa08c.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612241233|Story|12h33_STORY_maquiagem-4",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T12:33",
+  "fmt": "Story",
+  "nome": "Maquiagem 4/4: Pronta para a ceia de Natal, chame no direct",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "923e24dce12336d1.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612241300|Story|13h_STORY_antes-da-ceia",
   "loja": "SPA",
   "quando": "2026-12-24T13:00",
@@ -3487,6 +3547,66 @@
   "legenda": "",
   "arquivos": [
    "933dae03b2fa5b2c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612241350|Story|13h50_STORY_salao-cheio-1",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T13:50",
+  "fmt": "Story",
+  "nome": "Salao cheio 1/4: Vespera de Natal, salao cheio e casa enfeitada",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "7f7136ec422d8eaa.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612241351|Story|13h51_STORY_salao-cheio-2",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T13:51",
+  "fmt": "Story",
+  "nome": "Salao cheio 2/4: Equipe a todo vapor em clima de Natal",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "8515ed0aa2ee78a2.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612241352|Story|13h52_STORY_salao-cheio-3",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T13:52",
+  "fmt": "Story",
+  "nome": "Salao cheio 3/4: Cada cadeira ocupada",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "6944711b667e88af.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612241353|Story|13h53_STORY_salao-cheio-4",
+  "loja": "ESCOVA",
+  "quando": "2026-12-24T13:53",
+  "fmt": "Story",
+  "nome": "Salao cheio 4/4: A gente fecha hoje as 15h, chame no direct",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "3a05ae0c22768bd2.mp4"
   ],
   "capa": null,
   "colab": null,
@@ -3757,8 +3877,7 @@
   "legenda": "Escova no Limão, Zona Norte de São Paulo, para os dias de calor: lá fora o sol, aqui a escova, sem hora marcada. Escova, maquiagem e unhas no mesmo lugar, na Fast Escova Limão. Chama quem vai sair com você. Av. Dep. Emílio Carlos, 358, Limão.",
   "arquivos": [
    "148355c0694c72a9.jpg",
-   "3a55649833878df2.jpg",
-   "5de9202501559ed6.jpg"
+   "3a55649833878df2.jpg"
   ],
   "capa": null,
   "colab": null,

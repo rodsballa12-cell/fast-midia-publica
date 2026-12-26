@@ -3673,13 +3673,28 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612261130|Story|11h30_STORY_quick-aviso",
+  "loja": "ESCOVA",
+  "quando": "2026-12-26T11:30",
+  "fmt": "Story",
+  "nome": "Story Quick de cadeira: aviso de quarta 30/12 (358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "fdb332aa847bdac7.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612261200|Feed|12h_FEED_dia-26-nao-fazer-nada",
   "loja": "SPA",
   "quando": "2026-12-26T12:00",
   "fmt": "Feed",
   "nome": "Dia 26 é dia de não fazer nada. (362)",
   "status": "AUTO",
-  "legenda": "Spa no Limão, Zona Norte de São Paulo, para o dia em que você não quer fazer nada. Manda para quem cozinhou, serviu e lavou a louça. Até 31/12 tem o Desincha: Fast Spa Detox + Pernas e Pés Cansados. Sábado, 26, das 8h às 20h, sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Pode vir como está. Este cuidado é complementar e não substitui acompanhamento de saúde. #spalimao #desincha #zonanorte",
+  "legenda": "Spa no Limão, Zona Norte de São Paulo, para o dia em que você não quer fazer nada. Manda para quem cozinhou, serviu e lavou a louça. Até 31/12 tem o Desincha: Fast Spa Detox + Pernas e Pés Cansados. Sábado, 26, das 8h às 20h, sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Pode vir como está. Este cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "148d8eb437ec25bc.jpg"
   ],
@@ -3694,7 +3709,7 @@
   "fmt": "Feed",
   "nome": "Estoura Balão, última semana",
   "status": "AUTO",
-  "legenda": "Escova sem hora marcada no Limão, Zona Norte de São Paulo: última semana do Estoura Balão na Fast Escova. Compras a partir de R$ 200 dão direito a 1 balão com brindes dentro. Pergunte na recepção como funciona. Sábado, das 8h às 20h. Av. Dep. Emílio Carlos, 358. #FastEscovaLimao #EscovaNoLimao #ZonaNorteSP",
+  "legenda": "Escova sem hora marcada no Limão, Zona Norte de São Paulo: última semana do Estoura Balão na Fast Escova. Compras a partir de R$ 200 dão direito a 1 balão com brindes dentro. Pergunte na recepção como funciona. Sábado, das 8h às 20h. Av. Dep. Emílio Carlos, 358.",
   "arquivos": [
    "aed15b1268365216.jpg"
   ],
@@ -3890,7 +3905,7 @@
   "fmt": "Feed",
   "nome": "Plano Anual: em 2027, mais bem-estar",
   "status": "AUTO",
-  "legenda": "Plano Anual de spa no Limão, Zona Norte de São Paulo: em 2027, mais bem-estar. 10 terapias + 2 à sua escolha, até 30/01. Domingo, 27, das 9h às 15h. Sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Pergunte na recepção. Este cuidado é complementar e não substitui acompanhamento de saúde. #spalimao #planoanual #zonanorte",
+  "legenda": "Plano Anual de spa no Limão, Zona Norte de São Paulo: em 2027, mais bem-estar. 10 terapias + 2 à sua escolha, até 30/01. Domingo, 27, das 9h às 15h. Sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Pergunte na recepção. Este cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "91df69839c3ed441.jpg"
   ],
@@ -3980,7 +3995,7 @@
   "fmt": "Feed",
   "nome": "Combo do dia · segunda",
   "status": "AUTO",
-  "legenda": "Escova lisa sem hora marcada no Limão, Zona Norte de São Paulo: combo do dia de segunda na Fast Escova. Fast Retoque + Escova Lisa e ganhe sessão de Ozonioterapia. De R$ 357 por R$ 278. Fast Escova Limão: Av. Dep. Emílio Carlos, 358, Limão, Zona Norte de São Paulo. Segunda a quarta, das 9h às 20h. Entra sem marcar. Dá tempo. #escovalimao #escovalisa",
+  "legenda": "Escova lisa sem hora marcada no Limão, Zona Norte de São Paulo: combo do dia de segunda na Fast Escova. Fast Retoque + Escova Lisa e ganhe sessão de Ozonioterapia. De R$ 357 por R$ 278. Fast Escova Limão: Av. Dep. Emílio Carlos, 358, Limão, Zona Norte de São Paulo. Segunda a quarta, das 9h às 20h. Entra sem marcar. Dá tempo.",
   "arquivos": [
    "ed52929e44d1ee1e.jpg"
   ],
@@ -4000,6 +4015,21 @@
    "84c0a4287cff79c6.jpg"
   ],
   "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612282000|Reel|20h_REEL_sem-pressa",
+  "loja": "SPA",
+  "quando": "2026-12-28T20:00",
+  "fmt": "Reel",
+  "nome": "Reel Dezembro foi com pressa. Aqui é sem pressa. (cenas SULTS, sem fala)",
+  "status": "AUTO",
+  "legenda": "Spa no Limão, Zona Norte de São Paulo: dezembro foi com pressa. Aqui é sem pressa. Esfoliação, pernas leves e uma pausa de verdade no Fast Spa Limão, sem hora marcada, para mulheres e homens. Manda pra quem correu o mês inteiro. Av. Dep. Emílio Carlos, 362, Limão. Pode vir como está. 🩵\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "132a2a5b9a6d1faa.mp4"
+  ],
+  "capa": "20cd8e3bda7cd39c.jpg",
   "colab": null,
   "so_facebook": false
  },
@@ -4145,7 +4175,7 @@
   "fmt": "Reel",
   "nome": "Reel passeio salao (videomaker)",
   "status": "AUTO",
-  "legenda": "Salão de escova no Limão, Zona Norte de São Paulo: cada detalhe pensado pra você ficar linda no seu tempo. Conheça a Fast Escova Limão. Sem hora marcada. Seg a qua 9h às 20h, qui a sáb 8h às 20h, dom 9h às 15h. Av. Dep. Emílio Carlos, 358. #escovanolimao #fastescova",
+  "legenda": "Salão de escova no Limão, Zona Norte de São Paulo: cada detalhe pensado pra você ficar linda no seu tempo. Conheça a Fast Escova Limão. Sem hora marcada. Seg a qua 9h às 20h, qui a sáb 8h às 20h, dom 9h às 15h. Av. Dep. Emílio Carlos, 358.",
   "arquivos": [
    "7424228a6f843123.mp4"
   ],
@@ -4169,15 +4199,15 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612300900|Story|9h_STORY_estamos-abertos",
+  "id": "ESCOVA|202612300900|Story|09h_STORY_quick-hoje",
   "loja": "ESCOVA",
   "quando": "2026-12-30T09:00",
   "fmt": "Story",
-  "nome": "Estamos abertos",
+  "nome": "Story Quick de cadeira: hoje é de presente (358)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "ae94ab8457d780ec.jpg"
+   "0951fb6ec2817992.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4250,9 +4280,24 @@
   "fmt": "Feed",
   "nome": "Combo do dia · quarta",
   "status": "AUTO",
-  "legenda": "Pé e mão com velaterapia no Limão, Zona Norte de São Paulo: combo do dia de quarta na Fast Escova. De R$ 175 por R$ 96. Fast Escova Limão: Av. Dep. Emílio Carlos, 358, Limão, Zona Norte de São Paulo. Quarta, das 9h às 20h. Entra sem marcar. Dá tempo. #manicureelimao #velaterapia #escovalimao",
+  "legenda": "Pé e mão com velaterapia no Limão, Zona Norte de São Paulo: combo do dia de quarta na Fast Escova. De R$ 175 por R$ 96. Fast Escova Limão: Av. Dep. Emílio Carlos, 358, Limão, Zona Norte de São Paulo. Quarta, das 9h às 20h. Entra sem marcar. Dá tempo.",
   "arquivos": [
    "59203dbe580f109b.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612301530|Story|15h30_STORY_quick-ainda-da-tempo",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T15:30",
+  "fmt": "Story",
+  "nome": "Story Quick de cadeira: ainda dá tempo (358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "17e5a05043ca0e45.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4274,21 +4319,6 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612302000|Reel|20h_REEL_reel-tour-fast-spa-(vídeo-da-franquia,-áudio-original)",
-  "loja": "SPA",
-  "quando": "2026-12-30T20:00",
-  "fmt": "Reel",
-  "nome": "Reel Tour Fast Spa (vídeo da franquia, áudio original)",
-  "status": "AUTO",
-  "legenda": "Spa no Limão, Zona Norte: tem lugares onde você chega e já sabe o que precisa fazer. Aqui, você pode chegar e dizer como gostaria de se sentir. 🩵 Este cuidado é complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
-  "arquivos": [
-   "1e0530cac7bdb2b0.mp4"
-  ],
-  "capa": "cfbde9a00bf0daa9.jpg",
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "ESCOVA|202612302030|Reel|20h30_REEL_fast-cuticulas",
   "loja": "ESCOVA",
   "quando": "2026-12-30T20:30",
@@ -4297,7 +4327,7 @@
   "status": "AUTO",
   "legenda": "Fast Cutículas, cuidado de unha e cutícula no Limão, Zona Norte. 💛 Cutícula com aspecto de unha recém-feita entre uma manicure e outra. Fast Cutículas: pergunte na recepção.\n\nAv. Dep. Emílio Carlos, 358",
   "arquivos": [
-   "6376e1707fb3d38e.mp4"
+   "956d911d649e7028.mp4"
   ],
   "capa": null,
   "colab": null,
@@ -4343,6 +4373,36 @@
   "legenda": "Hoje abrimos até as 15h. Fechamos para celebrar com amigos e familiares e voltamos em 04/01. 🩵\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362\n\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "036f5db8fca3d0e4.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612310930|Story|9h30_STORY_onde-fica",
+  "loja": "ESCOVA",
+  "quando": "2026-12-31T09:30",
+  "fmt": "Story",
+  "nome": "Story Procurando a gente? (fachada real, 358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "5f5134ea5bcaf544.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612311000|Story|10h_STORY_onde-fica",
+  "loja": "SPA",
+  "quando": "2026-12-31T10:00",
+  "fmt": "Story",
+  "nome": "Story Onde fica o Fast Spa? (fachada real, 362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "8484f49196bea680.jpg"
   ],
   "capa": null,
   "colab": null,

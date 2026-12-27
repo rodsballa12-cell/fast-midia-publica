@@ -3643,6 +3643,36 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202612260010|Story|0h10_STORY_maca-ferias",
+  "loja": "SPA",
+  "quando": "2026-12-26T00:10",
+  "fmt": "Story",
+  "nome": "Story Muita maca entrou de férias. A nossa, não. (362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "8d25d17901f11668.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612260010|Reel|0h10_REEL_cuidou-de-todo-mundo",
+  "loja": "SPA",
+  "quando": "2026-12-26T00:10",
+  "fmt": "Reel",
+  "nome": "Reel Cuidou de todo mundo em dezembro? Agora é a sua vez. (cenas SULTS, só mãos, sem fala)",
+  "status": "AUTO",
+  "legenda": "Spa no Limão, Zona Norte de São Paulo: cuidou de todo mundo em dezembro? Agora é a sua vez. Pedras quentes, pés e costas no Fast Spa Limão, sem hora marcada, para mulheres e homens. Manda pra quem cuidou de todo mundo. Av. Dep. Emílio Carlos, 362, Limão. Pode vir como está. 🩵\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "c70e5b4b0551790a.mp4"
+  ],
+  "capa": "938dc4fe24ed2e9a.jpg",
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202612260800|Story|8h_STORY_estamos-abertos",
   "loja": "ESCOVA",
   "quando": "2026-12-26T08:00",
@@ -3763,36 +3793,6 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612262000|Reel|20h_REEL_cuidou-de-todo-mundo",
-  "loja": "SPA",
-  "quando": "2026-12-26T20:00",
-  "fmt": "Reel",
-  "nome": "Reel Cuidou de todo mundo em dezembro? Agora é a sua vez. (cenas SULTS, só mãos, sem fala)",
-  "status": "AUTO",
-  "legenda": "Spa no Limão, Zona Norte de São Paulo: cuidou de todo mundo em dezembro? Agora é a sua vez. Pedras quentes, pés e costas no Fast Spa Limão, sem hora marcada, para mulheres e homens. Manda pra quem cuidou de todo mundo. Av. Dep. Emílio Carlos, 362, Limão. Pode vir como está. 🩵\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
-  "arquivos": [
-   "c70e5b4b0551790a.mp4"
-  ],
-  "capa": "938dc4fe24ed2e9a.jpg",
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "SPA|202612262030|Story|20h30_STORY_maca-ferias",
-  "loja": "SPA",
-  "quando": "2026-12-26T20:30",
-  "fmt": "Story",
-  "nome": "Story Muita maca entrou de férias. A nossa, não. (362)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "8d25d17901f11668.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "ESCOVA|202612270900|Story|9h_STORY_estamos-abertos",
   "loja": "ESCOVA",
   "quando": "2026-12-27T09:00",
@@ -3838,30 +3838,30 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612271000|Story|10h_STORY_conversa-silencio",
-  "loja": "SPA",
-  "quando": "2026-12-27T10:00",
+  "id": "ESCOVA|202612271100|Story|11h_STORY_pa-tudo-por-1499",
+  "loja": "ESCOVA",
+  "quando": "2026-12-27T11:00",
   "fmt": "Story",
-  "nome": "Story Quer conversar ou só silêncio? Pode vir como está. (362)",
+  "nome": "Story Plano Anual até 31/12 (Escova, R$ 1.499, 358)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "a3bf5daedb0d72c1.jpg"
+   "658f825dcbae92ca.jpg"
   ],
   "capa": null,
   "colab": null,
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612271200|Story|12h_STORY_depois-do-almoco",
-  "loja": "ESCOVA",
-  "quando": "2026-12-27T12:00",
+  "id": "SPA|202612271100|Story|11h_STORY_pa-12-pagando-10",
+  "loja": "SPA",
+  "quando": "2026-12-27T11:00",
   "fmt": "Story",
-  "nome": "Story E depois do almoço? Cabelo e make, hoje das 9h às 15h (358)",
+  "nome": "Story Plano Anual até 31/12 (Spa, 12 pagando 10, sem valor, 362)",
   "status": "AUTO",
-  "legenda": "E depois do almoço? Cabelo e make no Limão, Zona Norte de São Paulo, hoje das 9h às 15h, sem hora marcada. Fast Escova. Av. Dep. Emílio Carlos, 358. #FastEscovaLimao #EscovaNoLimao #ZonaNorteSP",
+  "legenda": "",
   "arquivos": [
-   "c19e5abc82741f43.jpg"
+   "462642830b026f42.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3874,7 +3874,7 @@
   "fmt": "Story",
   "nome": "Story Ganhou uma pausa de presente? Pode vir como está. (362)",
   "status": "AUTO",
-  "legenda": "Presente de spa no Limão, Zona Norte de São Paulo: ganhou uma pausa de presente? Pode vir como está. Domingo, 27, das 9h às 15h. Sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Passe na recepção. Este cuidado é complementar e não substitui acompanhamento de saúde. #spalimao #presente #zonanorte",
+  "legenda": "Presente de spa no Limão, Zona Norte de São Paulo: ganhou uma pausa de presente? Pode vir como está. Domingo, 27, das 9h às 15h. Sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Passe na recepção. Este cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "6623397c376ed0eb.jpg"
   ],
@@ -3899,15 +3899,18 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612271230|Feed|12h30_FEED_plano-anual-27-12",
+  "id": "SPA|202612271230|Feed|12h30_FEED_pa-carrossel",
   "loja": "SPA",
   "quando": "2026-12-27T12:30",
   "fmt": "Feed",
-  "nome": "Plano Anual: em 2027, mais bem-estar",
+  "nome": "Carrossel Plano Anual até 31/12 (Spa, 4 telas, sem valor, 362)",
   "status": "AUTO",
-  "legenda": "Plano Anual de spa no Limão, Zona Norte de São Paulo: em 2027, mais bem-estar. 10 terapias + 2 à sua escolha, até 30/01. Domingo, 27, das 9h às 15h. Sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Pergunte na recepção. Este cuidado é complementar e não substitui acompanhamento de saúde.",
+  "legenda": "Últimos dias do Plano Anual do Fast Spa no Limão, Zona Norte de São Paulo: 12 terapias pagando 10, só até 31/12.\n\nVocê compra 10 terapias e ganha mais 2 à sua escolha. É a hora de garantir as suas pausas, para mulheres e para homens. Depois de 31/12, esta oferta acaba.\n\nQuer entender como funciona? Pergunte na recepção ou chame a gente no direct agora.\n\nSalve este post e mande para quem merece uma pausa.\n\nEste cuidado é complementar e não substitui acompanhamento de saúde.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362",
   "arquivos": [
-   "91df69839c3ed441.jpg"
+   "404b584bb526f238.jpg",
+   "01ccd0c3342e0dfe.jpg",
+   "ec6582bb45644de3.jpg",
+   "c07e916f8cc07053.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -3938,6 +3941,36 @@
   "legenda": "",
   "arquivos": [
    "6b00dd07115c13ca.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612280930|Story|9h30_STORY_pa-12-escovas",
+  "loja": "ESCOVA",
+  "quando": "2026-12-28T09:30",
+  "fmt": "Story",
+  "nome": "Story Plano Anual até 31/12 (Escova, R$ 1.499, 358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "f5dcb1d8249c6201.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612280930|Story|9h30_STORY_pa-dezembro-correu",
+  "loja": "SPA",
+  "quando": "2026-12-28T09:30",
+  "fmt": "Story",
+  "nome": "Story Plano Anual até 31/12 (Spa, 12 pagando 10, sem valor, 362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "4ed231cdcc035ba9.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4004,21 +4037,6 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612281930|Story|19h30_STORY_mostrar-o-cabelo",
-  "loja": "ESCOVA",
-  "quando": "2026-12-28T19:30",
-  "fmt": "Story",
-  "nome": "Story Vai fazer o que depois do salão? Nada. Só mostrar o cabelo. (358)",
-  "status": "AUTO",
-  "legenda": "Vai fazer o que depois do salão? Nada, só mostrar o cabelo. Escova no Limão, Zona Norte de São Paulo, sem hora marcada. Segunda das 9h às 20h na Fast Escova. Av. Dep. Emílio Carlos, 358. #FastEscovaLimao #EscovaNoLimao #ZonaNorteSP",
-  "arquivos": [
-   "84c0a4287cff79c6.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "SPA|202612282000|Reel|20h_REEL_sem-pressa",
   "loja": "SPA",
   "quando": "2026-12-28T20:00",
@@ -4030,21 +4048,6 @@
    "132a2a5b9a6d1faa.mp4"
   ],
   "capa": "20cd8e3bda7cd39c.jpg",
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "SPA|202612282030|Story|20h30_STORY_entre-natal-e-ano-novo",
-  "loja": "SPA",
-  "quando": "2026-12-28T20:30",
-  "fmt": "Story",
-  "nome": "Story Trabalhando entre o Natal e o Ano-Novo? A gente também. (362)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "a4d56a43df5c0b21.jpg"
-  ],
-  "capa": null,
   "colab": null,
   "so_facebook": false
  },
@@ -4073,6 +4076,36 @@
   "legenda": "",
   "arquivos": [
    "dc347ed27de1ca4f.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612290930|Story|9h30_STORY_pa-hidratacao",
+  "loja": "ESCOVA",
+  "quando": "2026-12-29T09:30",
+  "fmt": "Story",
+  "nome": "Story Plano Anual até 31/12 (Escova, R$ 1.499, 358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "cfc5f2ee10746899.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612290930|Story|9h30_STORY_pa-12-pagando-10",
+  "loja": "SPA",
+  "quando": "2026-12-29T09:30",
+  "fmt": "Story",
+  "nome": "Story Plano Anual até 31/12 (Spa, 12 pagando 10, sem valor, 362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "65d4014363e53161.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4124,30 +4157,18 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612291230|Feed|12h30_FEED_roupa-branca-e-o-cabelo",
+  "id": "ESCOVA|202612291230|Feed|12h30_FEED_pa-carrossel",
   "loja": "ESCOVA",
   "quando": "2026-12-29T12:30",
   "fmt": "Feed",
-  "nome": "A roupa é branca. E o cabelo? (358)",
+  "nome": "Carrossel Plano Anual até 31/12 (Escova, 4 telas, R$ 1.499, 358)",
   "status": "AUTO",
-  "legenda": "Escova e penteado para o Réveillon no Limão, Zona Norte. 💛 A roupa já está separada? Falta o cabelo. Escova ou penteado, sem marcar. Manda para quem vai passar a virada com você. Fast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "legenda": "Últimos dias do Plano Anual de escova e unha no Limão, Zona Norte de São Paulo: 12 escovas, 12 unhas (pé ou mão) e 12 hidratações de presente por R$ 1.499, só até 31/12.\n\nDepois de 31/12, esta oferta acaba. Pergunte na recepção ou chame a gente no direct hoje mesmo para entender como funciona.\n\nSalve este post e mande para quem vive adiando o cabelo e a unha.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
   "arquivos": [
-   "4d98d928d0e9bbcf.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612291930|Story|19h30_STORY_primeira-vez-retoque",
-  "loja": "ESCOVA",
-  "quando": "2026-12-29T19:30",
-  "fmt": "Story",
-  "nome": "Story Primeira vez no Retoque? A gente explica antes de começar. (358)",
-  "status": "AUTO",
-  "legenda": "Escova e retoque sem hora marcada no Limão, Zona Norte de São Paulo. Primeira vez no Retoque? A gente explica antes de começar. Terça, das 9h às 20h. Av. Dep. Emílio Carlos, 358. #FastEscovaLimao #EscovaNoLimao #ZonaNorteSP",
-  "arquivos": [
-   "350d8aed31c87e72.jpg"
+   "6788f804e6096e7e.jpg",
+   "351795cbee08c9e5.jpg",
+   "ae9f156b311e80a2.jpg",
+   "f0a358f227acd4f4.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4184,21 +4205,6 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612292030|Story|15h30_STORY_plano-anual-29-12",
-  "loja": "SPA",
-  "quando": "2026-12-29T20:30",
-  "fmt": "Story",
-  "nome": "Plano Anual: 10 terapias + 2",
-  "status": "AUTO",
-  "legenda": "Plano Anual de spa no Limão, Zona Norte de São Paulo: 10 terapias + 2 à sua escolha, mais bem-estar para todo o ano. Vale até 30/01. Amanhã, quarta, 30, a partir das 9h, até as 20h. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Pergunte na recepção. Este cuidado é complementar e não substitui acompanhamento de saúde. #spalimao #planoanual #zonanorte",
-  "arquivos": [
-   "ece28716abfc3bf2.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "ESCOVA|202612300900|Story|09h_STORY_quick-hoje",
   "loja": "ESCOVA",
   "quando": "2026-12-30T09:00",
@@ -4223,6 +4229,36 @@
   "legenda": "",
   "arquivos": [
    "09a6c9a6d99f6753.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612300930|Story|9h30_STORY_pa-passe-no-358",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T09:30",
+  "fmt": "Story",
+  "nome": "Story Plano Anual até 31/12 (Escova, R$ 1.499, 358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "b6633db600651837.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612300930|Story|9h30_STORY_pa-agenda-cheia",
+  "loja": "SPA",
+  "quando": "2026-12-30T09:30",
+  "fmt": "Story",
+  "nome": "Story Plano Anual até 31/12 (Spa, 12 pagando 10, sem valor, 362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "14ee61c964a6daed.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4304,21 +4340,6 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612301930|Story|19h30_STORY_lavagem",
-  "loja": "ESCOVA",
-  "quando": "2026-12-30T19:30",
-  "fmt": "Story",
-  "nome": "Story Veio pela escova. Ficou pela lavagem. (358)",
-  "status": "AUTO",
-  "legenda": "Veio pela escova, ficou pela lavagem. Lavagem relaxante e escova no Limão, Zona Norte de São Paulo, sem hora marcada. Quarta das 9h às 20h na Fast Escova. Av. Dep. Emílio Carlos, 358. #FastEscovaLimao #EscovaNoLimao #ZonaNorteSP",
-  "arquivos": [
-   "7fdbc2a7eee33ce6.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "ESCOVA|202612302030|Reel|20h30_REEL_fast-cuticulas",
   "loja": "ESCOVA",
   "quando": "2026-12-30T20:30",
@@ -4328,21 +4349,6 @@
   "legenda": "Fast Cutículas, cuidado de unha e cutícula no Limão, Zona Norte. 💛 Cutícula com aspecto de unha recém-feita entre uma manicure e outra. Fast Cutículas: pergunte na recepção.\n\nAv. Dep. Emílio Carlos, 358",
   "arquivos": [
    "956d911d649e7028.mp4"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "SPA|202612302030|Story|20h30_STORY_revisao-do-carro",
-  "loja": "SPA",
-  "quando": "2026-12-30T20:30",
-  "fmt": "Story",
-  "nome": "Story A revisão do carro está em dia. E a sua? (homem, 362)",
-  "status": "AUTO",
-  "legenda": "Spa no Limão, Zona Norte de São Paulo, para o homem que cuida do carro e esquece de si: a revisão do carro está em dia, e a sua? Amanhã, quinta, 31, das 8h às 15h, sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Pode vir como está. Este cuidado é complementar e não substitui acompanhamento de saúde. #spalimao #zonanorte",
-  "arquivos": [
-   "e8c8959479b6cdfc.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4379,15 +4385,30 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612310930|Story|9h30_STORY_onde-fica",
+  "id": "ESCOVA|202612310830|Story|8h30_STORY_pa-acaba-em-31-12",
   "loja": "ESCOVA",
-  "quando": "2026-12-31T09:30",
+  "quando": "2026-12-31T08:30",
   "fmt": "Story",
-  "nome": "Story Procurando a gente? (fachada real, 358)",
+  "nome": "Story Plano Anual até 31/12 (Escova, R$ 1.499, 358)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "5f5134ea5bcaf544.jpg"
+   "2e5bec42008b2cbe.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612310830|Story|8h30_STORY_pa-acaba-31-12",
+  "loja": "SPA",
+  "quando": "2026-12-31T08:30",
+  "fmt": "Story",
+  "nome": "Story Plano Anual até 31/12 (Spa, 12 pagando 10, sem valor, 362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "6ba89317bd7e629e.jpg"
   ],
   "capa": null,
   "colab": null,

@@ -3962,6 +3962,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612281200|Feed|12h30_FEED_combo-do-dia-segunda",
+  "loja": "ESCOVA",
+  "quando": "2026-12-28T12:00",
+  "fmt": "Feed",
+  "nome": "Combo do dia · segunda",
+  "status": "AUTO",
+  "legenda": "Escova lisa sem hora marcada no Limão, Zona Norte de São Paulo: combo do dia de segunda na Fast Escova. Fast Retoque + Escova Lisa e ganhe sessão de Ozonioterapia. De R$ 357 por R$ 278. Fast Escova Limão: Av. Dep. Emílio Carlos, 358, Limão, Zona Norte de São Paulo. Entra sem marcar. Dá tempo.",
+  "arquivos": [
+   "ed52929e44d1ee1e.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612281200|Feed|12h_FEED_combo-do-dia-segunda-spa",
   "loja": "SPA",
   "quando": "2026-12-28T12:00",
@@ -3971,21 +3986,6 @@
   "legenda": "Pedras quentes no Limão, Zona Norte, na Av. Dep. Emílio Carlos, 362: combo do dia de segunda no Fast Spa. 🩵 Casual + Pedras Quentes: de R$ 238 por R$ 179. Sem hora marcada: pode vir como está. Este cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "e3f233a9cd994ad8.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612281230|Feed|12h30_FEED_combo-do-dia-segunda",
-  "loja": "ESCOVA",
-  "quando": "2026-12-28T12:30",
-  "fmt": "Feed",
-  "nome": "Combo do dia · segunda",
-  "status": "AUTO",
-  "legenda": "Escova lisa sem hora marcada no Limão, Zona Norte de São Paulo: combo do dia de segunda na Fast Escova. Fast Retoque + Escova Lisa e ganhe sessão de Ozonioterapia. De R$ 357 por R$ 278. Fast Escova Limão: Av. Dep. Emílio Carlos, 358, Limão, Zona Norte de São Paulo. Segunda a quarta, das 9h às 20h. Entra sem marcar. Dá tempo.",
-  "arquivos": [
-   "ed52929e44d1ee1e.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4018,21 +4018,6 @@
    "132a2a5b9a6d1faa.mp4"
   ],
   "capa": "20cd8e3bda7cd39c.jpg",
-  "colab": null,
-  "so_facebook": false
- },
- {
-  "id": "ESCOVA|202612290900|Story|9h_STORY_estamos-abertos",
-  "loja": "ESCOVA",
-  "quando": "2026-12-29T09:00",
-  "fmt": "Story",
-  "nome": "Estamos abertos",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "b27978165d6c8bea.jpg"
-  ],
-  "capa": null,
   "colab": null,
   "so_facebook": false
  },
@@ -4130,6 +4115,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612291930|Story|19h30_STORY_cabelo-novo-2027",
+  "loja": "ESCOVA",
+  "quando": "2026-12-29T19:30",
+  "fmt": "Story",
+  "nome": "Story Cabelo novo, cabeça nova (cliente de costas, horário dos últimos dias, 358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "2e3014a086370566.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612292000|Reel|20h_REEL_por-que-importa",
   "loja": "SPA",
   "quando": "2026-12-29T20:00",
@@ -4151,7 +4151,7 @@
   "fmt": "Reel",
   "nome": "Reel passeio salao (videomaker)",
   "status": "AUTO",
-  "legenda": "Salão de escova no Limão, Zona Norte de São Paulo: cada detalhe pensado pra você ficar linda no seu tempo. Conheça a Fast Escova Limão. Sem hora marcada. Seg a qua 9h às 20h, qui a sáb 8h às 20h, dom 9h às 15h. Av. Dep. Emílio Carlos, 358.",
+  "legenda": "Salão de escova no Limão, Zona Norte de São Paulo: cada detalhe pensado pra você ficar linda no seu tempo. Conheça a Fast Escova Limão. Sem hora marcada. Av. Dep. Emílio Carlos, 358.",
   "arquivos": [
    "7424228a6f843123.mp4"
   ],
@@ -4235,21 +4235,6 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202612301030|Story|10h30_STORY_combo-do-dia-quarta-spa",
-  "loja": "SPA",
-  "quando": "2026-12-30T10:30",
-  "fmt": "Story",
-  "nome": "Combo do dia · quarta (Spa)",
-  "status": "AUTO",
-  "legenda": "Spa no Limão, Zona Norte de São Paulo: combo do dia de quarta, Spa Detox + Máscara de LED, de R$ 258 por R$ 199. Hoje, quarta, das 9h às 20h, sem hora marcada. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Venha direto à recepção. Este cuidado é complementar e não substitui acompanhamento de saúde. #spalimao #detox #zonanorte",
-  "arquivos": [
-   "8a9ad12c87fcc2fd.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "SPA|202612301200|Feed|12h_FEED_combo-do-dia-quarta-spa",
   "loja": "SPA",
   "quando": "2026-12-30T12:00",
@@ -4271,7 +4256,7 @@
   "fmt": "Feed",
   "nome": "Combo do dia · quarta",
   "status": "AUTO",
-  "legenda": "Pé e mão com velaterapia no Limão, Zona Norte de São Paulo: combo do dia de quarta na Fast Escova. De R$ 175 por R$ 96. Fast Escova Limão: Av. Dep. Emílio Carlos, 358, Limão, Zona Norte de São Paulo. Quarta, das 9h às 20h. Entra sem marcar. Dá tempo.",
+  "legenda": "Pé e mão com velaterapia no Limão, Zona Norte de São Paulo: combo do dia de quarta na Fast Escova. De R$ 175 por R$ 96. Fast Escova Limão: Av. Dep. Emílio Carlos, 358, Limão, Zona Norte de São Paulo. Entra sem marcar. Dá tempo.",
   "arquivos": [
    "59203dbe580f109b.jpg"
   ],
@@ -4289,6 +4274,21 @@
   "legenda": "",
   "arquivos": [
    "17e5a05043ca0e45.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202612301930|Story|19h30_STORY_sua-vez-na-maca",
+  "loja": "SPA",
+  "quando": "2026-12-30T19:30",
+  "fmt": "Story",
+  "nome": "Story Sua vez na maca (terapeuta e cliente homem, sem preço, 362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "bead94b889a91f6c.jpg"
   ],
   "capa": null,
   "colab": null,

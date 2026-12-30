@@ -4022,6 +4022,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612290900|Story|9h_STORY_estamos-abertos",
+  "loja": "ESCOVA",
+  "quando": "2026-12-29T09:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "b27978165d6c8bea.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612290900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
   "quando": "2026-12-29T09:00",
@@ -4149,6 +4164,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612291800|Story|18h_STORY_plastica-vip",
+  "loja": "ESCOVA",
+  "quando": "2026-12-29T18:00",
+  "fmt": "Story",
+  "nome": "Story Plástica dos Pés VIP, 5 etapas, R$ 129 (358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "edfe38551e5ecc24.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202612291930|Story|19h30_STORY_cabelo-novo-2027",
   "loja": "ESCOVA",
   "quando": "2026-12-29T19:30",
@@ -4203,6 +4233,21 @@
   "legenda": "",
   "arquivos": [
    "366463af12fc430e.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612300900|Story|9h_STORY_estamos-abertos",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T09:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "ae94ab8457d780ec.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4323,6 +4368,21 @@
   "legenda": "",
   "arquivos": [
    "bead94b889a91f6c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612302030|Reel|20h30_REEL_fast-cuticulas",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Fast Cutículas (Brenda, vídeo da franquia, áudio original)",
+  "status": "AUTO",
+  "legenda": "Fast Cutículas, cuidado de unha e cutícula no Limão, Zona Norte. 💛 Cutícula com aspecto de unha recém-feita entre uma manicure e outra. Fast Cutículas: pergunte na recepção.\n\nAv. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "956d911d649e7028.mp4"
   ],
   "capa": null,
   "colab": null,

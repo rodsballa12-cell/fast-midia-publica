@@ -4254,21 +4254,6 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202612300900|Story|09h_STORY_quick-hoje",
-  "loja": "ESCOVA",
-  "quando": "2026-12-30T09:00",
-  "fmt": "Story",
-  "nome": "Story Quick de cadeira: hoje é de presente (358)",
-  "status": "AUTO",
-  "legenda": "",
-  "arquivos": [
-   "0951fb6ec2817992.jpg"
-  ],
-  "capa": null,
-  "colab": null,
-  "so_facebook": false
- },
- {
   "id": "SPA|202612300900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
   "quando": "2026-12-30T09:00",
@@ -4278,6 +4263,21 @@
   "legenda": "",
   "arquivos": [
    "09a6c9a6d99f6753.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612300915|Story|09h_STORY_quick-hoje",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T09:15",
+  "fmt": "Story",
+  "nome": "Story Quick de cadeira: hoje é de presente (358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "0951fb6ec2817992.jpg"
   ],
   "capa": null,
   "colab": null,

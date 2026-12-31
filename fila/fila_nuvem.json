@@ -4359,6 +4359,81 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612301600|Reel|16h_REEL_quick",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T16:00",
+  "fmt": "Reel",
+  "nome": "Reel Quick na cadeira (vídeo da equipe, áudio original)",
+  "status": "AUTO",
+  "legenda": "Ganhe uma Quick na cadeira no salão do Limão. Fez procedimento a partir de R$ 150? Aproveite um momento para relaxar enquanto cuida de você. Uma por cliente, sujeita a disponibilidade. Pergunte na recepção. 💛\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "58f6406fcb073e07.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612301613|Reel|18h_REEL_salao",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T16:13",
+  "fmt": "Reel",
+  "nome": "Reel Hoje no salão",
+  "status": "AUTO",
+  "legenda": "Escova, unhas e Quick: um giro pelo nosso salão no Limão. Sem hora marcada. Manda para a amiga que vem com você.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "d1dcff8385bd7a37.mp4"
+  ],
+  "capa": "fdc8a181817c6811.jpg",
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612301700|Story|17h_STORY_lavatorio",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T17:00",
+  "fmt": "Story",
+  "nome": "Story vídeo lavatório (Pausa antes da virada)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "4dc855c63ee7a2f2.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612301800|Story|18h_STORY_maos",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T18:00",
+  "fmt": "Story",
+  "nome": "Story vídeo mãos (Mãos prontas para a virada)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "8c3a5cde3e21d603.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202612301900|Story|19h_STORY_quick",
+  "loja": "ESCOVA",
+  "quando": "2026-12-30T19:00",
+  "fmt": "Story",
+  "nome": "Story vídeo Quick (a partir de R$ 150)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "47ca6d27d4b2730f.mp4"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202612301930|Story|19h30_STORY_sua-vez-na-maca",
   "loja": "SPA",
   "quando": "2026-12-30T19:30",
@@ -4472,7 +4547,7 @@
   "status": "AUTO",
   "legenda": "Estoura Balão, última chamada na Fast Escova, Limão, Zona Norte de São Paulo: compras a partir de R$ 200, dentro vêm brindes. Escova sem hora marcada. Hoje, 31/12, atendemos das 8h às 15h. Av. Dep. Emílio Carlos, 358. #FastEscovaLimao #EscovaNoLimao #ZonaNorteSP",
   "arquivos": [
-   "d14558b22fd17a46.jpg"
+   "412202f35c70db58.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4509,6 +4584,36 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202612312030|Reel|20h30_REEL_vamos-descansar",
+  "loja": "ESCOVA",
+  "quando": "2026-12-31T20:30",
+  "fmt": "Reel",
+  "nome": "Reel Vamos descansar. Por favor: (bilhete, cenas da loja, sem fala, 358)",
+  "status": "AUTO",
+  "legenda": "Escova no Limão, Zona Norte de São Paulo, também descansa. 💛 Para quem você mandaria este bilhete? Fast Escova Limão, Av. Dep. Emílio Carlos, 358.",
+  "arquivos": [
+   "6b9025cd1b1f1575.mp4"
+  ],
+  "capa": "ec7cbe2af8262348.jpg",
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701011200|Feed|12h_FEED_vamos-descansar",
+  "loja": "SPA",
+  "quando": "2027-01-01T12:00",
+  "fmt": "Feed",
+  "nome": "Vamos descansar. Por favor, não carregue tudo sozinho. (mãos, 362)",
+  "status": "AUTO",
+  "legenda": "Spa no Limão, Zona Norte de São Paulo, também descansa. 🩵 Quem você conhece que carrega tudo sozinho? Manda este bilhete. Pode vir como está. Este cuidado é complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
+  "arquivos": [
+   "de4d78ca74a9039c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202701040900|Story|8h_STORY_voltamos-em-04/01",
   "loja": "ESCOVA",
   "quando": "2027-01-04T09:00",
@@ -4539,6 +4644,21 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202701041030|Story|10h30_STORY_combo-do-dia-seg",
+  "loja": "SPA",
+  "quando": "2027-01-04T10:30",
+  "fmt": "Story",
+  "nome": "Combo do dia segunda",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "29300ddce1c73144.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202701041200|Feed|12h_FEED_carrossel-carnaval-no-seu-ritmo",
   "loja": "SPA",
   "quando": "2027-01-04T12:00",
@@ -4551,6 +4671,21 @@
    "794b39453bbb94bb.jpg",
    "80d8571825351b42.jpg",
    "c6d443907fd6c008.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701041200|Story|12h_STORY_combo-do-dia-seg",
+  "loja": "ESCOVA",
+  "quando": "2027-01-04T12:00",
+  "fmt": "Story",
+  "nome": "Combo do dia segunda",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "ccb8b93f541d96df.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4587,15 +4722,138 @@
   "so_facebook": false
  },
  {
-  "id": "ESCOVA|202701052030|Reel|reel_0901",
-  "loja": "ESCOVA",
-  "quando": "2027-01-05T20:30",
-  "fmt": "Reel",
-  "nome": "Reel do videomaker: Seu estresse pode ser falta disso (IMG_0901)",
+  "id": "SPA|202701050900|Story|9h_STORY_estamos-abertos",
+  "loja": "SPA",
+  "quando": "2027-01-05T09:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
   "status": "AUTO",
-  "legenda": "Escova no Limão, Zona Norte, sem hora marcada: você sabia que talvez seu estresse seja falta disso aqui? 💛 Dá tempo.\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "legenda": "",
   "arquivos": [
-   "b9ac3b0ea4747375.mp4"
+   "fc702c11c269f755.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701050900|Story|9h_STORY_estamos-abertos",
+  "loja": "ESCOVA",
+  "quando": "2027-01-05T09:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "6eea0b9cf8e922f1.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701051030|Story|10h30_STORY_combo-do-dia-ter",
+  "loja": "SPA",
+  "quando": "2027-01-05T10:30",
+  "fmt": "Story",
+  "nome": "Combo do dia terça",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "d814189976a3075c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701051200|Story|12h_STORY_combo-do-dia-ter",
+  "loja": "ESCOVA",
+  "quando": "2027-01-05T12:00",
+  "fmt": "Story",
+  "nome": "Combo do dia terça",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "cc7ca582ab48b15c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701060900|Story|9h_STORY_estamos-abertos",
+  "loja": "SPA",
+  "quando": "2027-01-06T09:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "f722b82bdc3cfa60.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701060900|Story|9h_STORY_estamos-abertos",
+  "loja": "ESCOVA",
+  "quando": "2027-01-06T09:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "b30353e627ba6fcc.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701061030|Story|10h30_STORY_combo-do-dia-qua",
+  "loja": "SPA",
+  "quando": "2027-01-06T10:30",
+  "fmt": "Story",
+  "nome": "Combo do dia quarta",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "bc79d2a8b2f9d2ad.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701061200|Story|12h_STORY_combo-do-dia-qua",
+  "loja": "ESCOVA",
+  "quando": "2027-01-06T12:00",
+  "fmt": "Story",
+  "nome": "Combo do dia quarta",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "723de2ac157d07a5.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701061230|Feed|12h30_FEED_seu-cartao-ainda-esta-na-bolsa",
+  "loja": "ESCOVA",
+  "quando": "2027-01-06T12:30",
+  "fmt": "Feed",
+  "nome": "Seu cartao ainda esta na bolsa? (carrossel Detox)",
+  "status": "AUTO",
+  "legenda": "Detox do Cartão Fidelidade na escovaria do Limão, Zona Norte. Completou 4 visitas em dezembro? O presente é para usar em janeiro.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "e24671eda8f7754b.jpg",
+   "a90e2e1b267daa84.jpg",
+   "a794d5031c062546.jpg",
+   "33124b6596b75b18.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4617,6 +4875,36 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202701070800|Story|8h_STORY_estamos-abertos",
+  "loja": "SPA",
+  "quando": "2027-01-07T08:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "9394dc8700776242.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701070800|Story|8h_STORY_estamos-abertos",
+  "loja": "ESCOVA",
+  "quando": "2027-01-07T08:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "35b9677adf78bea8.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202701071200|Feed|12h_FEED_limpeza-de-pele-verao-",
   "loja": "SPA",
   "quando": "2027-01-07T12:00",
@@ -4626,6 +4914,51 @@
   "legenda": "Limpeza de Pele no Fast Spa Limão: um cuidado facial com avaliação profissional para a pele que muda de comportamento no verão, na Zona Norte de São Paulo.\n\nUm atendimento pensado nos detalhes: na avaliação, a profissional olha a sua pele e indica o protocolo.\n\nProcedimentos faciais pedem atenção à exposição solar: conte à profissional como foram os seus últimos dias.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo\n\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "68e5d26b885e255b.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701071200|Story|12h_STORY_combo-do-dia-qui",
+  "loja": "ESCOVA",
+  "quando": "2027-01-07T12:00",
+  "fmt": "Story",
+  "nome": "Combo do dia quinta",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "6d33c2b7e83242c9.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701080800|Story|8h_STORY_estamos-abertos",
+  "loja": "SPA",
+  "quando": "2027-01-08T08:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "23f4e9fd3c136bfd.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701080800|Story|8h_STORY_estamos-abertos",
+  "loja": "ESCOVA",
+  "quando": "2027-01-08T08:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "c83fcf955a100cbf.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4681,6 +5014,36 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202701090800|Story|8h_STORY_estamos-abertos",
+  "loja": "SPA",
+  "quando": "2027-01-09T08:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "abb7797d11395e21.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701090800|Story|8h_STORY_estamos-abertos",
+  "loja": "ESCOVA",
+  "quando": "2027-01-09T08:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "04c0caefb9cf49b4.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202701091230|Feed|12h30_FEED_toda-turma-tem-uma-que-chega-pronta-carr",
   "loja": "ESCOVA",
   "quando": "2027-01-09T12:30",
@@ -4693,6 +5056,36 @@
    "b3f76e429f00ee40.jpg",
    "ddf7c358943230cb.jpg",
    "57ba01c7e8287aa6.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701100900|Story|9h_STORY_estamos-abertos",
+  "loja": "SPA",
+  "quando": "2027-01-10T09:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "a17be3c4bfbaa45f.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701100900|Story|9h_STORY_estamos-abertos",
+  "loja": "ESCOVA",
+  "quando": "2027-01-10T09:00",
+  "fmt": "Story",
+  "nome": "Estamos abertos",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "758da2d3cb23eb00.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4834,6 +5227,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202701161530|Story|15h30_STORY_brow-lamination-em-breve",
+  "loja": "ESCOVA",
+  "quando": "2027-01-16T15:30",
+  "fmt": "Story",
+  "nome": "Brow Lamination em breve",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "cee51a213fc37320.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202701171200|Feed|12h_FEED_janeiro-branco-uma-hora-sem-tela",
   "loja": "SPA",
   "quando": "2027-01-17T12:00",
@@ -4843,6 +5251,21 @@
   "legenda": "Uma hora sem tela no Limão: no Janeiro Branco, o descanso também é cuidado. Fast Spa Limão, na Zona Norte de São Paulo.\n\nQue tal deixar o celular no silencioso e reservar um tempo só seu esta semana? Quem também merece essa pausa? Conta nos comentários.\n\nO Fast Spa é um espaço de bem-estar e não substitui o acompanhamento de saúde mental com profissionais da área.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo\n\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "d7a5ebacf3d4d7db.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701171530|Story|15h30_STORY_esmaltacao-em-gel-em-breve",
+  "loja": "ESCOVA",
+  "quando": "2027-01-17T15:30",
+  "fmt": "Story",
+  "nome": "Esmaltacao em gel em breve",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "eeb33a07602d627d.jpg"
   ],
   "capa": null,
   "colab": null,

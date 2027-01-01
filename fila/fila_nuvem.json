@@ -4594,7 +4594,7 @@
   "arquivos": [
    "6b9025cd1b1f1575.mp4"
   ],
-  "capa": "ec7cbe2af8262348.jpg",
+  "capa": "e9dcdac9a0e96dcd.jpg",
   "colab": null,
   "so_facebook": false
  },
@@ -4690,7 +4690,7 @@
    "5fc68e9c14e23bc2.jpg",
    "794b39453bbb94bb.jpg",
    "80d8571825351b42.jpg",
-   "c6d443907fd6c008.jpg"
+   "60359a948079b361.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4781,6 +4781,21 @@
   "legenda": "",
   "arquivos": [
    "d814189976a3075c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701051200|Feed|12h_FEED_presenteados-no-natal-agora-e-a-sua-vez",
+  "loja": "SPA",
+  "quando": "2027-01-05T12:00",
+  "fmt": "Feed",
+  "nome": "Presenteados no Natal: agora e a sua vez",
+  "status": "AUTO",
+  "legenda": "Ganhou um Vale-Presente Fast Spa? Agora é a sua vez de usar: terapias de bem-estar no Fast Spa Limão, na Zona Norte de São Paulo.\n\nAlguém pensou no seu bem-estar. Transforme esse gesto de carinho em uma experiência inteiramente sua. Para saber como usar o seu vale, fale com a recepção.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo\n\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "b447b0ffd7f5c71e.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -5127,6 +5142,21 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202701111030|Story|10h30_STORY_combo-do-dia-seg",
+  "loja": "SPA",
+  "quando": "2027-01-11T10:30",
+  "fmt": "Story",
+  "nome": "Combo do dia segunda",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "1b8a601d3577894e.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202701111200|Feed|12h_FEED_janeiro-branco-reservar-mais-tempo",
   "loja": "SPA",
   "quando": "2027-01-11T12:00",
@@ -5157,6 +5187,40 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202701111230|Feed|12h30_FEED_qual-escova-carrossel",
+  "loja": "ESCOVA",
+  "quando": "2027-01-11T12:30",
+  "fmt": "Feed",
+  "nome": "Lisa, modelada ou babyliss? (carrossel, 5 telas, 358)",
+  "status": "AUTO",
+  "legenda": "Escova lisa, modelada ou babyliss no Limão, Zona Norte de São Paulo, sem hora marcada. 💛 Qual é a sua hoje? Responde aqui nos comentários.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "a0dc377c4e81ed78.jpg",
+   "22c50596daea6244.jpg",
+   "fb8c09f20ce5d82b.jpg",
+   "1abb4c30ed7f4804.jpg",
+   "0bb3fc15d6d60709.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701121030|Story|10h30_STORY_combo-do-dia-ter",
+  "loja": "SPA",
+  "quando": "2027-01-12T10:30",
+  "fmt": "Story",
+  "nome": "Combo do dia terça",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "dbda2ad9931646d6.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202701121200|Story|12h_STORY_combo-do-dia-terca",
   "loja": "ESCOVA",
   "quando": "2027-01-12T12:00",
@@ -5181,6 +5245,21 @@
   "legenda": "Escova no Limão, Zona Norte de São Paulo, para a primeira reunião do ano: entre sem marcar e saia pronta para ligar a câmera.\n\nO cabelo você resolve antes da reunião, e a Fast Escova fica pertinho de quem passa pelo Limão. A Fast Escova fica no Limão, no seu caminho.\n\nMande este post para a colega que volta ao trabalho no mesmo dia.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
   "arquivos": [
    "52447608c962e0d9.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701131030|Story|10h30_STORY_combo-do-dia-qua",
+  "loja": "SPA",
+  "quando": "2027-01-13T10:30",
+  "fmt": "Story",
+  "nome": "Combo do dia quarta",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "7206da9f4d5ea213.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -5226,6 +5305,69 @@
   "legenda": "",
   "arquivos": [
    "d1ae70c787ee0ed3.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701141230|Feed|12h30_FEED_e-a-unha-carrossel",
+  "loja": "ESCOVA",
+  "quando": "2027-01-14T12:30",
+  "fmt": "Feed",
+  "nome": "Veio pela escova. E a unha? (carrossel, 4 telas, 358)",
+  "status": "AUTO",
+  "legenda": "Escova e unha no Limão, Zona Norte de São Paulo, no mesmo endereço e sem hora marcada. 💛 Manda pra amiga que sempre deixa a unha para depois.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "f3dfc604ef95e12f.jpg",
+   "535ede902ecfc8c2.jpg",
+   "4ca5545285016e85.jpg",
+   "1250338def81112c.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701141930|Story|19h30_STORY_estava-otimo",
+  "loja": "SPA",
+  "quando": "2027-01-14T19:30",
+  "fmt": "Story",
+  "nome": "Ele disse que estava ótimo. (homem na maca, 362)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "e508946bcc5f3081.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701151100|Story|11h_STORY_corporativo-o-cuidado-faz-parte-da-cultu",
+  "loja": "SPA",
+  "quando": "2027-01-15T11:00",
+  "fmt": "Story",
+  "nome": "Corporativo: o cuidado faz parte da cultura da empresa",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "89fa9a41899b1735.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701151200|Feed|12h_FEED_bem-estar-corporativo-nr-1-complementar-",
+  "loja": "SPA",
+  "quando": "2027-01-15T12:00",
+  "fmt": "Feed",
+  "nome": "Bem-estar corporativo (NR-1: complementar)",
+  "status": "AUTO",
+  "legenda": "Bem-estar corporativo no Limão, Zona Norte de São Paulo: experiências de bem-estar para equipes no Fast Spa Limão e Vale-Presente para reconhecer quem faz a empresa andar.\n\nMetas, projetos e prazos dependem de pessoas, e cuidar delas pode fazer parte do planejamento do ano. RH, gestores e empresários: chamem a gente no direct para conversar sobre as possibilidades.\n\nAs experiências são complementares e não representam adequação à NR-1 nem substituem as medidas obrigatórias de gerenciamento de riscos ocupacionais.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo\n\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "1f0330bb610635c8.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -5322,6 +5464,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202701181230|Feed|12h30_FEED_chinelo-o-verao-inteiro-plastica-dos-pes",
+  "loja": "ESCOVA",
+  "quando": "2027-01-18T12:30",
+  "fmt": "Feed",
+  "nome": "Chinelo o verao inteiro? (Plastica dos Pes)",
+  "status": "AUTO",
+  "legenda": "Plástica dos Pés no Limão, Zona Norte de São Paulo: cuidado para os pés de quem vai de chinelo o verão inteiro.\n\nNa Fast Escova a profissional cuida dos seus pés no seu tempo. Pode somar a esmaltação da cor que você gosta.\n\nSalve este post e mande para quem só vive de chinelo.\n\nFast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "71d7c20af465033b.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202701201200|Feed|12h_FEED_carna-leve-pele-e-sol-antes-do-carnaval",
   "loja": "SPA",
   "quando": "2027-01-20T12:00",
@@ -5331,6 +5488,21 @@
   "legenda": "Cuidado facial antes do Carnaval no Limão: sol, calor e viagem pedem atenção à pele. No Fast Spa Limão, na Zona Norte de São Paulo, a profissional ajuda você a planejar a data do facial em relação ao sol.\n\nOs faciais pedem atenção ao sol: planeje a data com a profissional. Fale com a recepção antes do feriado. Carna Leve: solte o corpo, a gente cuida.\n\nTomou sol forte ou vai se expor nos próximos dias? Conte à profissional antes do facial.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo\n\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "e4eb02cc25b26414.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701211200|Feed|12h_FEED_vale-presente-presentear-tambem-e-cuidar",
+  "loja": "SPA",
+  "quando": "2027-01-21T12:00",
+  "fmt": "Feed",
+  "nome": "Vale-Presente: presentear tambem e cuidar",
+  "status": "AUTO",
+  "legenda": "Vale-Presente Fast Spa Limão: presentear também é cuidar. Para aniversário, agradecimento, conquista ou só carinho, é uma experiência de bem-estar na Zona Norte de São Paulo.\n\nPense em quem veio à sua cabeça agora. Talvez hoje seja um bom dia para surpreender essa pessoa. Fale com a recepção para escolher a experiência.\n\nFast Spa Limão · Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo\n\nEste cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "d6ad62b642c90910.jpg"
   ],
   "capa": null,
   "colab": null,

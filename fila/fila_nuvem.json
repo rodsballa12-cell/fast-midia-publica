@@ -4599,6 +4599,36 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202701010900|Story|9h_STORY_fechado-01-01",
+  "loja": "SPA",
+  "quando": "2027-01-01T09:00",
+  "fmt": "Story",
+  "nome": "Fechados hoje (voltamos seg 04/01)",
+  "status": "AUTO",
+  "legenda": "Hoje estamos fechados. Voltamos segunda, 04/01, das 9h às 20h. 🩵 Fast Spa Limão · Av. Dep. Emílio Carlos, 362. Este cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "25f177db2ebd2d13.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701010900|Story|9h_STORY_fechado-01-01",
+  "loja": "ESCOVA",
+  "quando": "2027-01-01T09:00",
+  "fmt": "Story",
+  "nome": "Fechados hoje (voltamos seg 04/01)",
+  "status": "AUTO",
+  "legenda": "Hoje estamos fechados. Voltamos segunda, 04/01, das 9h às 20h. 💛 Fast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "973a5b5af89b6122.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202701011200|Feed|12h_FEED_vamos-descansar",
   "loja": "SPA",
   "quando": "2027-01-01T12:00",
@@ -4628,6 +4658,21 @@
    "06d9cccc87dcc28e.jpg",
    "8975ec45c1093493.jpg",
    "240b56f4cb66fb1e.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701020900|Story|9h_STORY_fechado-02-01",
+  "loja": "SPA",
+  "quando": "2027-01-02T09:00",
+  "fmt": "Story",
+  "nome": "Segunda a gente volta (fechados sáb e dom)",
+  "status": "AUTO",
+  "legenda": "Fechados hoje e domingo. Segunda, 04/01, a gente volta, das 9h às 20h. 🩵 Fast Spa Limão · Av. Dep. Emílio Carlos, 362. Este cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "08c90614dc30fa96.jpg"
   ],
   "capa": null,
   "colab": null,

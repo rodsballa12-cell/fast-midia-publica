@@ -4877,6 +4877,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202701051530|Story|15h30_STORY_onde-fica",
+  "loja": "ESCOVA",
+  "quando": "2027-01-05T15:30",
+  "fmt": "Story",
+  "nome": "Procurando a gente? (fachada real, 358)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "5f5134ea5bcaf544.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202701060900|Story|9h_STORY_estamos-abertos",
   "loja": "SPA",
   "quando": "2027-01-06T09:00",

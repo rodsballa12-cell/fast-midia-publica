@@ -4679,6 +4679,21 @@
   "so_facebook": false
  },
  {
+  "id": "ESCOVA|202701020900|Story|9h_STORY_fechado-02-01",
+  "loja": "ESCOVA",
+  "quando": "2027-01-02T09:00",
+  "fmt": "Story",
+  "nome": "Segunda a gente volta (fechados sáb e dom)",
+  "status": "AUTO",
+  "legenda": "Fechados hoje e domingo. Segunda, 04/01, a gente volta, das 9h às 20h. 💛 Fast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "39035e2697c5dd59.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202701040900|Story|8h_STORY_voltamos-em-04/01",
   "loja": "ESCOVA",
   "quando": "2027-01-04T09:00",

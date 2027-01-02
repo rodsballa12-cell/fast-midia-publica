@@ -4635,7 +4635,7 @@
   "fmt": "Feed",
   "nome": "Vamos descansar. Por favor, não carregue tudo sozinho. (mãos, 362)",
   "status": "AUTO",
-  "legenda": "Spa no Limão, Zona Norte de São Paulo, também descansa. 🩵 Quem você conhece que carrega tudo sozinho? Manda este bilhete. Pode vir como está. Este cuidado é complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
+  "legenda": "Spa no Limão, Zona Norte de São Paulo, também descansa. 🩵 Quem você conhece que carrega tudo sozinho? Manda este bilhete. Voltamos segunda, 04/01: pode vir como está. Este cuidado é complementar e não substitui acompanhamento de saúde. Fast Spa Limão · Av. Dep. Emílio Carlos, 362",
   "arquivos": [
    "de4d78ca74a9039c.jpg"
   ],
@@ -4694,6 +4694,51 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202701021100|Story|11h_STORY_milionario",
+  "loja": "SPA",
+  "quando": "2027-01-02T11:00",
+  "fmt": "Story",
+  "nome": "Não acordou milionário? (homem, 362)",
+  "status": "AUTO",
+  "legenda": "Não acordou milionário? Pode vir como está. Fechados hoje. Segunda, 04/01, a gente volta. 🩵 Fast Spa Limão · Av. Dep. Emílio Carlos, 362. Este cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "bbb45f7b0d26b489.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701031000|Story|10h_STORY_fechado-03-01",
+  "loja": "SPA",
+  "quando": "2027-01-03T10:00",
+  "fmt": "Story",
+  "nome": "Amanhã a gente volta (fechados hoje)",
+  "status": "AUTO",
+  "legenda": "Hoje estamos fechados. Amanhã, segunda, 04/01, a gente volta, das 9h às 20h. 🩵 Fast Spa Limão · Av. Dep. Emílio Carlos, 362. Este cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "5f4df5c7b45ac682.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701031000|Story|10h_STORY_fechado-03-01",
+  "loja": "ESCOVA",
+  "quando": "2027-01-03T10:00",
+  "fmt": "Story",
+  "nome": "Amanhã a gente volta (fechados hoje)",
+  "status": "AUTO",
+  "legenda": "Hoje estamos fechados. Amanhã, segunda, 04/01, a gente volta, das 9h às 20h. 💛 Fast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "c02646f17c111cdb.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "ESCOVA|202701040900|Story|8h_STORY_voltamos-em-04/01",
   "loja": "ESCOVA",
   "quando": "2027-01-04T09:00",
@@ -4718,6 +4763,21 @@
   "legenda": "Voltamos hoje, segunda, das 9h às 20h. Spa sem hora marcada no Limão, Zona Norte de São Paulo: pausa, relaxamento e cuidado para começar 2027, para mulheres e homens. Fast Spa Limão, Av. Dep. Emílio Carlos, 362, Limão, Zona Norte de São Paulo. Passe na recepção. Este cuidado é complementar e não substitui acompanhamento de saúde.",
   "arquivos": [
    "c45f055d6a3a7bef.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701041000|Story|10h_STORY_nosso-horario",
+  "loja": "ESCOVA",
+  "quando": "2027-01-04T10:00",
+  "fmt": "Story",
+  "nome": "Nosso horário (arte do destaque Horários)",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "536825bd955789db.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4810,7 +4870,7 @@
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "fc702c11c269f755.jpg"
+   "01fb87e9b3c6104a.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -4970,15 +5030,15 @@
   "so_facebook": false
  },
  {
-  "id": "SPA|202701061530|Story|15h30_STORY_retome-o-cuidado-com-voce",
+  "id": "SPA|202701061530|Story|15h30_STORY_nosso-horario",
   "loja": "SPA",
   "quando": "2027-01-06T15:30",
   "fmt": "Story",
-  "nome": "Retome o cuidado com voce",
+  "nome": "Nosso horário (arte do destaque Horários)",
   "status": "AUTO",
   "legenda": "",
   "arquivos": [
-   "1ac05dfa0d91900d.jpg"
+   "a621ab977489bc63.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -5015,6 +5075,21 @@
   "so_facebook": false
  },
  {
+  "id": "SPA|202701071030|Story|10h30_STORY_super-combo",
+  "loja": "SPA",
+  "quando": "2027-01-07T10:30",
+  "fmt": "Story",
+  "nome": "Super Combo Renove-se",
+  "status": "AUTO",
+  "legenda": "Super Combo Renove-se: 45 min + 15 min de Liberação Miofascial de presente, de R$ 208 por R$ 149. Usa de segunda a quarta, em até 30 dias da compra. 🩵 Fast Spa Limão · Av. Dep. Emílio Carlos, 362. Este cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "500b1ac4400aa1a4.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
   "id": "SPA|202701071200|Feed|12h_FEED_limpeza-de-pele-verao-",
   "loja": "SPA",
   "quando": "2027-01-07T12:00",
@@ -5039,6 +5114,21 @@
   "legenda": "",
   "arquivos": [
    "6d33c2b7e83242c9.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701071930|Story|19h30_STORY_agenda-reorganizada",
+  "loja": "SPA",
+  "quando": "2027-01-07T19:30",
+  "fmt": "Story",
+  "nome": "Mudou de ideia? Pode. (sem marcar, 362)",
+  "status": "AUTO",
+  "legenda": "Mudou de ideia? Pode. A da manhã quer vir à tarde: pode. O de hoje quer vir amanhã: pode. Nem marcou: pode também. 🩵 Fast Spa Limão · Av. Dep. Emílio Carlos, 362. Este cuidado é complementar e não substitui acompanhamento de saúde.",
+  "arquivos": [
+   "0c62a57a7de655c5.jpg"
   ],
   "capa": null,
   "colab": null,
@@ -5118,6 +5208,36 @@
    "4eb6723295c8f2d4.jpg",
    "c37fa8f4fc0fca0b.jpg",
    "1dd58205edc7e5c6.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "SPA|202701081530|Story|15h30_STORY_retome-o-cuidado-com-voce",
+  "loja": "SPA",
+  "quando": "2027-01-08T15:30",
+  "fmt": "Story",
+  "nome": "Retome o cuidado com voce",
+  "status": "AUTO",
+  "legenda": "",
+  "arquivos": [
+   "1ac05dfa0d91900d.jpg"
+  ],
+  "capa": null,
+  "colab": null,
+  "so_facebook": false
+ },
+ {
+  "id": "ESCOVA|202701081930|Story|19h30_STORY_com-conversa",
+  "loja": "ESCOVA",
+  "quando": "2027-01-08T19:30",
+  "fmt": "Story",
+  "nome": "Com conversa ou sem conversa: dá tempo. (358)",
+  "status": "AUTO",
+  "legenda": "Com conversa ou sem conversa: dá tempo. Com fofoca boa, o secador espera. 💛 Fast Escova Limão · Av. Dep. Emílio Carlos, 358",
+  "arquivos": [
+   "d08c9e40eab5be83.jpg"
   ],
   "capa": null,
   "colab": null,
